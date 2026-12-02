@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Téléchargements · Mira wiki</title>
+  <meta name="description" content="Récupérer films et épisodes sur le PC de Jellyfin avec TorLink ou qBittorrent, rangés tout seuls dans la bibliothèque.">
+  <meta name="theme-color" content="#000000">
+  <link rel="canonical" href="https://wiki.miracinema.app/fr/downloads/">
+  <link rel="alternate" hreflang="en" href="https://wiki.miracinema.app/downloads/">
+  <link rel="alternate" hreflang="fr" href="https://wiki.miracinema.app/fr/downloads/">
+  <link rel="alternate" hreflang="x-default" href="https://wiki.miracinema.app/downloads/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Mira">
+  <meta property="og:title" content="Téléchargements">
+  <meta property="og:description" content="Récupérer films et épisodes sur le PC de Jellyfin avec TorLink ou qBittorrent, rangés tout seuls dans la bibliothèque.">
+  <meta property="og:url" content="https://wiki.miracinema.app/fr/downloads/">
+  <meta property="og:image" content="https://wiki.miracinema.app/img/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="fr_FR">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../../img/mark.svg" type="image/svg+xml">
+  <link rel="icon" href="../../img/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
+  <link rel="preload" href="../../fonts/nunito.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../css/wiki.css">
+  <script src="../../js/wiki.js" defer></script>
+</head>
+<body class="wiki-page" data-search="../search.json" data-copy="Copier" data-copied="Copié" data-none="Rien trouvé pour">
+  <a class="skip" href="#main">Aller au contenu</a>
+
+  <header class="bar wrap">
+    <a class="brand" href="../" aria-label="Wiki de Mira, accueil"><img src="../../img/mark.svg" alt="" width="26" height="26">Mira <span class="kind">Wiki</span></a>
+    <nav aria-label="Mira">
+      <a href="https://miracinema.app/fr/">Site</a>
+      <a href="https://miracinema.app/fr/#download">Télécharger</a>
+      <a href="https://discord.miracinema.app">Discord</a>
+    </nav>
+    <a class="lang" href="../../downloads/" hreflang="en" lang="en">EN</a>
+  </header>
+
+  <div class="wiki wrap">
+    <aside class="side">
+      <form class="find" role="search" hidden>
+        <label class="field"><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#search"/></svg><span class="visually-hidden">Chercher dans le wiki</span><input type="search" placeholder="Chercher…" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="found" aria-autocomplete="list"><kbd class="hint" aria-hidden="true">/</kbd></label>
+        <ul class="found" id="found" role="listbox" hidden></ul>
+        <p class="nothing" role="status"></p>
+      </form>
+      <details class="pages" open>
+        <summary>Pages<span class="where">Téléchargements</span></summary>
+        <nav aria-label="Pages"><ul><li><p class="group">Bien démarrer</p><ul><li><a href="../">Bienvenue</a></li><li><a href="../windows/">Windows</a></li><li><a href="../mac/">Mac</a></li><li><a href="../iphone/">iPhone et iPad</a></li></ul></li><li><p class="group">Ton serveur</p><ul><li><a href="../jellyfin/">Préparer Jellyfin</a></li><li><a href="../sign-in/">Se connecter</a></li><li><a href="../away/">Hors de chez toi</a></li><li><a href="../family/">Famille &amp; amis</a></li><li><a href="./" aria-current="page">Téléchargements</a></li></ul></li><li><p class="group">Regarder</p><ul><li><a href="../library/">Ta bibliothèque</a></li><li><a href="../player/">Le lecteur</a></li><li><a href="../subtitles/">Audio et sous-titres</a></li><li><a href="../together/">Regarder ensemble</a></li><li><a href="../discord/">Discord</a></li></ul></li><li><p class="group">Aide</p><ul><li><a href="../settings/">Réglages</a></li><li><a href="../privacy/">Vie privée</a></li><li><a href="../verify/">Vérifier</a></li><li><a href="../troubleshooting/">Dépannage</a></li><li><a href="../faq/">Questions</a></li></ul></li></ul></nav>
+      </details>
+    </aside>
+
+    <main id="main" class="doc">
+      <header class="doc-head">
+        <p class="crumb">Ton serveur</p>
+        <h1>Téléchargements</h1>
+        <p class="lede">Récupérer films et épisodes sur le PC de Jellyfin avec TorLink ou qBittorrent, rangés tout seuls dans la bibliothèque.</p>
+        <ul class="platforms" aria-label="Pour"><li>Windows</li></ul>
+      </header>
+      <nav class="toc" aria-label="Sur cette page"><p>Sur cette page</p><ol><li><a href="#activer-un-client">Activer un client</a></li><li><a href="#ranges-tout-seuls">Rangés tout seuls</a></li><li><a href="#depuis-la-fiche-d-un-titre">Depuis la fiche d’un titre</a></li><li><a href="#les-sous-titres-de-toute-une-saison">Les sous-titres de toute une saison</a></li></ol></nav>
+      <article class="prose">
+<p>Mira pour Windows, sur le PC où tourne Jellyfin, peut télécharger films et épisodes et les ranger tout seul dans ta bibliothèque. Depuis tes autres appareils, tu lances ces téléchargements sur ce PC.</p>
+<aside class="callout important"><p class="label"><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#info"/></svg>Important</p><p>Mira ne choisit ni ne vérifie aucun contenu : ne télécharge que ce que tu as le droit d’avoir. TorLink et qBittorrent sont des projets indépendants.</p></aside>
+<h2 id="activer-un-client">Activer un client<a class="anchor" href="#activer-un-client" aria-label="Lien vers cette partie">#</a></h2>
+<p>Le bouton <strong>Téléchargements</strong> de la barre de gauche liste les clients :</p>
+<ul><li><strong>TorLink</strong>, activé en un clic : Mira installe Node.js et TorLink, vérifiés, dans son propre dossier. Son interface tourne dans Mira.</li><li><strong>qBittorrent</strong>, pour les trackers privés, qui n’acceptent que des clients connus. <strong>Installer qBittorrent</strong> utilise l’installeur officiel, vérifié ; Mira le lance avec un profil à lui et lui passe les liens magnet et les fichiers <code>.torrent</code> que tu colles.</li></ul>
+<h2 id="ranges-tout-seuls">Rangés tout seuls<a class="anchor" href="#ranges-tout-seuls" aria-label="Lien vers cette partie">#</a></h2>
+<p>Les téléchargements finis vont dans la bibliothèque sans que tu touches à rien :</p>
+<ul><li>les films en <code>Titre (Année)\Titre (Année).mkv</code> ;</li><li>les épisodes dans leur série et leur saison ;</li><li>les animés dans <code>Anime</code>.</li></ul>
+<p>Jellyfin est prévenu, et un avis dit quand le titre est dans la bibliothèque. Le partage s’arrête dès qu’un torrent public est fini, et après 72 heures pour un privé.</p>
+<h2 id="depuis-la-fiche-d-un-titre">Depuis la fiche d’un titre<a class="anchor" href="#depuis-la-fiche-d-un-titre" aria-label="Lien vers cette partie">#</a></h2>
+<ul><li><strong>Télécharger É6–9</strong> ou <strong>Télécharger la saison 2</strong> récupère les épisodes manquants.</li><li><strong>Suivre…</strong> récupère les nouveaux épisodes d’une série à leur sortie.</li><li><strong>Chercher une meilleure version</strong> remplace un fichier par un meilleur, après l’avoir vérifié : même durée, lisible.</li></ul>
+<p>Depuis un autre appareil (Mac, iPhone, un autre PC), un administrateur ou un profil qui <strong>Peut télécharger</strong> (voir <a href="../family/#peut-telecharger">Famille &amp; amis</a>) les lance sur le PC de Jellyfin par l’extension de Mira.</p>
+<h2 id="les-sous-titres-de-toute-une-saison">Les sous-titres de toute une saison<a class="anchor" href="#les-sous-titres-de-toute-une-saison" aria-label="Lien vers cette partie">#</a></h2>
+<p>Sur la fiche d’une série, le bouton des sous-titres à côté de « x sur y vus » prend un <code>.zip</code> ou plusieurs fichiers et met chacun sur son épisode. Voir <a href="../subtitles/">Sous-titres</a>.</p>
+      </article>
+      <footer class="doc-foot">
+        <nav class="pager" aria-label="Pages"><a class="previous" href="../family/" rel="prev"><span>Précédent</span>Famille &amp; amis</a><a class="next" href="../library/" rel="next"><span>Suivant</span>Ta bibliothèque</a></nav>
+        <p class="help"><a href="https://github.com/sasou-web/Mira/blob/main/wiki/fr/downloads.md"><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#pencil"/></svg>Modifier cette page sur GitHub</a><a href="https://discord.miracinema.app"><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#users"/></svg>Demander sur Discord</a></p>
+      </footer>
+    </main>
+  </div>
+
+  <footer class="foot wrap">
+    <div class="sign">
+      <a class="brand" href="https://miracinema.app/fr/"><img src="../../img/mark.svg" alt="" width="24" height="24">Mira</a>
+      <p>Libre et gratuit. Sans lien avec Jellyfin. Aucun film fourni.</p>
+    </div>
+    <nav aria-label="Links">
+      <a href="https://github.com/sasou-web/Mira">Code source</a>
+      <a href="https://discord.miracinema.app">Discord</a>
+      <a href="https://github.com/sasou-web/Mira/releases">Versions</a>
+      <a href="https://github.com/sasou-web/Mira/blob/main/docs/SECURITY.fr.md">Sécurité</a>
+      <a href="../../downloads/" hreflang="en" lang="en">English</a>
+    </nav>
+  </footer>
+</body>
+</html>
