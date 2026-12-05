@@ -62,7 +62,7 @@
         <p class="lede">Get films and episodes on the Jellyfin PC with TorLink or qBittorrent, sorted into the library by themselves.</p>
         <ul class="platforms" aria-label="For"><li>Windows</li></ul>
       </header>
-      <nav class="toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#turn-on-a-downloader">Turn on a downloader</a></li><li><a href="#sorted-by-themselves">Sorted by themselves</a></li><li><a href="#from-a-title-s-page">From a title's page</a></li><li><a href="#subtitles-for-a-whole-season">Subtitles for a whole season</a></li></ol></nav>
+      <nav class="toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#turn-on-a-downloader">Turn on a downloader</a></li><li><a href="#sorted-by-themselves">Sorted by themselves</a></li><li><a href="#watch-now">Watch now</a></li><li><a href="#from-a-title-s-page">From a title's page</a></li><li><a href="#subtitles-for-a-whole-season">Subtitles for a whole season</a></li></ol></nav>
       <article class="prose">
 <p>Mira for Windows, on the PC where Jellyfin runs, can download films and episodes and put them in your library by itself. From your other devices, you start these downloads on that PC.</p>
 <aside class="callout important"><p class="label"><svg class="icon" aria-hidden="true"><use href="../img/icons.svg#info"/></svg>Important</p><p>Mira neither chooses nor checks content: only download what you have the right to get. TorLink and qBittorrent are independent projects.</p></aside>
@@ -73,6 +73,10 @@
 <p>Finished downloads go into the library without you touching anything:</p>
 <ul><li>films as <code>Title (Year)\Title (Year).mkv</code>;</li><li>episodes into their show and season;</li><li>anime into <code>Anime</code>.</li></ul>
 <p>Jellyfin is told, and a notice says when the title is in the library. Seeding stops as soon as a public torrent is done, and after 72 hours for a private one.</p>
+<h2 id="watch-now">Watch now<a class="anchor" href="#watch-now" aria-label="Link to this section">#</a></h2>
+<p>With qBittorrent on Jellyfin's PC, <strong>Watch now</strong> beside <strong>Download</strong> plays a film (or one episode) while it downloads. Mira fetches it in order, tries the next source by itself if one stays silent, and starts once the beginning is here. On the bar, the lighter part is what has arrived: you can't jump past it yet.</p>
+<p>Close the player halfway and the download goes on into your library. <strong>Stop and delete</strong> in the notice is the only way it is deleted. On a series with a single missing episode, <strong>Watch E4</strong> does the same.</p>
+<aside class="callout privacy"><p class="label"><svg class="icon" aria-hidden="true"><use href="../img/icons.svg#info"/></svg>Privacy</p><p>Jellyfin's PC joins the torrent's peers as soon as you click, before the film starts.</p></aside>
 <h2 id="from-a-title-s-page">From a title's page<a class="anchor" href="#from-a-title-s-page" aria-label="Link to this section">#</a></h2>
 <ul><li><strong>Get E6–9</strong> or <strong>Get season 2</strong> fetches missing episodes.</li><li><strong>Follow…</strong> fetches a series' new episodes as they air.</li><li><strong>Find a better version</strong> replaces a file with a better one, after checking it: same length, readable.</li></ul>
 <p>From another device (Mac, iPhone, another PC), an administrator or a profile that <strong>Can download</strong> (see <a href="../family/#can-download">Family &amp; friends</a>) starts these on Jellyfin's PC through Mira's extension.</p>

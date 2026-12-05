@@ -62,7 +62,7 @@
         <p class="lede">Récupérer films et épisodes sur le PC de Jellyfin avec TorLink ou qBittorrent, rangés tout seuls dans la bibliothèque.</p>
         <ul class="platforms" aria-label="Pour"><li>Windows</li></ul>
       </header>
-      <nav class="toc" aria-label="Sur cette page"><p>Sur cette page</p><ol><li><a href="#activer-un-client">Activer un client</a></li><li><a href="#ranges-tout-seuls">Rangés tout seuls</a></li><li><a href="#depuis-la-fiche-d-un-titre">Depuis la fiche d’un titre</a></li><li><a href="#les-sous-titres-de-toute-une-saison">Les sous-titres de toute une saison</a></li></ol></nav>
+      <nav class="toc" aria-label="Sur cette page"><p>Sur cette page</p><ol><li><a href="#activer-un-client">Activer un client</a></li><li><a href="#ranges-tout-seuls">Rangés tout seuls</a></li><li><a href="#regarder-maintenant">Regarder maintenant</a></li><li><a href="#depuis-la-fiche-d-un-titre">Depuis la fiche d’un titre</a></li><li><a href="#les-sous-titres-de-toute-une-saison">Les sous-titres de toute une saison</a></li></ol></nav>
       <article class="prose">
 <p>Mira pour Windows, sur le PC où tourne Jellyfin, peut télécharger films et épisodes et les ranger tout seul dans ta bibliothèque. Depuis tes autres appareils, tu lances ces téléchargements sur ce PC.</p>
 <aside class="callout important"><p class="label"><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#info"/></svg>Important</p><p>Mira ne choisit ni ne vérifie aucun contenu : ne télécharge que ce que tu as le droit d’avoir. TorLink et qBittorrent sont des projets indépendants.</p></aside>
@@ -73,6 +73,10 @@
 <p>Les téléchargements finis vont dans la bibliothèque sans que tu touches à rien :</p>
 <ul><li>les films en <code>Titre (Année)\Titre (Année).mkv</code> ;</li><li>les épisodes dans leur série et leur saison ;</li><li>les animés dans <code>Anime</code>.</li></ul>
 <p>Jellyfin est prévenu, et un avis dit quand le titre est dans la bibliothèque. Le partage s’arrête dès qu’un torrent public est fini, et après 72 heures pour un privé.</p>
+<h2 id="regarder-maintenant">Regarder maintenant<a class="anchor" href="#regarder-maintenant" aria-label="Lien vers cette partie">#</a></h2>
+<p>Avec qBittorrent sur le PC de Jellyfin, <strong>Regarder maintenant</strong> à côté de <strong>Télécharger</strong> lance un film (ou un épisode) pendant qu’il se télécharge. Mira le récupère dans l’ordre, essaie seul la source suivante si l’une reste muette, et démarre dès que le début est là. Sur la barre, la partie plus claire est ce qui est arrivé : on ne peut pas encore sauter au-delà.</p>
+<p>Ferme le lecteur en route et le téléchargement continue vers ta bibliothèque. <strong>Arrêter et supprimer</strong> dans l’avis est la seule façon de l’effacer. Sur une série où il manque un seul épisode, <strong>Regarder É4</strong> fait pareil.</p>
+<aside class="callout privacy"><p class="label"><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#info"/></svg>Vie privée</p><p>Le PC de Jellyfin rejoint les pairs du torrent dès le clic, avant que le film démarre.</p></aside>
 <h2 id="depuis-la-fiche-d-un-titre">Depuis la fiche d’un titre<a class="anchor" href="#depuis-la-fiche-d-un-titre" aria-label="Lien vers cette partie">#</a></h2>
 <ul><li><strong>Télécharger É6–9</strong> ou <strong>Télécharger la saison 2</strong> récupère les épisodes manquants.</li><li><strong>Suivre…</strong> récupère les nouveaux épisodes d’une série à leur sortie.</li><li><strong>Chercher une meilleure version</strong> remplace un fichier par un meilleur, après l’avoir vérifié : même durée, lisible.</li></ul>
 <p>Depuis un autre appareil (Mac, iPhone, un autre PC), un administrateur ou un profil qui <strong>Peut télécharger</strong> (voir <a href="../family/#peut-telecharger">Famille &amp; amis</a>) les lance sur le PC de Jellyfin par l’extension de Mira.</p>
