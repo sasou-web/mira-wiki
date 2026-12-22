@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>AniList et MyAnimeList · Mira wiki</title>
+  <meta name="description" content="Connecte ton AniList ou ton MyAnimeList : les épisodes que tu finis se cochent seuls, et ta liste se montre dans Découvrir.">
+  <meta name="theme-color" content="#000000">
+  <link rel="canonical" href="https://wiki.miracinema.app/fr/anime-lists/">
+  <link rel="alternate" hreflang="en" href="https://wiki.miracinema.app/anime-lists/">
+  <link rel="alternate" hreflang="fr" href="https://wiki.miracinema.app/fr/anime-lists/">
+  <link rel="alternate" hreflang="x-default" href="https://wiki.miracinema.app/anime-lists/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Mira">
+  <meta property="og:title" content="AniList et MyAnimeList">
+  <meta property="og:description" content="Connecte ton AniList ou ton MyAnimeList : les épisodes que tu finis se cochent seuls, et ta liste se montre dans Découvrir.">
+  <meta property="og:url" content="https://wiki.miracinema.app/fr/anime-lists/">
+  <meta property="og:image" content="https://wiki.miracinema.app/img/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="fr_FR">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../../img/mark.svg" type="image/svg+xml">
+  <link rel="icon" href="../../img/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
+  <link rel="preload" href="../../fonts/nunito.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../css/wiki.css">
+  <script src="../../js/wiki.js" defer></script>
+</head>
+<body class="wiki-page" data-search="../search.json" data-copy="Copier" data-copied="Copié" data-none="Rien trouvé pour">
+  <a class="skip" href="#main">Aller au contenu</a>
+
+  <header class="bar wrap">
+    <a class="brand" href="../" aria-label="Wiki de Mira, accueil"><img src="../../img/mark.svg" alt="" width="26" height="26">Mira <span class="kind">Wiki</span></a>
+    <nav aria-label="Mira">
+      <a href="https://miracinema.app/fr/">Site</a>
+      <a href="https://miracinema.app/fr/#download">Télécharger</a>
+      <a href="https://discord.miracinema.app">Discord</a>
+    </nav>
+    <a class="lang" href="../../anime-lists/" hreflang="en" lang="en">EN</a>
+  </header>
+
+  <div class="wiki wrap">
+    <aside class="side">
+      <form class="find" role="search" hidden>
+        <label class="field"><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#search"/></svg><span class="visually-hidden">Chercher dans le wiki</span><input type="search" placeholder="Chercher…" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="found" aria-autocomplete="list"><kbd class="hint" aria-hidden="true">/</kbd></label>
+        <ul class="found" id="found" role="listbox" hidden></ul>
+        <p class="nothing" role="status"></p>
+      </form>
+      <details class="pages" open>
+        <summary>Pages<span class="where">Listes d’anime</span></summary>
+        <nav aria-label="Pages"><ul><li><p class="group">Bien démarrer</p><ul><li><a href="../">Bienvenue</a></li><li><a href="../windows/">Windows</a></li><li><a href="../mac/">Mac</a></li><li><a href="../iphone/">iPhone et iPad</a></li></ul></li><li><p class="group">Ton serveur</p><ul><li><a href="../jellyfin/">Préparer Jellyfin</a></li><li><a href="../sign-in/">Se connecter</a></li><li><a href="../away/">Hors de chez toi</a></li><li><a href="../family/">Famille &amp; amis</a></li><li><a href="../downloads/">Téléchargements</a></li></ul></li><li><p class="group">Regarder</p><ul><li><a href="../library/">Ta bibliothèque</a></li><li><a href="../player/">Le lecteur</a></li><li><a href="../subtitles/">Audio et sous-titres</a></li><li><a href="../together/">Regarder ensemble</a></li><li><a href="./" aria-current="page">Listes d’anime</a></li><li><a href="../discord/">Discord</a></li></ul></li><li><p class="group">Aide</p><ul><li><a href="../settings/">Réglages</a></li><li><a href="../privacy/">Vie privée</a></li><li><a href="../verify/">Vérifier</a></li><li><a href="../troubleshooting/">Dépannage</a></li><li><a href="../faq/">Questions</a></li></ul></li></ul></nav>
+      </details>
+    </aside>
+
+    <main id="main" class="doc">
+      <header class="doc-head">
+        <p class="crumb">Regarder</p>
+        <h1>AniList et MyAnimeList</h1>
+        <p class="lede">Connecte ton AniList ou ton MyAnimeList : les épisodes que tu finis se cochent seuls, et ta liste se montre dans Découvrir.</p>
+        <ul class="platforms" aria-label="Pour"><li>Windows</li><li>Mac</li><li>iPhone</li></ul>
+      </header>
+      <nav class="toc" aria-label="Sur cette page"><p>Sur cette page</p><ol><li><a href="#connecter-une-liste">Connecter une liste</a></li><li><a href="#les-episodes-se-cochent-seuls">Les épisodes se cochent seuls</a></li><li><a href="#ma-liste-dans-decouvrir">Ma liste dans Découvrir</a></li><li><a href="#sur-la-page-d-un-anime">Sur la page d’un anime</a></li><li><a href="#quand-mira-relie-le-mauvais-anime">Quand Mira relie le mauvais anime</a></li></ol></nav>
+      <article class="prose">
+<p>Mira tient ton AniList ou ton MyAnimeList à jour pendant que tu regardes, et montre ta liste là où tu choisis quoi regarder. Une seule suffit ; si tu tiens les deux, Mira coche les deux.</p>
+<aside class="callout note"><p class="label"><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#info"/></svg>À savoir</p><p>Il faut l’extension Mira sur ton Jellyfin, que Mira installe et met à jour toute seule. Voir <a href="../jellyfin/">Jellyfin</a>.</p></aside>
+<h2 id="connecter-une-liste">Connecter une liste<a class="anchor" href="#connecter-une-liste" aria-label="Lien vers cette partie">#</a></h2>
+<ol><li>Ouvre <strong>Réglages → Listes d’anime</strong>.</li><li>Appuie sur <strong>Se connecter</strong> à côté d’AniList ou de MyAnimeList.</li><li>Accepte sur le site lui-même, qui te ramène dans Mira. Mira ne voit jamais ton mot de passe.</li></ol>
+<p>La connexion est gardée par ton serveur Jellyfin, pour ton compte seulement : elle marche ensuite dans Mira sur tous tes appareils, et chaque personne du foyer connecte la sienne. Celle d’AniList dure un an, puis Mira te demande de te reconnecter. Celle de MyAnimeList se renouvelle seule, sauf si ton serveur reste éteint plus d’un mois.</p>
+<h2 id="les-episodes-se-cochent-seuls">Les épisodes se cochent seuls<a class="anchor" href="#les-episodes-se-cochent-seuls" aria-label="Lien vers cette partie">#</a></h2>
+<p>Quand tu finis un épisode, dans Mira ou toute autre app Jellyfin, ton serveur le coche sur ta liste un instant plus tard.</p>
+<ul><li>Un épisode coché ne fait que monter ta progression : revoir un épisode n’enlève rien, et un anime terminé reste terminé.</li><li>Ce que tu avais vu avant de te connecter n’est pas envoyé.</li><li><strong>Envoyé récemment</strong> montre ce que Mira a écrit ces 30 derniers jours. <strong>Annuler</strong> remet ta liste comme elle était.</li><li>Si un site est en panne, les épisodes attendent sur ton serveur et sont cochés à son retour.</li></ul>
+<p>Coupe <strong>Cocher les épisodes que je termine</strong> pour que ta liste ne tienne qu’à toi.</p>
+<h2 id="ma-liste-dans-decouvrir">Ma liste dans Découvrir<a class="anchor" href="#ma-liste-dans-decouvrir" aria-label="Lien vers cette partie">#</a></h2>
+<p><strong>Découvrir</strong> a un cinquième choix, <strong>Ma liste</strong>, rangé par ce que tu peux faire de chaque anime :</p>
+<ul><li>la suite de celui que tu as regardé en dernier, avec <strong>Regarder</strong> ;</li><li><strong>Prêts à voir</strong> : commencés ou prévus, et dans ta bibliothèque ;</li><li><strong>À récupérer</strong> : prévus, et pas encore dans ta bibliothèque ;</li><li><strong>La suite de ce que tu as vu</strong> : la saison qui suit un anime terminé ;</li><li><strong>Terminés dernièrement</strong>, pour leur mettre ta note.</li></ul>
+<p>Avec deux listes, <strong>Ma liste suit</strong> (Réglages → Listes d’anime) dit laquelle est montrée. Mira ne recopie jamais une liste dans l’autre.</p>
+<h2 id="sur-la-page-d-un-anime">Sur la page d’un anime<a class="anchor" href="#sur-la-page-d-un-anime" aria-label="Lien vers cette partie">#</a></h2>
+<p>Une ligne dit où tu en es (« En cours · 17 sur 28 · ★ 9 »). Clique dessus pour changer le statut, les épisodes vus ou ta note. <strong>Ajouter</strong> met dans « À voir » un anime qui n’est pas encore sur ta liste.</p>
+<h2 id="quand-mira-relie-le-mauvais-anime">Quand Mira relie le mauvais anime<a class="anchor" href="#quand-mira-relie-le-mauvais-anime" aria-label="Lien vers cette partie">#</a></h2>
+<p>Une saison de ta bibliothèque est souvent un anime à part sur ces sites. Mira trouve lequel pour presque toutes. Quand il n’est pas sûr, il ne coche rien et te demande une fois : <strong>Choisir…</strong>, cherche l’anime, <strong>Relier</strong>. Ton choix vaut pour tout ton serveur.</p>
+<p>Si une saison est reliée au mauvais anime, clique sur sa ligne, puis sur <strong>Pas le bon ?</strong>. Mira peut déplacer sur le bon les épisodes qu’il a cochés.</p>
+<aside class="callout privacy"><p class="label"><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#info"/></svg>Vie privée</p><p>Les apps ne parlent jamais à AniList ni à MyAnimeList : c’est ton serveur Jellyfin qui le fait, et seulement pour le site que tu connectes. Le site apprend quels anime tu finis ou ajoutes, tes notes, et l’adresse IP de ton serveur. Jamais le nom de tes fichiers ni le reste de ta bibliothèque. <strong>Se déconnecter</strong> oublie la connexion aussitôt. Voir <a href="../privacy/">Vie privée</a>.</p></aside>
+<p>Mira n’est pas une app officielle d’AniList ni de MyAnimeList.</p>
+      </article>
+      <footer class="doc-foot">
+        <nav class="pager" aria-label="Pages"><a class="previous" href="../together/" rel="prev"><span>Précédent</span>Regarder ensemble</a><a class="next" href="../discord/" rel="next"><span>Suivant</span>Discord</a></nav>
+        <p class="help"><a href="https://github.com/sasou-web/Mira/blob/main/wiki/fr/anime-lists.md"><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#pencil"/></svg>Modifier cette page sur GitHub</a><a href="https://discord.miracinema.app"><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#users"/></svg>Demander sur Discord</a></p>
+      </footer>
+    </main>
+  </div>
+
+  <footer class="foot wrap">
+    <div class="sign">
+      <a class="brand" href="https://miracinema.app/fr/"><img src="../../img/mark.svg" alt="" width="24" height="24">Mira</a>
+      <p>Libre et gratuit. Sans lien avec Jellyfin. Aucun film fourni.</p>
+    </div>
+    <nav aria-label="Links">
+      <a href="https://github.com/sasou-web/Mira">Code source</a>
+      <a href="https://discord.miracinema.app">Discord</a>
+      <a href="https://github.com/sasou-web/Mira/releases">Versions</a>
+      <a href="https://github.com/sasou-web/Mira/blob/main/docs/SECURITY.fr.md">Sécurité</a>
+      <a href="../../anime-lists/" hreflang="en" lang="en">English</a>
+    </nav>
+  </footer>
+</body>
+</html>
