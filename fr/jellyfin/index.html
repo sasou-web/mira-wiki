@@ -27,42 +27,46 @@
   <link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
   <link rel="preload" href="../../fonts/nunito.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../../css/wiki.css">
+  <link rel="stylesheet" href="../../css/figures.css">
+  <script src="../../js/device.js"></script>
   <script src="../../js/wiki.js" defer></script>
 </head>
-<body class="wiki-page" data-search="../search.json" data-copy="Copier" data-copied="Copié" data-none="Rien trouvé pour">
+<body class="page" data-search="../search.json" data-copy="Copier" data-copied="Copié" data-none="Rien trouvé pour « {0} »">
   <a class="skip" href="#main">Aller au contenu</a>
 
   <header class="bar wrap">
-    <a class="brand" href="../" aria-label="Wiki de Mira, accueil"><img src="../../img/mark.svg" alt="" width="26" height="26">Mira <span class="kind">Wiki</span></a>
+    <a class="brand" href="../" aria-label="Wiki de Mira, accueil"><img src="../../img/mark.svg" alt="" width="28" height="28">Mira <span class="kind">Wiki</span></a>
     <nav aria-label="Mira">
       <a href="https://miracinema.app/fr/">Site</a>
-      <a href="https://miracinema.app/fr/#download">Télécharger</a>
       <a href="https://discord.miracinema.app">Discord</a>
     </nav>
-    <a class="lang" href="../../jellyfin/" hreflang="en" lang="en">EN</a>
+    <a class="lang" href="../../jellyfin/" hreflang="en" lang="en" aria-label="English">EN</a>
+    <a class="get" href="https://miracinema.app/fr/#download">Télécharger</a>
   </header>
 
   <div class="wiki wrap">
-    <aside class="side">
+    <aside class="side" id="side">
+      <button class="shut" type="button" aria-label="Fermer" hidden><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#close"/></svg></button>
       <form class="find" role="search" hidden>
-        <label class="field"><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#search"/></svg><span class="visually-hidden">Chercher dans le wiki</span><input type="search" placeholder="Chercher…" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="found" aria-autocomplete="list"><kbd class="hint" aria-hidden="true">/</kbd></label>
+        <label class="field"><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#search"/></svg><span class="visually-hidden">Chercher dans le wiki</span><input type="search" placeholder="Chercher" autocomplete="off" spellcheck="false" enterkeyhint="go" role="combobox" aria-expanded="false" aria-controls="found" aria-autocomplete="list"><kbd class="hint" aria-hidden="true">/</kbd></label>
         <ul class="found" id="found" role="listbox" hidden></ul>
         <p class="nothing" role="status"></p>
       </form>
       <details class="pages" open>
-        <summary>Pages<span class="where">Préparer Jellyfin</span></summary>
-        <nav aria-label="Pages"><ul><li><p class="group">Bien démarrer</p><ul><li><a href="../">Bienvenue</a></li><li><a href="../windows/">Windows</a></li><li><a href="../mac/">Mac</a></li><li><a href="../iphone/">iPhone et iPad</a></li></ul></li><li><p class="group">Ton serveur</p><ul><li><a href="./" aria-current="page">Préparer Jellyfin</a></li><li><a href="../sign-in/">Se connecter</a></li><li><a href="../away/">Hors de chez toi</a></li><li><a href="../family/">Famille &amp; amis</a></li><li><a href="../downloads/">Téléchargements</a></li></ul></li><li><p class="group">Regarder</p><ul><li><a href="../library/">Ta bibliothèque</a></li><li><a href="../player/">Le lecteur</a></li><li><a href="../subtitles/">Audio et sous-titres</a></li><li><a href="../together/">Regarder ensemble</a></li><li><a href="../anime-lists/">Listes d’anime</a></li><li><a href="../discord/">Discord</a></li></ul></li><li><p class="group">Aide</p><ul><li><a href="../settings/">Réglages</a></li><li><a href="../privacy/">Vie privée</a></li><li><a href="../verify/">Vérifier</a></li><li><a href="../troubleshooting/">Dépannage</a></li><li><a href="../faq/">Questions</a></li></ul></li></ul></nav>
+        <summary>Toutes les pages</summary>
+        <nav aria-label="Pages"><ul><li><p class="group">Bien démarrer</p><ul><li><a href="../">Bienvenue</a></li><li><a href="../windows/">Windows</a></li><li><a href="../mac/">Mac</a></li><li><a href="../iphone/">iPhone et iPad</a></li></ul></li><li><p class="group">Ton serveur</p><ul><li><a href="./" aria-current="page">Préparer Jellyfin</a><ul class="parts" aria-label="Sur cette page"><li><a href="#laisser-mira-installer-jellyfin">Laisser Mira installer Jellyfin</a></li><li><a href="#nommer-tes-videos">Nommer tes vidéos</a></li><li><a href="#preparer-le-serveur">Préparer le serveur</a></li><li><a href="#garder-jellyfin-a-l-abri">Garder Jellyfin à l’abri</a></li><li><a href="#surveiller-tes-fichiers-et-tes-disques">Surveiller tes fichiers et tes disques</a></li><li><a href="#les-boutons-passer-sur-chaque-episode">Les boutons Passer sur chaque épisode</a></li><li><a href="#demenager-vers-un-autre-serveur">Déménager vers un autre serveur</a></li></ul></li><li><a href="../sign-in/">Se connecter</a></li><li><a href="../away/">Hors de chez toi</a></li><li><a href="../family/">Famille &amp; amis</a></li><li><a href="../downloads/">Téléchargements</a></li></ul></li><li><p class="group">Regarder</p><ul><li><a href="../library/">Ta bibliothèque</a></li><li><a href="../discover/">Découvrir</a></li><li><a href="../player/">Le lecteur</a></li><li><a href="../subtitles/">Audio et sous-titres</a></li><li><a href="../together/">Regarder ensemble</a></li><li><a href="../anime-lists/">Listes d’anime</a></li><li><a href="../discord/">Discord</a></li></ul></li><li><p class="group">Aide</p><ul><li><a href="../settings/">Réglages</a></li><li><a href="../privacy/">Vie privée</a></li><li><a href="../verify/">Vérifier</a></li><li><a href="../troubleshooting/">Dépannage</a></li><li><a href="../faq/">Questions</a></li></ul></li></ul></nav>
       </details>
     </aside>
 
     <main id="main" class="doc">
       <header class="doc-head">
-        <p class="crumb">Ton serveur</p>
-        <h1>Préparer Jellyfin</h1>
-        <p class="lede">Laisser Mira installer Jellyfin sur un PC Windows, nommer tes vidéos pour que Jellyfin les reconnaisse, et préparer le serveur pour tes autres appareils.</p>
-        <ul class="platforms" aria-label="Pour"><li>Windows (PC de Jellyfin)</li></ul>
+        <div>
+          <h1>Préparer Jellyfin</h1>
+          <p class="lede">Laisser Mira installer Jellyfin sur un PC Windows, nommer tes vidéos pour que Jellyfin les reconnaisse, et préparer le serveur pour tes autres appareils.</p>
+          <p class="for">Pour Windows (PC de Jellyfin)</p>
+        </div>
+        
       </header>
-      <nav class="toc" aria-label="Sur cette page"><p>Sur cette page</p><ol><li><a href="#laisser-mira-installer-jellyfin">Laisser Mira installer Jellyfin</a></li><li><a href="#nommer-tes-videos">Nommer tes vidéos</a></li><li><a href="#preparer-le-serveur">Préparer le serveur</a></li><li><a href="#garder-jellyfin-a-l-abri">Garder Jellyfin à l’abri</a></li></ol></nav>
       <article class="prose">
 <p>Jellyfin est le serveur : il garde tes films et tes séries, leurs images et la progression de chacun. Mira est le lecteur. Jellyfin tourne sur un ordinateur qui reste allumé ; Mira tourne sur chaque appareil où tu regardes.</p>
 <p>Tu as déjà Jellyfin 10.9 ou plus récent ? Passe à <a href="#preparer-le-serveur">Préparer le serveur</a>.</p>
@@ -91,15 +95,30 @@ Animes\Frieren\Season 01\Frieren - S01E01.mkv</code></pre></div>
 <p>Jellyfin met ensuite l’extension à jour à chaque version de Mira. Avec un PC Windows, préfère <strong>Tout préparer</strong>, et avec un Mac son bouton <strong>Installer</strong> : Mira vérifie la signature de l’extension avant de l’installer.</p>
 <h2 id="garder-jellyfin-a-l-abri">Garder Jellyfin à l’abri<a class="anchor" href="#garder-jellyfin-a-l-abri" aria-label="Lien vers cette partie">#</a></h2>
 <p>Dans Mira pour Windows, sur le PC de Jellyfin : <strong>Réglages → Serveur → Jellyfin → Jellyfin sur ce PC</strong> montre sa version et sa dernière sauvegarde (Jellyfin 10.11 ou plus récent).</p>
-<ul><li><strong>Sauvegarder maintenant</strong> fait la sauvegarde intégrée de Jellyfin : comptes, progression de chacun, bibliothèques, images et réglages, pas tes vidéos. Mira peut copier chaque sauvegarde sur un autre disque (<strong>Copier aussi dans…</strong>) et y garde les trois plus récentes. Il te la rappelle après 30 jours sans sauvegarde.</li><li>Quand un Jellyfin plus récent sort, Mira le dit une fois. <strong>Mettre à jour Jellyfin</strong> sauvegarde d’abord, télécharge l’installateur officiel, le vérifie, puis Windows demande une autorisation. C’est refusé pendant que quelqu’un regarde.</li></ul>
+<ul><li><strong>Sauvegarder maintenant</strong> fait la sauvegarde intégrée de Jellyfin : comptes, progression de chacun, bibliothèques, images et réglages, pas tes vidéos. Mira peut copier chaque sauvegarde sur un autre disque (<strong>Copier aussi vers</strong>) et y garde les trois plus récentes. Il te la rappelle après 30 jours sans sauvegarde.</li><li>Quand un Jellyfin plus récent sort, Mira le dit une fois. <strong>Mettre à jour Jellyfin</strong> sauvegarde d’abord, télécharge l’installateur officiel, le vérifie, puis Windows demande une autorisation. C’est refusé pendant que quelqu’un regarde.</li></ul>
 <aside class="callout warning"><p class="label"><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#warning"/></svg>Attention</p><p>Une sauvegarde contient les jetons de connexion de tes appareils. Garde-la dans un dossier à toi, jamais dans un dossier partagé.</p></aside>
 <p>Pour la remettre : installe Jellyfin (même version ou plus récente), copie <code>jellyfin-backup-&lt;date&gt;.zip</code> dans <code>C:\ProgramData\Jellyfin\Server\data\backups</code>, ouvre <code>http://127.0.0.1:8096</code> → <strong>Tableau de bord → Sauvegardes</strong>, et restaure-la.</p>
+<h2 id="surveiller-tes-fichiers-et-tes-disques">Surveiller tes fichiers et tes disques<a class="anchor" href="#surveiller-tes-fichiers-et-tes-disques" aria-label="Lien vers cette partie">#</a></h2>
+<p>Sur le PC de Jellyfin, avec le compte administrateur, Mira pour Windows peut veiller sur ce qui garde ta bibliothèque.</p>
+<ul><li><strong>Réglages → Serveur → Jellyfin → Santé des disques</strong> : <strong>Activer</strong>, et Mira demande à chaque disque comment il va, puis te prévient sur l’accueil avant qu’il lâche, tant qu’il est encore temps de le copier. Il installe smartmontools, un outil gratuit, depuis GitHub. Certains boîtiers USB ne disent rien de leur disque.</li><li><strong>Réglages → Serveur → Soin de la bibliothèque → Vérifier l’état des fichiers</strong> lit chaque vidéo en entier, la nuit entre 1 h et 7 h, puis de nouveau tous les trois mois. Un fichier abîmé attend dans <strong>Téléchargements → À remplacer</strong>. Rien n’est jamais supprimé sans toi.</li><li><strong>Quand un disque ne répond plus</strong>, Mira a encore la liste de ce qu’il contenait et demande : <strong>Il est juste débranché</strong>, ou <strong>Il est perdu</strong>. Dans le second cas, <strong>Les faire revenir</strong> liste ses titres pour que tu puisses les télécharger de nouveau.</li></ul>
+<h2 id="les-boutons-passer-sur-chaque-episode">Les boutons Passer sur chaque épisode<a class="anchor" href="#les-boutons-passer-sur-chaque-episode" aria-label="Lien vers cette partie">#</a></h2>
+<p><strong>Réglages → Serveur → Soin de la bibliothèque → Repérer intros et génériques</strong> (administrateur) ajoute l’extension Intro Skipper à Jellyfin. Elle écoute les épisodes de chaque saison pour trouver ce qui se répète, et le lecteur propose ensuite <a href="../player/#intros-generiques-et-episode-suivant">Passer l’intro et Passer le générique</a>.</p>
+<h2 id="demenager-vers-un-autre-serveur">Déménager vers un autre serveur<a class="anchor" href="#demenager-vers-un-autre-serveur" aria-label="Lien vers cette partie">#</a></h2>
+<p>Un nouveau PC, ou un NAS ? <strong>Réglages → Serveur → Jellyfin → Déménager vers un autre serveur</strong> (Windows et Mac, administrateur) emporte ce que chacun a fait : les comptes, les titres vus, la progression, les favoris et les collections que tu as faites.</p>
+<ol><li>Installe Jellyfin sur la nouvelle machine et donne-lui les mêmes vidéos. Laisse son analyse se terminer.</li><li>Dans Mira, encore connecté à l’ancien serveur, clique sur <strong>Déménager…</strong>, choisis le nouveau et connecte-toi avec son compte administrateur.</li><li>Regarde ce qui va partir, puis lance.</li></ol>
+<p>Les bibliothèques, les réglages de Jellyfin et les mots de passe ne sont pas emportés. Rien ne change sur l’ancien serveur : tu peux y revenir.</p>
       </article>
+      
       <footer class="doc-foot">
-        <nav class="pager" aria-label="Pages"><a class="previous" href="../iphone/" rel="prev"><span>Précédent</span>iPhone et iPad</a><a class="next" href="../sign-in/" rel="next"><span>Suivant</span>Se connecter</a></nav>
+        <nav class="pager" aria-label="Page d’avant et page d’après"><a class="previous" href="../iphone/" rel="prev"><span>Précédent</span>iPhone et iPad</a><a class="next" href="../sign-in/" rel="next"><span>Suivant</span>Se connecter</a></nav>
         <p class="help"><a href="https://github.com/sasou-web/Mira/blob/main/wiki/fr/jellyfin.md"><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#pencil"/></svg>Modifier cette page sur GitHub</a><a href="https://discord.miracinema.app"><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#users"/></svg>Demander sur Discord</a></p>
       </footer>
     </main>
+  </div>
+
+  <div class="dock" hidden>
+    <button type="button" class="to-find" aria-controls="side" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#search"/></svg>Chercher</button>
+    <button type="button" class="to-pages" aria-controls="side" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#stack"/></svg><span>Préparer Jellyfin</span></button>
   </div>
 
   <footer class="foot wrap">

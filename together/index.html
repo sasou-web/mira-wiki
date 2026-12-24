@@ -27,47 +27,52 @@
   <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
   <link rel="preload" href="../fonts/nunito.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../css/wiki.css">
+  <link rel="stylesheet" href="../css/figures.css">
+  <script src="../js/device.js"></script>
   <script src="../js/wiki.js" defer></script>
 </head>
-<body class="wiki-page" data-search="../search.json" data-copy="Copy" data-copied="Copied" data-none="Nothing found for">
+<body class="page" data-search="../search.json" data-copy="Copy" data-copied="Copied" data-none="Nothing found for “{0}”">
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="bar wrap">
-    <a class="brand" href="../" aria-label="Mira wiki, home"><img src="../img/mark.svg" alt="" width="26" height="26">Mira <span class="kind">Wiki</span></a>
+    <a class="brand" href="../" aria-label="Mira wiki, home"><img src="../img/mark.svg" alt="" width="28" height="28">Mira <span class="kind">Wiki</span></a>
     <nav aria-label="Mira">
       <a href="https://miracinema.app/">Website</a>
-      <a href="https://miracinema.app/#download">Download</a>
       <a href="https://discord.miracinema.app">Discord</a>
     </nav>
-    <a class="lang" href="../fr/together/" hreflang="fr" lang="fr">FR</a>
+    <a class="lang" href="../fr/together/" hreflang="fr" lang="fr" aria-label="Français">FR</a>
+    <a class="get" href="https://miracinema.app/#download">Download</a>
   </header>
 
   <div class="wiki wrap">
-    <aside class="side">
+    <aside class="side" id="side">
+      <button class="shut" type="button" aria-label="Close" hidden><svg class="icon" aria-hidden="true"><use href="../img/icons.svg#close"/></svg></button>
       <form class="find" role="search" hidden>
-        <label class="field"><svg class="icon" aria-hidden="true"><use href="../img/icons.svg#search"/></svg><span class="visually-hidden">Search the wiki</span><input type="search" placeholder="Search…" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="found" aria-autocomplete="list"><kbd class="hint" aria-hidden="true">/</kbd></label>
+        <label class="field"><svg class="icon" aria-hidden="true"><use href="../img/icons.svg#search"/></svg><span class="visually-hidden">Search the wiki</span><input type="search" placeholder="Search" autocomplete="off" spellcheck="false" enterkeyhint="go" role="combobox" aria-expanded="false" aria-controls="found" aria-autocomplete="list"><kbd class="hint" aria-hidden="true">/</kbd></label>
         <ul class="found" id="found" role="listbox" hidden></ul>
         <p class="nothing" role="status"></p>
       </form>
       <details class="pages" open>
-        <summary>Pages<span class="where">Watch together</span></summary>
-        <nav aria-label="Pages"><ul><li><p class="group">Start</p><ul><li><a href="../">Welcome</a></li><li><a href="../windows/">Windows</a></li><li><a href="../mac/">Mac</a></li><li><a href="../iphone/">iPhone and iPad</a></li></ul></li><li><p class="group">Your server</p><ul><li><a href="../jellyfin/">Set up Jellyfin</a></li><li><a href="../sign-in/">Sign in</a></li><li><a href="../away/">Away from home</a></li><li><a href="../family/">Family &amp; friends</a></li><li><a href="../downloads/">Downloads</a></li></ul></li><li><p class="group">Watching</p><ul><li><a href="../library/">Your library</a></li><li><a href="../player/">The player</a></li><li><a href="../subtitles/">Audio and subtitles</a></li><li><a href="./" aria-current="page">Watch together</a></li><li><a href="../anime-lists/">Anime lists</a></li><li><a href="../discord/">Discord</a></li></ul></li><li><p class="group">Help</p><ul><li><a href="../settings/">Settings</a></li><li><a href="../privacy/">Privacy</a></li><li><a href="../verify/">Verify</a></li><li><a href="../troubleshooting/">Troubleshooting</a></li><li><a href="../faq/">FAQ</a></li></ul></li></ul></nav>
+        <summary>All pages</summary>
+        <nav aria-label="Pages"><ul><li><p class="group">Start</p><ul><li><a href="../">Welcome</a></li><li><a href="../windows/">Windows</a></li><li><a href="../mac/">Mac</a></li><li><a href="../iphone/">iPhone and iPad</a></li></ul></li><li><p class="group">Your server</p><ul><li><a href="../jellyfin/">Set up Jellyfin</a></li><li><a href="../sign-in/">Sign in</a></li><li><a href="../away/">Away from home</a></li><li><a href="../family/">Family &amp; friends</a></li><li><a href="../downloads/">Downloads</a></li></ul></li><li><p class="group">Watching</p><ul><li><a href="../library/">Your library</a></li><li><a href="../discover/">Discover</a></li><li><a href="../player/">The player</a></li><li><a href="../subtitles/">Audio and subtitles</a></li><li><a href="./" aria-current="page">Watch together</a><ul class="parts" aria-label="On this page"><li><a href="#with-your-own-accounts">With your own accounts</a></li><li><a href="#your-party-link">Your party link</a></li><li><a href="#good-to-know">Good to know</a></li></ul></li><li><a href="../anime-lists/">Anime lists</a></li><li><a href="../discord/">Discord</a></li></ul></li><li><p class="group">Help</p><ul><li><a href="../settings/">Settings</a></li><li><a href="../privacy/">Privacy</a></li><li><a href="../verify/">Verify</a></li><li><a href="../troubleshooting/">Troubleshooting</a></li><li><a href="../faq/">FAQ</a></li></ul></li></ul></nav>
       </details>
     </aside>
 
     <main id="main" class="doc">
       <header class="doc-head">
-        <p class="crumb">Watching</p>
-        <h1>Watch together</h1>
-        <p class="lede">Watch the same film at the same second as friends, each at home, with your party link, even without an account or Tailscale.</p>
-        <ul class="platforms" aria-label="For"><li>Windows</li><li>Mac</li><li>iPhone</li></ul>
+        <div>
+          <h1>Watch together</h1>
+          <p class="lede">Watch the same film at the same second as friends, each at home, with your party link, even without an account or Tailscale.</p>
+          
+        </div>
+        <fieldset class="device" hidden><legend class="visually-hidden">Your device</legend><label><input type="radio" name="device" value="windows"><span>Windows</span></label><label><input type="radio" name="device" value="mac"><span>Mac</span></label><label><input type="radio" name="device" value="iphone"><span>iPhone</span></label></fieldset>
       </header>
-      <nav class="toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#with-your-own-accounts">With your own accounts</a></li><li><a href="#your-party-link">Your party link</a></li><li><a href="#good-to-know">Good to know</a></li></ol></nav>
       <article class="prose">
 <p>Watch together keeps several devices on the same film, at the same second: when someone pauses, skips or goes to the next episode, everyone follows. It uses Jellyfin's own SyncPlay, so it works between Mira for Windows, Mac and iPhone.</p>
 <h2 id="with-your-own-accounts">With your own accounts<a class="anchor" href="#with-your-own-accounts" aria-label="Link to this section">#</a></h2>
 <p>For people who already have an account on your Jellyfin (your household, a friend you added):</p>
-<ol><li>On a title's page, <strong>Watch together → Create a group and invite…</strong>.</li><li>The others see the group on their Home, on the banner (under it on iPhone), and <strong>Join</strong>. Or send them the link Mira gives: opened where they have Mira, it brings them into the group. Without Mira's extension on your Jellyfin, it is a <code>mira://</code> link, which opens only on a device with Mira; with the extension, it is your party link.</li><li><strong>Play</strong> becomes <strong>Play for the group</strong>: it starts for everyone, from your progress. Pick another title while in the group and Mira asks before replacing the group's title.</li></ol>
+<ol><li>On a title's page, <strong>Watch together → Create a group and invite…</strong>.</li><li>The others see the group on their Home, on the banner (under it on iPhone), and <strong>Join</strong>. Or send them the link Mira gives: opened where they have Mira, it brings them into the group. Without Mira's extension on your Jellyfin, it is a <code>mira://</code> link, which opens only on a device with Mira; with the extension, it is your party link.</li><li><strong>Play</strong> becomes <strong>Start for the group</strong>: it starts for everyone, from your progress. Pick another title while in the group and Mira asks before replacing the group's title.</li></ol>
+<figure class="fig split"><div class="shot s-join-windows first on-windows on-mac"><div class="pics"><div class="pic whole"><div class="glass"><img src="../img/wiki/join-windows-half.webp" srcset="../img/wiki/join-windows-half.webp 600w, ../img/wiki/join-windows.webp 1200w" sizes="(max-width: 760px) 92vw, 560px" width="1200" height="591" alt="Windows: A group, seen from someone else's Mira: on Home on a computer, on the title's page on an iPhone." loading="lazy" decoding="async"></div><span class="n p1 end" aria-hidden="true">1<span class="tip"><b>Who is watching</b> Their names, as soon as a group starts</span></span><span class="n p2 end" aria-hidden="true">2<span class="tip"><b>Join</b> The same film, at the same second</span></span></div></div><p class="note"><span class="only-mac">Shown on Windows.</span></p><ol class="legend"><li class="l1"><b class="n" aria-hidden="true">1</b><div><strong>Who is watching</strong><span>Their names, as soon as a group starts</span></div></li><li class="l2"><b class="n" aria-hidden="true">2</b><div><strong><strong>Join</strong></strong><span>The same film, at the same second</span></div></li></ol></div><!--/shot--><div class="shot s-join-iphone tall on-iphone" data-again><div class="pics"><div class="pic whole"><div class="glass"><img src="../img/wiki/join-iphone-half.webp" srcset="../img/wiki/join-iphone-half.webp 390w, ../img/wiki/join-iphone.webp 780w" sizes="(max-width: 760px) 78vw, 330px" width="780" height="1696" alt="iPhone: A group, seen from someone else's Mira: on Home on a computer, on the title's page on an iPhone." loading="lazy" decoding="async"></div><span class="n p1 end" aria-hidden="true">1<span class="tip"><b>Who is watching</b> Their names, as soon as a group starts</span></span><span class="n p2 end" aria-hidden="true">2<span class="tip"><b>Resume for the group</b> For everyone, from your progress</span></span><span class="n p3" aria-hidden="true">3<span class="tip"><b>Invite</b> The link to send</span></span><span class="n p4 end" aria-hidden="true">4<span class="tip"><b>Leave the group</b> The others go on</span></span><span class="n p5 end" aria-hidden="true">5<span class="tip"><b>Group</b> Who is in it, from any page</span></span></div></div><ol class="legend"><li class="l1"><b class="n" aria-hidden="true">1</b><div><strong>Who is watching</strong><span>Their names, as soon as a group starts</span></div></li><li class="l2"><b class="n" aria-hidden="true">2</b><div><strong><strong>Resume for the group</strong></strong><span>For everyone, from your progress</span></div></li><li class="l3"><b class="n" aria-hidden="true">3</b><div><strong><strong>Invite</strong></strong><span>The link to send</span></div></li><li class="l4"><b class="n" aria-hidden="true">4</b><div><strong><strong>Leave the group</strong></strong><span>The others go on</span></div></li><li class="l5"><b class="n" aria-hidden="true">5</b><div><strong><strong>Group</strong></strong><span>Who is in it, from any page</span></div></li></ol></div><!--/shot--></figure>
 <p>While you are in a group, the player says what the group is doing (&quot;Waiting for someone in the group…&quot;, &quot;Paused for the group&quot;), and an icon shows how many are in it. <strong>Leave the group</strong> when you are done.</p>
 <h2 id="your-party-link">Your party link<a class="anchor" href="#your-party-link" aria-label="Link to this section">#</a></h2>
 <p>Your party is a link, always the same, that brings a friend straight into your group, <strong>even without an account on your Jellyfin and without Tailscale</strong>. Find it in <strong>Settings → Family &amp; friends → Friends → Your party link</strong>, and <strong>Copy</strong> it.</p>
@@ -82,11 +87,17 @@
 <h2 id="good-to-know">Good to know<a class="anchor" href="#good-to-know" aria-label="Link to this section">#</a></h2>
 <ul><li>Use the latest Mira on every device. Groups between your own accounts work on any Jellyfin; the party link and its guests need Mira's extension on the host's Jellyfin (see <a href="../jellyfin/#get-the-server-ready">Set up Jellyfin</a>).</li><li>Each device plays from Jellyfin on its own. A friend far away needs a connection fast enough for the file, or a lower <strong>Quality</strong> in their player (see <a href="../player/#away-from-home-quality">The player</a>).</li><li>Someone who loads more slowly holds the group for a moment: Mira says &quot;Loading for the group…&quot; rather than leaving them behind.</li><li>While the group plays, each device checks every second where the group is and quietly plays a little faster or slower until it is back in step, or jumps when it is 3 seconds or more away. Nothing is said to the group.</li><li>To bring a friend into a film already playing (Windows and Mac): <strong>⋮ → Invite</strong> in the player makes the group from where the film is and copies its link.</li></ul>
       </article>
+      
       <footer class="doc-foot">
-        <nav class="pager" aria-label="Pages"><a class="previous" href="../subtitles/" rel="prev"><span>Previous</span>Audio and subtitles</a><a class="next" href="../anime-lists/" rel="next"><span>Next</span>Anime lists</a></nav>
+        <nav class="pager" aria-label="Previous and next page"><a class="previous" href="../subtitles/" rel="prev"><span>Previous</span>Audio and subtitles</a><a class="next" href="../anime-lists/" rel="next"><span>Next</span>Anime lists</a></nav>
         <p class="help"><a href="https://github.com/sasou-web/Mira/blob/main/wiki/en/together.md"><svg class="icon" aria-hidden="true"><use href="../img/icons.svg#pencil"/></svg>Edit this page on GitHub</a><a href="https://discord.miracinema.app"><svg class="icon" aria-hidden="true"><use href="../img/icons.svg#users"/></svg>Ask on Discord</a></p>
       </footer>
     </main>
+  </div>
+
+  <div class="dock" hidden>
+    <button type="button" class="to-find" aria-controls="side" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="../img/icons.svg#search"/></svg>Search</button>
+    <button type="button" class="to-pages" aria-controls="side" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="../img/icons.svg#stack"/></svg><span>Watch together</span></button>
   </div>
 
   <footer class="foot wrap">

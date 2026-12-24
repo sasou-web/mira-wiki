@@ -27,42 +27,46 @@
   <link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
   <link rel="preload" href="../../fonts/nunito.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../../css/wiki.css">
+  <link rel="stylesheet" href="../../css/figures.css">
+  <script src="../../js/device.js"></script>
   <script src="../../js/wiki.js" defer></script>
 </head>
-<body class="wiki-page" data-search="../search.json" data-copy="Copier" data-copied="Copié" data-none="Rien trouvé pour">
+<body class="page" data-search="../search.json" data-copy="Copier" data-copied="Copié" data-none="Rien trouvé pour « {0} »">
   <a class="skip" href="#main">Aller au contenu</a>
 
   <header class="bar wrap">
-    <a class="brand" href="../" aria-label="Wiki de Mira, accueil"><img src="../../img/mark.svg" alt="" width="26" height="26">Mira <span class="kind">Wiki</span></a>
+    <a class="brand" href="../" aria-label="Wiki de Mira, accueil"><img src="../../img/mark.svg" alt="" width="28" height="28">Mira <span class="kind">Wiki</span></a>
     <nav aria-label="Mira">
       <a href="https://miracinema.app/fr/">Site</a>
-      <a href="https://miracinema.app/fr/#download">Télécharger</a>
       <a href="https://discord.miracinema.app">Discord</a>
     </nav>
-    <a class="lang" href="../../away/" hreflang="en" lang="en">EN</a>
+    <a class="lang" href="../../away/" hreflang="en" lang="en" aria-label="English">EN</a>
+    <a class="get" href="https://miracinema.app/fr/#download">Télécharger</a>
   </header>
 
   <div class="wiki wrap">
-    <aside class="side">
+    <aside class="side" id="side">
+      <button class="shut" type="button" aria-label="Fermer" hidden><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#close"/></svg></button>
       <form class="find" role="search" hidden>
-        <label class="field"><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#search"/></svg><span class="visually-hidden">Chercher dans le wiki</span><input type="search" placeholder="Chercher…" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="found" aria-autocomplete="list"><kbd class="hint" aria-hidden="true">/</kbd></label>
+        <label class="field"><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#search"/></svg><span class="visually-hidden">Chercher dans le wiki</span><input type="search" placeholder="Chercher" autocomplete="off" spellcheck="false" enterkeyhint="go" role="combobox" aria-expanded="false" aria-controls="found" aria-autocomplete="list"><kbd class="hint" aria-hidden="true">/</kbd></label>
         <ul class="found" id="found" role="listbox" hidden></ul>
         <p class="nothing" role="status"></p>
       </form>
       <details class="pages" open>
-        <summary>Pages<span class="where">Hors de chez toi</span></summary>
-        <nav aria-label="Pages"><ul><li><p class="group">Bien démarrer</p><ul><li><a href="../">Bienvenue</a></li><li><a href="../windows/">Windows</a></li><li><a href="../mac/">Mac</a></li><li><a href="../iphone/">iPhone et iPad</a></li></ul></li><li><p class="group">Ton serveur</p><ul><li><a href="../jellyfin/">Préparer Jellyfin</a></li><li><a href="../sign-in/">Se connecter</a></li><li><a href="./" aria-current="page">Hors de chez toi</a></li><li><a href="../family/">Famille &amp; amis</a></li><li><a href="../downloads/">Téléchargements</a></li></ul></li><li><p class="group">Regarder</p><ul><li><a href="../library/">Ta bibliothèque</a></li><li><a href="../player/">Le lecteur</a></li><li><a href="../subtitles/">Audio et sous-titres</a></li><li><a href="../together/">Regarder ensemble</a></li><li><a href="../anime-lists/">Listes d’anime</a></li><li><a href="../discord/">Discord</a></li></ul></li><li><p class="group">Aide</p><ul><li><a href="../settings/">Réglages</a></li><li><a href="../privacy/">Vie privée</a></li><li><a href="../verify/">Vérifier</a></li><li><a href="../troubleshooting/">Dépannage</a></li><li><a href="../faq/">Questions</a></li></ul></li></ul></nav>
+        <summary>Toutes les pages</summary>
+        <nav aria-label="Pages"><ul><li><p class="group">Bien démarrer</p><ul><li><a href="../">Bienvenue</a></li><li><a href="../windows/">Windows</a></li><li><a href="../mac/">Mac</a></li><li><a href="../iphone/">iPhone et iPad</a></li></ul></li><li><p class="group">Ton serveur</p><ul><li><a href="../jellyfin/">Préparer Jellyfin</a></li><li><a href="../sign-in/">Se connecter</a></li><li><a href="./" aria-current="page">Hors de chez toi</a><ul class="parts" aria-label="Sur cette page"><li><a href="#sur-le-pc-de-jellyfin">Sur le PC de Jellyfin</a></li><li><a href="#sur-tes-autres-appareils">Sur tes autres appareils</a></li><li><a href="#que-ca-continue-de-marcher">Que ça continue de marcher</a></li><li><a href="#un-ami-sans-tailscale">Un ami sans Tailscale</a></li></ul></li><li><a href="../family/">Famille &amp; amis</a></li><li><a href="../downloads/">Téléchargements</a></li></ul></li><li><p class="group">Regarder</p><ul><li><a href="../library/">Ta bibliothèque</a></li><li><a href="../discover/">Découvrir</a></li><li><a href="../player/">Le lecteur</a></li><li><a href="../subtitles/">Audio et sous-titres</a></li><li><a href="../together/">Regarder ensemble</a></li><li><a href="../anime-lists/">Listes d’anime</a></li><li><a href="../discord/">Discord</a></li></ul></li><li><p class="group">Aide</p><ul><li><a href="../settings/">Réglages</a></li><li><a href="../privacy/">Vie privée</a></li><li><a href="../verify/">Vérifier</a></li><li><a href="../troubleshooting/">Dépannage</a></li><li><a href="../faq/">Questions</a></li></ul></li></ul></nav>
       </details>
     </aside>
 
     <main id="main" class="doc">
       <header class="doc-head">
-        <p class="crumb">Ton serveur</p>
-        <h1>Hors de chez toi</h1>
-        <p class="lede">Joindre ton Jellyfin de partout avec Tailscale, intégré à Mira sous Windows, Mac et iPhone, sans rien ouvrir sur Internet.</p>
-        <ul class="platforms" aria-label="Pour"><li>Windows</li><li>Mac</li><li>iPhone</li></ul>
+        <div>
+          <h1>Hors de chez toi</h1>
+          <p class="lede">Joindre ton Jellyfin de partout avec Tailscale, intégré à Mira sous Windows, Mac et iPhone, sans rien ouvrir sur Internet.</p>
+          
+        </div>
+        
       </header>
-      <nav class="toc" aria-label="Sur cette page"><p>Sur cette page</p><ol><li><a href="#sur-le-pc-de-jellyfin">Sur le PC de Jellyfin</a></li><li><a href="#sur-tes-autres-appareils">Sur tes autres appareils</a></li><li><a href="#que-ca-continue-de-marcher">Que ça continue de marcher</a></li><li><a href="#un-ami-sans-tailscale">Un ami sans Tailscale</a></li></ol></nav>
       <article class="prose">
 <p>À la maison, Mira joint Jellyfin en direct. Ailleurs, il passe par <strong>Tailscale</strong> : un réseau privé gratuit entre tes propres appareils, chiffré de bout en bout. Jellyfin reste fermé au reste d’Internet.</p>
 <aside class="callout warning"><p class="label"><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#warning"/></svg>Attention</p><p>N’ouvre pas de port sur ta box pour joindre Jellyfin : il serait exposé à tout Internet. Tailscale fait le même travail sans ce risque.</p></aside>
@@ -74,7 +78,7 @@
 <p>Chaque appareil peut soit avoir l’app Tailscale, soit utiliser <strong>Tailscale intégré</strong>, qui est dans Mira. Tailscale intégré fait de Mira un appareil de plus sur ton réseau Tailscale, seulement pendant que Mira est ouvert. Quand l’app Tailscale est connectée sur un appareil, Mira passe par elle et ne propose pas le sien.</p>
 <h3 id="sous-windows-et-mac">Sous Windows et Mac<a class="anchor" href="#sous-windows-et-mac" aria-label="Lien vers cette partie">#</a></h3>
 <ol><li>À l’écran de connexion, tape l’adresse Tailscale du PC de Jellyfin (<code>100.x.y.z</code>) ou son nom. Mira propose <strong>Se connecter à Tailscale</strong> ; il le fait aussi quand il ne trouve aucun serveur.</li><li>Ton navigateur ouvre la page de connexion de Tailscale. Connecte-toi avec le compte du PC de Jellyfin.</li><li>Si ton réseau Tailscale fait approuver chaque nouvel appareil, approuve <code>mira-&lt;nom de l’ordinateur&gt;</code> dans sa console (<strong>Ouvrir la console de Tailscale</strong>).</li><li>Si le pare-feu demande d’autoriser le Tailscale de Mira, accepte : la connexion directe est plus rapide. Refuser marche aussi, par un relais de Tailscale.</li><li>Connecte-toi à Jellyfin comme d’habitude.</li></ol>
-<p>Mira rejoint ensuite ton réseau Tailscale à chaque ouverture et le quitte à la fermeture. <strong>Réglages → Famille &amp; amis → Loin de chez toi → Toi, sur ce PC</strong> montre son état et le chemin que prend Mira : <strong>À la maison (direct)</strong>, <strong>Par l’app Tailscale</strong> ou <strong>Par Tailscale intégré</strong>.</p>
+<p>Mira rejoint ensuite ton réseau Tailscale à chaque ouverture et le quitte à la fermeture. <strong>Réglages → Famille &amp; amis → Loin de chez toi → Toi, sur ce PC</strong> (ou <strong>Toi, sur ce Mac</strong>) montre son état et le chemin que prend Mira : <strong>À la maison (direct)</strong>, <strong>Par l’app Tailscale</strong> ou <strong>Par Tailscale intégré</strong>.</p>
 <h3 id="sur-iphone-et-ipad">Sur iPhone et iPad<a class="anchor" href="#sur-iphone-et-ipad" aria-label="Lien vers cette partie">#</a></h3>
 <ol><li>Mira → <strong>Réglages → Loin de chez toi</strong> → active <strong>Tailscale intégré</strong>, puis <strong>Se connecter à Tailscale</strong>. Pas encore connecté à Jellyfin : à l’écran de connexion, <strong>Ailleurs : Tailscale intégré</strong>.</li><li>La page de Tailscale s’ouvre par-dessus Mira : connecte-toi avec le compte du PC de Jellyfin. Mira la referme dès que l’iPhone est connecté. Ton mot de passe Tailscale reste sur la page de Tailscale.</li><li>Si ton réseau fait approuver chaque nouvel appareil, approuve <code>mira-iphone</code> dans la <a href="https://login.tailscale.com/admin/machines" rel="noopener">console</a>.</li><li>Depuis l’écran de connexion, Mira trouve Jellyfin sur ton réseau Tailscale. Déjà connecté : rien d’autre à faire. Quand le Wi-Fi ne mène pas à Jellyfin, Mira passe par Tailscale intégré.</li></ol>
 <p><strong>Réglages → Loin de chez toi → Chemin vers Jellyfin</strong> dit par où passe Mira, et si le PC de Jellyfin est en ligne sur Tailscale. Aucun profil VPN n’est nécessaire : ça marche avec AltStore Classic et un identifiant Apple gratuit. Par Tailscale intégré, une vidéo envoyée en AirPlay reste lue par l’iPhone : le téléviseur ne peut pas joindre Jellyfin par lui.</p>
@@ -89,11 +93,17 @@
 <h2 id="un-ami-sans-tailscale">Un ami sans Tailscale<a class="anchor" href="#un-ami-sans-tailscale" aria-label="Lien vers cette partie">#</a></h2>
 <p>Pour regarder avec quelqu’un qui n’est pas sur ton réseau Tailscale, envoie-lui ton <a href="../together/">lien de party</a> : il n’ouvre à Internet que Mira, par Tailscale Funnel, jamais le reste de Jellyfin.</p>
       </article>
+      
       <footer class="doc-foot">
-        <nav class="pager" aria-label="Pages"><a class="previous" href="../sign-in/" rel="prev"><span>Précédent</span>Se connecter</a><a class="next" href="../family/" rel="next"><span>Suivant</span>Famille &amp; amis</a></nav>
+        <nav class="pager" aria-label="Page d’avant et page d’après"><a class="previous" href="../sign-in/" rel="prev"><span>Précédent</span>Se connecter</a><a class="next" href="../family/" rel="next"><span>Suivant</span>Famille &amp; amis</a></nav>
         <p class="help"><a href="https://github.com/sasou-web/Mira/blob/main/wiki/fr/away.md"><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#pencil"/></svg>Modifier cette page sur GitHub</a><a href="https://discord.miracinema.app"><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#users"/></svg>Demander sur Discord</a></p>
       </footer>
     </main>
+  </div>
+
+  <div class="dock" hidden>
+    <button type="button" class="to-find" aria-controls="side" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#search"/></svg>Chercher</button>
+    <button type="button" class="to-pages" aria-controls="side" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#stack"/></svg><span>Hors de chez toi</span></button>
   </div>
 
   <footer class="foot wrap">

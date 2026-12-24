@@ -27,44 +27,48 @@
   <link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
   <link rel="preload" href="../../fonts/nunito.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../../css/wiki.css">
+  <link rel="stylesheet" href="../../css/figures.css">
+  <script src="../../js/device.js"></script>
   <script src="../../js/wiki.js" defer></script>
 </head>
-<body class="wiki-page" data-search="../search.json" data-copy="Copier" data-copied="Copié" data-none="Rien trouvé pour">
+<body class="page" data-search="../search.json" data-copy="Copier" data-copied="Copié" data-none="Rien trouvé pour « {0} »">
   <a class="skip" href="#main">Aller au contenu</a>
 
   <header class="bar wrap">
-    <a class="brand" href="../" aria-label="Wiki de Mira, accueil"><img src="../../img/mark.svg" alt="" width="26" height="26">Mira <span class="kind">Wiki</span></a>
+    <a class="brand" href="../" aria-label="Wiki de Mira, accueil"><img src="../../img/mark.svg" alt="" width="28" height="28">Mira <span class="kind">Wiki</span></a>
     <nav aria-label="Mira">
       <a href="https://miracinema.app/fr/">Site</a>
-      <a href="https://miracinema.app/fr/#download">Télécharger</a>
       <a href="https://discord.miracinema.app">Discord</a>
     </nav>
-    <a class="lang" href="../../verify/" hreflang="en" lang="en">EN</a>
+    <a class="lang" href="../../verify/" hreflang="en" lang="en" aria-label="English">EN</a>
+    <a class="get" href="https://miracinema.app/fr/#download">Télécharger</a>
   </header>
 
   <div class="wiki wrap">
-    <aside class="side">
+    <aside class="side" id="side">
+      <button class="shut" type="button" aria-label="Fermer" hidden><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#close"/></svg></button>
       <form class="find" role="search" hidden>
-        <label class="field"><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#search"/></svg><span class="visually-hidden">Chercher dans le wiki</span><input type="search" placeholder="Chercher…" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="found" aria-autocomplete="list"><kbd class="hint" aria-hidden="true">/</kbd></label>
+        <label class="field"><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#search"/></svg><span class="visually-hidden">Chercher dans le wiki</span><input type="search" placeholder="Chercher" autocomplete="off" spellcheck="false" enterkeyhint="go" role="combobox" aria-expanded="false" aria-controls="found" aria-autocomplete="list"><kbd class="hint" aria-hidden="true">/</kbd></label>
         <ul class="found" id="found" role="listbox" hidden></ul>
         <p class="nothing" role="status"></p>
       </form>
       <details class="pages" open>
-        <summary>Pages<span class="where">Vérifier</span></summary>
-        <nav aria-label="Pages"><ul><li><p class="group">Bien démarrer</p><ul><li><a href="../">Bienvenue</a></li><li><a href="../windows/">Windows</a></li><li><a href="../mac/">Mac</a></li><li><a href="../iphone/">iPhone et iPad</a></li></ul></li><li><p class="group">Ton serveur</p><ul><li><a href="../jellyfin/">Préparer Jellyfin</a></li><li><a href="../sign-in/">Se connecter</a></li><li><a href="../away/">Hors de chez toi</a></li><li><a href="../family/">Famille &amp; amis</a></li><li><a href="../downloads/">Téléchargements</a></li></ul></li><li><p class="group">Regarder</p><ul><li><a href="../library/">Ta bibliothèque</a></li><li><a href="../player/">Le lecteur</a></li><li><a href="../subtitles/">Audio et sous-titres</a></li><li><a href="../together/">Regarder ensemble</a></li><li><a href="../anime-lists/">Listes d’anime</a></li><li><a href="../discord/">Discord</a></li></ul></li><li><p class="group">Aide</p><ul><li><a href="../settings/">Réglages</a></li><li><a href="../privacy/">Vie privée</a></li><li><a href="./" aria-current="page">Vérifier</a></li><li><a href="../troubleshooting/">Dépannage</a></li><li><a href="../faq/">Questions</a></li></ul></li></ul></nav>
+        <summary>Toutes les pages</summary>
+        <nav aria-label="Pages"><ul><li><p class="group">Bien démarrer</p><ul><li><a href="../">Bienvenue</a></li><li><a href="../windows/">Windows</a></li><li><a href="../mac/">Mac</a></li><li><a href="../iphone/">iPhone et iPad</a></li></ul></li><li><p class="group">Ton serveur</p><ul><li><a href="../jellyfin/">Préparer Jellyfin</a></li><li><a href="../sign-in/">Se connecter</a></li><li><a href="../away/">Hors de chez toi</a></li><li><a href="../family/">Famille &amp; amis</a></li><li><a href="../downloads/">Téléchargements</a></li></ul></li><li><p class="group">Regarder</p><ul><li><a href="../library/">Ta bibliothèque</a></li><li><a href="../discover/">Découvrir</a></li><li><a href="../player/">Le lecteur</a></li><li><a href="../subtitles/">Audio et sous-titres</a></li><li><a href="../together/">Regarder ensemble</a></li><li><a href="../anime-lists/">Listes d’anime</a></li><li><a href="../discord/">Discord</a></li></ul></li><li><p class="group">Aide</p><ul><li><a href="../settings/">Réglages</a></li><li><a href="../privacy/">Vie privée</a></li><li><a href="./" aria-current="page">Vérifier</a><ul class="parts" aria-label="Sur cette page"><li><a href="#1-comparer-le-sha-256">1. Comparer le SHA-256</a></li><li><a href="#2-verifier-d-ou-il-vient">2. Vérifier d’où il vient</a></li><li><a href="#3-le-chercher-sur-virustotal">3. Le chercher sur VirusTotal</a></li><li><a href="#4-ou-laisser-un-gestionnaire-de-paquets-verifier-pour-toi">4. Ou laisser un gestionnaire de paquets vérifier pour toi</a></li><li><a href="#ce-que-mira-verifie-lui-meme">Ce que Mira vérifie lui-même</a></li><li><a href="#le-code">Le code</a></li></ul></li><li><a href="../troubleshooting/">Dépannage</a></li><li><a href="../faq/">Questions</a></li></ul></li></ul></nav>
       </details>
     </aside>
 
     <main id="main" class="doc">
       <header class="doc-head">
-        <p class="crumb">Aide</p>
-        <h1>Vérifier ton téléchargement</h1>
-        <p class="lede">Pourquoi Windows et macOS préviennent pour Mira, et trois façons de vérifier que le fichier reçu est bien celui publié.</p>
-        <ul class="platforms" aria-label="Pour"><li>Windows</li><li>Mac</li><li>iPhone</li></ul>
+        <div>
+          <h1>Vérifier ton téléchargement</h1>
+          <p class="lede">Pourquoi Windows et macOS préviennent pour Mira, et trois façons de vérifier que le fichier reçu est bien celui publié.</p>
+          
+        </div>
+        
       </header>
-      <nav class="toc" aria-label="Sur cette page"><p>Sur cette page</p><ol><li><a href="#1-comparer-le-sha-256">1. Comparer le SHA-256</a></li><li><a href="#2-verifier-d-ou-il-vient">2. Vérifier d’où il vient</a></li><li><a href="#3-le-chercher-sur-virustotal">3. Le chercher sur VirusTotal</a></li><li><a href="#4-ou-laisser-un-gestionnaire-de-paquets-verifier-pour-toi">4. Ou laisser un gestionnaire de paquets vérifier pour toi</a></li><li><a href="#ce-que-mira-verifie-elle-meme">Ce que Mira vérifie elle-même</a></li><li><a href="#le-code">Le code</a></li></ol></nav>
       <article class="prose">
-<p>Les fichiers de Mira ne sont pas encore signés par un certificat payant. Windows SmartScreen et Gatekeeper de macOS préviennent pour toute app qu’ils ne connaissent pas, signée ou non : un fichier non signé repart sans réputation à chaque nouvelle version. L’avertissement ne dit rien du fichier lui-même. Voici comment le vérifier, en une minute.</p>
+<p>Les fichiers de Mira ne sont pas encore signés par un certificat payant. Windows SmartScreen et Gatekeeper de macOS préviennent pour toute app qu’ils ne connaissent pas, signée ou non : un fichier non signé repart sans réputation à chaque nouvelle version. L’avertissement ne dit rien du fichier lui-même. Voici comment le vérifier, en une minute. Sur certains PC sous Windows 11, une autre protection bloque carrément les apps non signées : voir <a href="../windows/#si-le-controle-intelligent-des-applications-bloque-mira">Si le Contrôle intelligent des applications bloque Mira</a>.</p>
 <h2 id="1-comparer-le-sha-256">1. Comparer le SHA-256<a class="anchor" href="#1-comparer-le-sha-256" aria-label="Lien vers cette partie">#</a></h2>
 <p>Chaque fichier d’une version a son <code>.sha256</code> à côté de lui, publié au même moment, dans une version qui ne peut plus être modifiée (releases immuables de GitHub : une fois sortie, personne ne peut remplacer un fichier, même pas le mainteneur).</p>
 <p>Windows, dans PowerShell :</p>
@@ -82,16 +86,22 @@ gh release verify v0.9.33 -R sasou-web/Mira</code></pre></div>
 <aside class="callout note"><p class="label"><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#info"/></svg>À savoir</p><p>Un programme tout neuf et non signé reçoit parfois un verdict « apprentissage automatique » (un nom qui finit par <code>!ml</code>) d’un seul moteur. C’est un faux positif connu sur les fichiers neufs non signés ; regarde le score entier, pas une ligne.</p></aside>
 <h2 id="4-ou-laisser-un-gestionnaire-de-paquets-verifier-pour-toi">4. Ou laisser un gestionnaire de paquets vérifier pour toi<a class="anchor" href="#4-ou-laisser-un-gestionnaire-de-paquets-verifier-pour-toi" aria-label="Lien vers cette partie">#</a></h2>
 <ul><li><strong>Mac</strong> : <code>brew install --cask sasou-web/mira/mira</code> depuis <a href="https://github.com/sasou-web/homebrew-mira" rel="noopener">le tap Homebrew de Mira</a> : Homebrew vérifie lui-même le SHA-256 de l’image. Voir <a href="../mac/#avec-homebrew">Installer sur Mac</a>.</li><li><strong>Windows</strong> : winget arrive ; d’ici là, l’installateur de la version.</li></ul>
-<h2 id="ce-que-mira-verifie-elle-meme">Ce que Mira vérifie elle-même<a class="anchor" href="#ce-que-mira-verifie-elle-meme" aria-label="Lien vers cette partie">#</a></h2>
-<p>Une fois installée, Mira se met à jour seule : elle n’installe qu’une version dont le manifeste est signé par la clé de Mira et dont les fichiers ont la taille et le SHA-256 annoncés. Voir <a href="../windows/#mises-a-jour">Installer sur Windows</a> et <a href="../mac/#mises-a-jour">Installer sur Mac</a>.</p>
+<h2 id="ce-que-mira-verifie-lui-meme">Ce que Mira vérifie lui-même<a class="anchor" href="#ce-que-mira-verifie-lui-meme" aria-label="Lien vers cette partie">#</a></h2>
+<p>Une fois installé, Mira se met à jour seul : il n’installe qu’une version dont le manifeste est signé par la clé de Mira et dont les fichiers ont la taille et le SHA-256 annoncés. Voir <a href="../windows/#mises-a-jour">Installer sur Windows</a> et <a href="../mac/#mises-a-jour">Installer sur Mac</a>.</p>
 <h2 id="le-code">Le code<a class="anchor" href="#le-code" aria-label="Lien vers cette partie">#</a></h2>
-<p>Mira est open source sous licence MIT : <a href="https://github.com/sasou-web/Mira" rel="noopener">github.com/sasou-web/Mira</a>. Ce qu’elle envoie et à qui : <a href="../privacy/">Confidentialité</a>. Un problème ? <a href="../privacy/#signaler-un-probleme">Signale-le</a>.</p>
+<p>Mira est open source sous licence MIT : <a href="https://github.com/sasou-web/Mira" rel="noopener">github.com/sasou-web/Mira</a>. Ce qu’il envoie et à qui : <a href="../privacy/">Vie privée</a>. Un problème ? <a href="../privacy/#signaler-un-probleme">Signale-le</a>.</p>
       </article>
+      
       <footer class="doc-foot">
-        <nav class="pager" aria-label="Pages"><a class="previous" href="../privacy/" rel="prev"><span>Précédent</span>Vie privée</a><a class="next" href="../troubleshooting/" rel="next"><span>Suivant</span>Dépannage</a></nav>
+        <nav class="pager" aria-label="Page d’avant et page d’après"><a class="previous" href="../privacy/" rel="prev"><span>Précédent</span>Vie privée</a><a class="next" href="../troubleshooting/" rel="next"><span>Suivant</span>Dépannage</a></nav>
         <p class="help"><a href="https://github.com/sasou-web/Mira/blob/main/wiki/fr/verify.md"><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#pencil"/></svg>Modifier cette page sur GitHub</a><a href="https://discord.miracinema.app"><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#users"/></svg>Demander sur Discord</a></p>
       </footer>
     </main>
+  </div>
+
+  <div class="dock" hidden>
+    <button type="button" class="to-find" aria-controls="side" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#search"/></svg>Chercher</button>
+    <button type="button" class="to-pages" aria-controls="side" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#stack"/></svg><span>Vérifier</span></button>
   </div>
 
   <footer class="foot wrap">

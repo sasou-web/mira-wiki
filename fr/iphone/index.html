@@ -27,47 +27,51 @@
   <link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
   <link rel="preload" href="../../fonts/nunito.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../../css/wiki.css">
+  <link rel="stylesheet" href="../../css/figures.css">
+  <script src="../../js/device.js"></script>
   <script src="../../js/wiki.js" defer></script>
 </head>
-<body class="wiki-page" data-search="../search.json" data-copy="Copier" data-copied="Copié" data-none="Rien trouvé pour">
+<body class="page" data-search="../search.json" data-copy="Copier" data-copied="Copié" data-none="Rien trouvé pour « {0} »">
   <a class="skip" href="#main">Aller au contenu</a>
 
   <header class="bar wrap">
-    <a class="brand" href="../" aria-label="Wiki de Mira, accueil"><img src="../../img/mark.svg" alt="" width="26" height="26">Mira <span class="kind">Wiki</span></a>
+    <a class="brand" href="../" aria-label="Wiki de Mira, accueil"><img src="../../img/mark.svg" alt="" width="28" height="28">Mira <span class="kind">Wiki</span></a>
     <nav aria-label="Mira">
       <a href="https://miracinema.app/fr/">Site</a>
-      <a href="https://miracinema.app/fr/#download">Télécharger</a>
       <a href="https://discord.miracinema.app">Discord</a>
     </nav>
-    <a class="lang" href="../../iphone/" hreflang="en" lang="en">EN</a>
+    <a class="lang" href="../../iphone/" hreflang="en" lang="en" aria-label="English">EN</a>
+    <a class="get" href="https://miracinema.app/fr/#download">Télécharger</a>
   </header>
 
   <div class="wiki wrap">
-    <aside class="side">
+    <aside class="side" id="side">
+      <button class="shut" type="button" aria-label="Fermer" hidden><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#close"/></svg></button>
       <form class="find" role="search" hidden>
-        <label class="field"><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#search"/></svg><span class="visually-hidden">Chercher dans le wiki</span><input type="search" placeholder="Chercher…" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="found" aria-autocomplete="list"><kbd class="hint" aria-hidden="true">/</kbd></label>
+        <label class="field"><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#search"/></svg><span class="visually-hidden">Chercher dans le wiki</span><input type="search" placeholder="Chercher" autocomplete="off" spellcheck="false" enterkeyhint="go" role="combobox" aria-expanded="false" aria-controls="found" aria-autocomplete="list"><kbd class="hint" aria-hidden="true">/</kbd></label>
         <ul class="found" id="found" role="listbox" hidden></ul>
         <p class="nothing" role="status"></p>
       </form>
       <details class="pages" open>
-        <summary>Pages<span class="where">iPhone et iPad</span></summary>
-        <nav aria-label="Pages"><ul><li><p class="group">Bien démarrer</p><ul><li><a href="../">Bienvenue</a></li><li><a href="../windows/">Windows</a></li><li><a href="../mac/">Mac</a></li><li><a href="./" aria-current="page">iPhone et iPad</a></li></ul></li><li><p class="group">Ton serveur</p><ul><li><a href="../jellyfin/">Préparer Jellyfin</a></li><li><a href="../sign-in/">Se connecter</a></li><li><a href="../away/">Hors de chez toi</a></li><li><a href="../family/">Famille &amp; amis</a></li><li><a href="../downloads/">Téléchargements</a></li></ul></li><li><p class="group">Regarder</p><ul><li><a href="../library/">Ta bibliothèque</a></li><li><a href="../player/">Le lecteur</a></li><li><a href="../subtitles/">Audio et sous-titres</a></li><li><a href="../together/">Regarder ensemble</a></li><li><a href="../anime-lists/">Listes d’anime</a></li><li><a href="../discord/">Discord</a></li></ul></li><li><p class="group">Aide</p><ul><li><a href="../settings/">Réglages</a></li><li><a href="../privacy/">Vie privée</a></li><li><a href="../verify/">Vérifier</a></li><li><a href="../troubleshooting/">Dépannage</a></li><li><a href="../faq/">Questions</a></li></ul></li></ul></nav>
+        <summary>Toutes les pages</summary>
+        <nav aria-label="Pages"><ul><li><p class="group">Bien démarrer</p><ul><li><a href="../">Bienvenue</a></li><li><a href="../windows/">Windows</a></li><li><a href="../mac/">Mac</a></li><li><a href="./" aria-current="page">iPhone et iPad</a><ul class="parts" aria-label="Sur cette page"><li><a href="#ce-que-ca-implique">Ce que ça implique</a></li><li><a href="#1-preparer-l-ordinateur-une-fois">1. Préparer l’ordinateur (une fois)</a></li><li><a href="#2-installer-altstore-sur-l-iphone-une-fois">2. Installer AltStore sur l’iPhone (une fois)</a></li><li><a href="#3-installer-mira">3. Installer Mira</a></li><li><a href="#au-quotidien">Au quotidien</a></li><li><a href="#si-ca-coince">Si ça coince</a></li></ul></li></ul></li><li><p class="group">Ton serveur</p><ul><li><a href="../jellyfin/">Préparer Jellyfin</a></li><li><a href="../sign-in/">Se connecter</a></li><li><a href="../away/">Hors de chez toi</a></li><li><a href="../family/">Famille &amp; amis</a></li><li><a href="../downloads/">Téléchargements</a></li></ul></li><li><p class="group">Regarder</p><ul><li><a href="../library/">Ta bibliothèque</a></li><li><a href="../discover/">Découvrir</a></li><li><a href="../player/">Le lecteur</a></li><li><a href="../subtitles/">Audio et sous-titres</a></li><li><a href="../together/">Regarder ensemble</a></li><li><a href="../anime-lists/">Listes d’anime</a></li><li><a href="../discord/">Discord</a></li></ul></li><li><p class="group">Aide</p><ul><li><a href="../settings/">Réglages</a></li><li><a href="../privacy/">Vie privée</a></li><li><a href="../verify/">Vérifier</a></li><li><a href="../troubleshooting/">Dépannage</a></li><li><a href="../faq/">Questions</a></li></ul></li></ul></nav>
       </details>
     </aside>
 
     <main id="main" class="doc">
       <header class="doc-head">
-        <p class="crumb">Bien démarrer</p>
-        <h1>Installer sur iPhone et iPad</h1>
-        <p class="lede">Mira pour iPhone est une app native installée avec AltStore Classic et un identifiant Apple gratuit, rafraîchie chaque semaine par un PC Windows ou un Mac de la maison.</p>
-        <ul class="platforms" aria-label="Pour"><li>iOS 26 ou plus récent</li></ul>
+        <div>
+          <h1>Installer sur iPhone et iPad</h1>
+          <p class="lede">Mira pour iPhone est une app native installée avec AltStore Classic et un identifiant Apple gratuit, rafraîchie chaque semaine par un PC Windows ou un Mac de la maison.</p>
+          <p class="for">Pour iOS 26 ou plus récent</p>
+        </div>
+        
       </header>
-      <nav class="toc" aria-label="Sur cette page"><p>Sur cette page</p><ol><li><a href="#ce-que-ca-implique">Ce que ça implique</a></li><li><a href="#1-preparer-l-ordinateur-une-fois">1. Préparer l’ordinateur (une fois)</a></li><li><a href="#2-installer-altstore-sur-l-iphone-une-fois">2. Installer AltStore sur l’iPhone (une fois)</a></li><li><a href="#3-installer-mira">3. Installer Mira</a></li><li><a href="#au-quotidien">Au quotidien</a></li><li><a href="#si-ca-coince">Si ça coince</a></li></ol></nav>
       <article class="prose">
 <p>Mira pour iPhone et iPad est une vraie app, avec ta bibliothèque, la recherche, son propre lecteur (Image dans l’image, AirPlay, épisode suivant), la Minuterie, Regarder ensemble et, hors de chez toi, Tailscale intégré. Elle n’est pas sur l’App Store : tu l’installes avec <strong>AltStore Classic</strong>, gratuit, qui la signe sur ton iPhone avec ton propre identifiant Apple.</p>
 <h2 id="ce-que-ca-implique">Ce que ça implique<a class="anchor" href="#ce-que-ca-implique" aria-label="Lien vers cette partie">#</a></h2>
 <ul><li><strong>iOS 26 ou plus récent</strong> (iPhone 11 et plus récents).</li><li><strong>Un identifiant Apple gratuit suffit.</strong> Apple ne signe alors que 3 apps à la fois (AltStore compte pour une), et chaque app <strong>expire au bout de 7 jours</strong> si elle n’est pas rafraîchie. AltStore la rafraîchit en arrière-plan quand ton iPhone est sur le même Wi-Fi qu’un ordinateur où tourne <strong>AltServer</strong> : le PC de Jellyfin, toujours allumé, est parfait pour ça.</li><li>AltServer tourne sous <strong>Windows</strong> et sur <strong>macOS 11 ou plus récent</strong>. Chaque étape ci-dessous dit ce qui change entre les deux.</li></ul>
-<aside class="callout privacy"><p class="label"><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#info"/></svg>Vie privée</p><p>Tu tapes ton identifiant Apple et son mot de passe dans AltServer, qui les envoie seulement à Apple, pour créer le certificat gratuit. AltStore télécharge la source de Mira sur <code>miracinema.app</code> et l’app sur GitHub. Mira elle-même ne parle qu’à ton Jellyfin, et à Tailscale seulement si tu actives Tailscale intégré.</p></aside>
+<aside class="callout privacy"><p class="label"><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#info"/></svg>Vie privée</p><p>Tu tapes ton identifiant Apple et son mot de passe dans AltServer, qui les envoie seulement à Apple, pour créer le certificat gratuit. AltStore télécharge la source de Mira sur <code>miracinema.app</code> et l’app sur GitHub. Mira lui-même ne parle qu’à ton Jellyfin, et à Tailscale seulement si tu actives Tailscale intégré.</p></aside>
 <h2 id="1-preparer-l-ordinateur-une-fois">1. Préparer l’ordinateur (une fois)<a class="anchor" href="#1-preparer-l-ordinateur-une-fois" aria-label="Lien vers cette partie">#</a></h2>
 <h3 id="sous-windows">Sous Windows<a class="anchor" href="#sous-windows" aria-label="Lien vers cette partie">#</a></h3>
 <p>Sur le PC où tourne Jellyfin, avec ton compte Windows habituel :</p>
@@ -85,11 +89,17 @@
 <h2 id="si-ca-coince">Si ça coince<a class="anchor" href="#si-ca-coince" aria-label="Lien vers cette partie">#</a></h2>
 <ul><li><strong>« Could not find AltServer »</strong> pendant un rafraîchissement : l’iPhone et l’ordinateur ne sont pas sur le même Wi-Fi, AltServer n’est pas lancé (ou le Mac est en veille), ou la synchronisation Wi-Fi est décochée (iTunes sous Windows, Finder sur Mac). Un Wi-Fi d’école ou public peut bloquer : branche le câble.</li><li><strong>AltStore installé depuis Safari</strong> : c’est AltStore PAL (Union européenne), qui n’installe que des apps notarisées par Apple, donc pas Mira. Supprime-le et installe AltStore Classic avec AltServer.</li><li><strong>AltServer ne voit pas l’iPhone</strong> : sous Windows, vérifie qu’iTunes et iCloud viennent du site d’Apple ; sur Mac, vérifie que l’iPhone apparaît dans la barre latérale du Finder. Puis débranche et rebranche l’iPhone déverrouillé.</li><li><strong>Erreur 503 ou -80046</strong> : mets AltServer à jour (son icône → <strong>Check for Updates…</strong>), puis refais <strong>Install AltStore</strong>, sans supprimer AltStore.</li><li>Les guides d’AltStore : <a href="https://faq.altstore.io/altstore-classic/how-to-install-altstore-windows" rel="noopener">installer sous Windows</a>, <a href="https://faq.altstore.io/altstore-classic/how-to-install-altstore-macos" rel="noopener">installer sur macOS</a>, <a href="https://faq.altstore.io/altstore-classic/troubleshooting-guide" rel="noopener">dépannage</a>.</li></ul>
       </article>
+      
       <footer class="doc-foot">
-        <nav class="pager" aria-label="Pages"><a class="previous" href="../mac/" rel="prev"><span>Précédent</span>Mac</a><a class="next" href="../jellyfin/" rel="next"><span>Suivant</span>Préparer Jellyfin</a></nav>
+        <nav class="pager" aria-label="Page d’avant et page d’après"><a class="previous" href="../mac/" rel="prev"><span>Précédent</span>Mac</a><a class="next" href="../jellyfin/" rel="next"><span>Suivant</span>Préparer Jellyfin</a></nav>
         <p class="help"><a href="https://github.com/sasou-web/Mira/blob/main/wiki/fr/iphone.md"><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#pencil"/></svg>Modifier cette page sur GitHub</a><a href="https://discord.miracinema.app"><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#users"/></svg>Demander sur Discord</a></p>
       </footer>
     </main>
+  </div>
+
+  <div class="dock" hidden>
+    <button type="button" class="to-find" aria-controls="side" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#search"/></svg>Chercher</button>
+    <button type="button" class="to-pages" aria-controls="side" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#stack"/></svg><span>iPhone et iPad</span></button>
   </div>
 
   <footer class="foot wrap">

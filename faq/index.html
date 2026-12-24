@@ -27,47 +27,53 @@
   <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
   <link rel="preload" href="../fonts/nunito.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../css/wiki.css">
+  <link rel="stylesheet" href="../css/figures.css">
+  <script src="../js/device.js"></script>
   <script src="../js/wiki.js" defer></script>
 </head>
-<body class="wiki-page" data-search="../search.json" data-copy="Copy" data-copied="Copied" data-none="Nothing found for">
+<body class="page" data-search="../search.json" data-copy="Copy" data-copied="Copied" data-none="Nothing found for “{0}”">
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="bar wrap">
-    <a class="brand" href="../" aria-label="Mira wiki, home"><img src="../img/mark.svg" alt="" width="26" height="26">Mira <span class="kind">Wiki</span></a>
+    <a class="brand" href="../" aria-label="Mira wiki, home"><img src="../img/mark.svg" alt="" width="28" height="28">Mira <span class="kind">Wiki</span></a>
     <nav aria-label="Mira">
       <a href="https://miracinema.app/">Website</a>
-      <a href="https://miracinema.app/#download">Download</a>
       <a href="https://discord.miracinema.app">Discord</a>
     </nav>
-    <a class="lang" href="../fr/faq/" hreflang="fr" lang="fr">FR</a>
+    <a class="lang" href="../fr/faq/" hreflang="fr" lang="fr" aria-label="Français">FR</a>
+    <a class="get" href="https://miracinema.app/#download">Download</a>
   </header>
 
   <div class="wiki wrap">
-    <aside class="side">
+    <aside class="side" id="side">
+      <button class="shut" type="button" aria-label="Close" hidden><svg class="icon" aria-hidden="true"><use href="../img/icons.svg#close"/></svg></button>
       <form class="find" role="search" hidden>
-        <label class="field"><svg class="icon" aria-hidden="true"><use href="../img/icons.svg#search"/></svg><span class="visually-hidden">Search the wiki</span><input type="search" placeholder="Search…" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="found" aria-autocomplete="list"><kbd class="hint" aria-hidden="true">/</kbd></label>
+        <label class="field"><svg class="icon" aria-hidden="true"><use href="../img/icons.svg#search"/></svg><span class="visually-hidden">Search the wiki</span><input type="search" placeholder="Search" autocomplete="off" spellcheck="false" enterkeyhint="go" role="combobox" aria-expanded="false" aria-controls="found" aria-autocomplete="list"><kbd class="hint" aria-hidden="true">/</kbd></label>
         <ul class="found" id="found" role="listbox" hidden></ul>
         <p class="nothing" role="status"></p>
       </form>
       <details class="pages" open>
-        <summary>Pages<span class="where">FAQ</span></summary>
-        <nav aria-label="Pages"><ul><li><p class="group">Start</p><ul><li><a href="../">Welcome</a></li><li><a href="../windows/">Windows</a></li><li><a href="../mac/">Mac</a></li><li><a href="../iphone/">iPhone and iPad</a></li></ul></li><li><p class="group">Your server</p><ul><li><a href="../jellyfin/">Set up Jellyfin</a></li><li><a href="../sign-in/">Sign in</a></li><li><a href="../away/">Away from home</a></li><li><a href="../family/">Family &amp; friends</a></li><li><a href="../downloads/">Downloads</a></li></ul></li><li><p class="group">Watching</p><ul><li><a href="../library/">Your library</a></li><li><a href="../player/">The player</a></li><li><a href="../subtitles/">Audio and subtitles</a></li><li><a href="../together/">Watch together</a></li><li><a href="../anime-lists/">Anime lists</a></li><li><a href="../discord/">Discord</a></li></ul></li><li><p class="group">Help</p><ul><li><a href="../settings/">Settings</a></li><li><a href="../privacy/">Privacy</a></li><li><a href="../verify/">Verify</a></li><li><a href="../troubleshooting/">Troubleshooting</a></li><li><a href="./" aria-current="page">FAQ</a></li></ul></li></ul></nav>
+        <summary>All pages</summary>
+        <nav aria-label="Pages"><ul><li><p class="group">Start</p><ul><li><a href="../">Welcome</a></li><li><a href="../windows/">Windows</a></li><li><a href="../mac/">Mac</a></li><li><a href="../iphone/">iPhone and iPad</a></li></ul></li><li><p class="group">Your server</p><ul><li><a href="../jellyfin/">Set up Jellyfin</a></li><li><a href="../sign-in/">Sign in</a></li><li><a href="../away/">Away from home</a></li><li><a href="../family/">Family &amp; friends</a></li><li><a href="../downloads/">Downloads</a></li></ul></li><li><p class="group">Watching</p><ul><li><a href="../library/">Your library</a></li><li><a href="../discover/">Discover</a></li><li><a href="../player/">The player</a></li><li><a href="../subtitles/">Audio and subtitles</a></li><li><a href="../together/">Watch together</a></li><li><a href="../anime-lists/">Anime lists</a></li><li><a href="../discord/">Discord</a></li></ul></li><li><p class="group">Help</p><ul><li><a href="../settings/">Settings</a></li><li><a href="../privacy/">Privacy</a></li><li><a href="../verify/">Verify</a></li><li><a href="../troubleshooting/">Troubleshooting</a></li><li><a href="./" aria-current="page">FAQ</a><ul class="parts" aria-label="On this page"><li><a href="#is-mira-free">Is Mira free?</a></li><li><a href="#does-mira-come-with-films">Does Mira come with films?</a></li><li><a href="#what-does-mira-add-to-jellyfin-s-own-app">What does Mira add to Jellyfin's own app?</a></li><li><a href="#do-i-need-jellyfin">Do I need Jellyfin?</a></li><li><a href="#can-i-use-mira-with-plex-or-emby">Can I use Mira with Plex or Emby?</a></li><li><a href="#is-there-mira-for-android-a-tv-or-a-browser">Is there Mira for Android, a TV or a browser?</a></li><li><a href="#why-isn-t-mira-on-the-app-store">Why isn't Mira on the App Store?</a></li><li><a href="#why-does-windows-or-macos-warn-me">Why does Windows or macOS warn me?</a></li><li><a href="#does-mira-convert-my-videos">Does Mira convert my videos?</a></li><li><a href="#can-my-friends-watch-my-library">Can my friends watch my library?</a></li><li><a href="#is-it-safe-to-open-my-server-to-friends">Is it safe to open my server to friends?</a></li><li><a href="#where-is-my-data">Where is my data?</a></li><li><a href="#how-do-i-help">How do I help?</a></li></ul></li></ul></li></ul></nav>
       </details>
     </aside>
 
     <main id="main" class="doc">
       <header class="doc-head">
-        <p class="crumb">Help</p>
-        <h1>Questions</h1>
-        <p class="lede">Short answers to what people ask most about Mira.</p>
+        <div>
+          <h1>Questions</h1>
+          <p class="lede">Short answers to what people ask most about Mira.</p>
+          
+        </div>
         
       </header>
-      <nav class="toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#is-mira-free">Is Mira free?</a></li><li><a href="#does-mira-come-with-films">Does Mira come with films?</a></li><li><a href="#do-i-need-jellyfin">Do I need Jellyfin?</a></li><li><a href="#can-i-use-mira-with-plex-or-emby">Can I use Mira with Plex or Emby?</a></li><li><a href="#is-there-mira-for-android-a-tv-or-a-browser">Is there Mira for Android, a TV or a browser?</a></li><li><a href="#why-isn-t-mira-on-the-app-store">Why isn't Mira on the App Store?</a></li><li><a href="#why-does-windows-or-macos-warn-me">Why does Windows or macOS warn me?</a></li><li><a href="#does-mira-convert-my-videos">Does Mira convert my videos?</a></li><li><a href="#can-my-friends-watch-my-library">Can my friends watch my library?</a></li><li><a href="#is-it-safe-to-open-my-server-to-friends">Is it safe to open my server to friends?</a></li><li><a href="#where-is-my-data">Where is my data?</a></li><li><a href="#how-do-i-help">How do I help?</a></li></ol></nav>
       <article class="prose">
 <h2 id="is-mira-free">Is Mira free?<a class="anchor" href="#is-mira-free" aria-label="Link to this section">#</a></h2>
 <p>Yes, entirely, with no account, subscription or ads. Its code is open, under the MIT licence.</p>
 <h2 id="does-mira-come-with-films">Does Mira come with films?<a class="anchor" href="#does-mira-come-with-films" aria-label="Link to this section">#</a></h2>
 <p>No. Mira plays what is on your own Jellyfin server. It provides no films, no sources and no content.</p>
+<h2 id="what-does-mira-add-to-jellyfin-s-own-app">What does Mira add to Jellyfin's own app?<a class="anchor" href="#what-does-mira-add-to-jellyfin-s-own-app" aria-label="Link to this section">#</a></h2>
+<p>It plays almost every file as it is, sets up the server for you, lets friends join you with a link even without an account, syncs subtitles, and shows <a href="../discover/">what your library is missing</a>. It uses the same server: you can keep both.</p>
 <h2 id="do-i-need-jellyfin">Do I need Jellyfin?<a class="anchor" href="#do-i-need-jellyfin" aria-label="Link to this section">#</a></h2>
 <p>Yes: Jellyfin is the server that keeps your videos and serves them. If you don't have it, Mira for Windows installs it on your PC and sets it up for you. See <a href="../jellyfin/">Set up Jellyfin</a>.</p>
 <h2 id="can-i-use-mira-with-plex-or-emby">Can I use Mira with Plex or Emby?<a class="anchor" href="#can-i-use-mira-with-plex-or-emby" aria-label="Link to this section">#</a></h2>
@@ -77,7 +83,7 @@
 <h2 id="why-isn-t-mira-on-the-app-store">Why isn't Mira on the App Store?<a class="anchor" href="#why-isn-t-mira-on-the-app-store" aria-label="Link to this section">#</a></h2>
 <p>Publishing there needs a paid Apple developer account. AltStore Classic installs Mira with a free Apple ID instead: see <a href="../iphone/">Install on iPhone</a>.</p>
 <h2 id="why-does-windows-or-macos-warn-me">Why does Windows or macOS warn me?<a class="anchor" href="#why-does-windows-or-macos-warn-me" aria-label="Link to this section">#</a></h2>
-<p>Mira's files are not signed by a paid certificate yet. Windows SmartScreen and macOS Gatekeeper warn about any unsigned app. Each file's SHA-256 is published next to it, in a release that can no longer be changed. See <a href="../verify/">Verify your download</a>, <a href="../windows/#get-past-smartscreen">Install on Windows</a> and <a href="../mac/#allow-mira-the-first-time">Install on Mac</a>.</p>
+<p>Mira's files are not signed by a paid certificate yet. Windows SmartScreen and macOS Gatekeeper warn about any unsigned app. Each file's SHA-256 is published next to it, in a release that can no longer be changed. Some Windows 11 PCs go further and <a href="../windows/#if-smart-app-control-blocks-mira">block Mira altogether</a>. See <a href="../verify/">Verify your download</a>, <a href="../windows/#get-past-smartscreen">Install on Windows</a> and <a href="../mac/#allow-mira-the-first-time">Install on Mac</a>.</p>
 <h2 id="does-mira-convert-my-videos">Does Mira convert my videos?<a class="anchor" href="#does-mira-convert-my-videos" aria-label="Link to this section">#</a></h2>
 <p>At home, no: Mira plays every file as it is, 4K and HDR included. Away from home, if you set a lower <strong>Quality</strong>, Jellyfin converts the file while you watch.</p>
 <h2 id="can-my-friends-watch-my-library">Can my friends watch my library?<a class="anchor" href="#can-my-friends-watch-my-library" aria-label="Link to this section">#</a></h2>
@@ -89,11 +95,17 @@
 <h2 id="how-do-i-help">How do I help?<a class="anchor" href="#how-do-i-help" aria-label="Link to this section">#</a></h2>
 <p>Tell others, report bugs on <a href="https://github.com/sasou-web/Mira/issues/new/choose" rel="noopener">GitHub</a>, share ideas on <a href="https://discord.miracinema.app" rel="noopener">Discord</a>. Each page of this wiki has <strong>Edit this page on GitHub</strong> at the bottom.</p>
       </article>
+      
       <footer class="doc-foot">
-        <nav class="pager" aria-label="Pages"><a class="previous" href="../troubleshooting/" rel="prev"><span>Previous</span>Troubleshooting</a></nav>
+        <nav class="pager" aria-label="Previous and next page"><a class="previous" href="../troubleshooting/" rel="prev"><span>Previous</span>Troubleshooting</a></nav>
         <p class="help"><a href="https://github.com/sasou-web/Mira/blob/main/wiki/en/faq.md"><svg class="icon" aria-hidden="true"><use href="../img/icons.svg#pencil"/></svg>Edit this page on GitHub</a><a href="https://discord.miracinema.app"><svg class="icon" aria-hidden="true"><use href="../img/icons.svg#users"/></svg>Ask on Discord</a></p>
       </footer>
     </main>
+  </div>
+
+  <div class="dock" hidden>
+    <button type="button" class="to-find" aria-controls="side" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="../img/icons.svg#search"/></svg>Search</button>
+    <button type="button" class="to-pages" aria-controls="side" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="../img/icons.svg#stack"/></svg><span>FAQ</span></button>
   </div>
 
   <footer class="foot wrap">

@@ -27,47 +27,52 @@
   <link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
   <link rel="preload" href="../../fonts/nunito.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../../css/wiki.css">
+  <link rel="stylesheet" href="../../css/figures.css">
+  <script src="../../js/device.js"></script>
   <script src="../../js/wiki.js" defer></script>
 </head>
-<body class="wiki-page" data-search="../search.json" data-copy="Copier" data-copied="Copié" data-none="Rien trouvé pour">
+<body class="page" data-search="../search.json" data-copy="Copier" data-copied="Copié" data-none="Rien trouvé pour « {0} »">
   <a class="skip" href="#main">Aller au contenu</a>
 
   <header class="bar wrap">
-    <a class="brand" href="../" aria-label="Wiki de Mira, accueil"><img src="../../img/mark.svg" alt="" width="26" height="26">Mira <span class="kind">Wiki</span></a>
+    <a class="brand" href="../" aria-label="Wiki de Mira, accueil"><img src="../../img/mark.svg" alt="" width="28" height="28">Mira <span class="kind">Wiki</span></a>
     <nav aria-label="Mira">
       <a href="https://miracinema.app/fr/">Site</a>
-      <a href="https://miracinema.app/fr/#download">Télécharger</a>
       <a href="https://discord.miracinema.app">Discord</a>
     </nav>
-    <a class="lang" href="../../family/" hreflang="en" lang="en">EN</a>
+    <a class="lang" href="../../family/" hreflang="en" lang="en" aria-label="English">EN</a>
+    <a class="get" href="https://miracinema.app/fr/#download">Télécharger</a>
   </header>
 
   <div class="wiki wrap">
-    <aside class="side">
+    <aside class="side" id="side">
+      <button class="shut" type="button" aria-label="Fermer" hidden><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#close"/></svg></button>
       <form class="find" role="search" hidden>
-        <label class="field"><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#search"/></svg><span class="visually-hidden">Chercher dans le wiki</span><input type="search" placeholder="Chercher…" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="found" aria-autocomplete="list"><kbd class="hint" aria-hidden="true">/</kbd></label>
+        <label class="field"><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#search"/></svg><span class="visually-hidden">Chercher dans le wiki</span><input type="search" placeholder="Chercher" autocomplete="off" spellcheck="false" enterkeyhint="go" role="combobox" aria-expanded="false" aria-controls="found" aria-autocomplete="list"><kbd class="hint" aria-hidden="true">/</kbd></label>
         <ul class="found" id="found" role="listbox" hidden></ul>
         <p class="nothing" role="status"></p>
       </form>
       <details class="pages" open>
-        <summary>Pages<span class="where">Famille &amp; amis</span></summary>
-        <nav aria-label="Pages"><ul><li><p class="group">Bien démarrer</p><ul><li><a href="../">Bienvenue</a></li><li><a href="../windows/">Windows</a></li><li><a href="../mac/">Mac</a></li><li><a href="../iphone/">iPhone et iPad</a></li></ul></li><li><p class="group">Ton serveur</p><ul><li><a href="../jellyfin/">Préparer Jellyfin</a></li><li><a href="../sign-in/">Se connecter</a></li><li><a href="../away/">Hors de chez toi</a></li><li><a href="./" aria-current="page">Famille &amp; amis</a></li><li><a href="../downloads/">Téléchargements</a></li></ul></li><li><p class="group">Regarder</p><ul><li><a href="../library/">Ta bibliothèque</a></li><li><a href="../player/">Le lecteur</a></li><li><a href="../subtitles/">Audio et sous-titres</a></li><li><a href="../together/">Regarder ensemble</a></li><li><a href="../anime-lists/">Listes d’anime</a></li><li><a href="../discord/">Discord</a></li></ul></li><li><p class="group">Aide</p><ul><li><a href="../settings/">Réglages</a></li><li><a href="../privacy/">Vie privée</a></li><li><a href="../verify/">Vérifier</a></li><li><a href="../troubleshooting/">Dépannage</a></li><li><a href="../faq/">Questions</a></li></ul></li></ul></nav>
+        <summary>Toutes les pages</summary>
+        <nav aria-label="Pages"><ul><li><p class="group">Bien démarrer</p><ul><li><a href="../">Bienvenue</a></li><li><a href="../windows/">Windows</a></li><li><a href="../mac/">Mac</a></li><li><a href="../iphone/">iPhone et iPad</a></li></ul></li><li><p class="group">Ton serveur</p><ul><li><a href="../jellyfin/">Préparer Jellyfin</a></li><li><a href="../sign-in/">Se connecter</a></li><li><a href="../away/">Hors de chez toi</a></li><li><a href="./" aria-current="page">Famille &amp; amis</a><ul class="parts" aria-label="Sur cette page"><li><a href="#le-foyer-un-mot-de-passe-un-profil-chacun">Le foyer : un mot de passe, un profil chacun</a></li><li><a href="#les-amis">Les amis</a></li><li><a href="#les-invites-d-une-party">Les invités d’une party</a></li></ul></li><li><a href="../downloads/">Téléchargements</a></li></ul></li><li><p class="group">Regarder</p><ul><li><a href="../library/">Ta bibliothèque</a></li><li><a href="../discover/">Découvrir</a></li><li><a href="../player/">Le lecteur</a></li><li><a href="../subtitles/">Audio et sous-titres</a></li><li><a href="../together/">Regarder ensemble</a></li><li><a href="../anime-lists/">Listes d’anime</a></li><li><a href="../discord/">Discord</a></li></ul></li><li><p class="group">Aide</p><ul><li><a href="../settings/">Réglages</a></li><li><a href="../privacy/">Vie privée</a></li><li><a href="../verify/">Vérifier</a></li><li><a href="../troubleshooting/">Dépannage</a></li><li><a href="../faq/">Questions</a></li></ul></li></ul></nav>
       </details>
     </aside>
 
     <main id="main" class="doc">
       <header class="doc-head">
-        <p class="crumb">Ton serveur</p>
-        <h1>Famille, profils et amis</h1>
-        <p class="lede">Partager ton Jellyfin avec ceux qui vivent avec toi et tes amis : un mot de passe pour le foyer, un profil chacun, des liens d’invitation.</p>
-        <ul class="platforms" aria-label="Pour"><li>Windows</li><li>Mac</li><li>iPhone</li></ul>
+        <div>
+          <h1>Famille, profils et amis</h1>
+          <p class="lede">Partager ton Jellyfin avec ceux qui vivent avec toi et tes amis : un mot de passe pour le foyer, un profil chacun, des liens d’invitation.</p>
+          
+        </div>
+        
       </header>
-      <nav class="toc" aria-label="Sur cette page"><p>Sur cette page</p><ol><li><a href="#le-foyer-un-mot-de-passe-un-profil-chacun">Le foyer : un mot de passe, un profil chacun</a></li><li><a href="#les-amis">Les amis</a></li><li><a href="#les-invites-d-une-party">Les invités d’une party</a></li></ol></nav>
       <article class="prose">
 <p>Mira donne trois façons de partager ton Jellyfin, de la plus proche à la plus lointaine. Toutes commencent dans <strong>Réglages</strong>, depuis le compte administrateur de Jellyfin, et demandent l’extension de Mira sur ton Jellyfin (voir <a href="../jellyfin/#preparer-le-serveur">Préparer Jellyfin</a>).</p>
 <h2 id="le-foyer-un-mot-de-passe-un-profil-chacun">Le foyer : un mot de passe, un profil chacun<a class="anchor" href="#le-foyer-un-mot-de-passe-un-profil-chacun" aria-label="Lien vers cette partie">#</a></h2>
 <p>Pour ceux qui vivent avec toi.</p>
 <ol><li><strong>Réglages → Famille &amp; amis → Famille → Activer le foyer</strong>, et choisis le mot de passe du foyer.</li><li>Ajoute chaque personne : chacune est un <strong>profil</strong>, un compte Jellyfin à elle (avec sa progression et ses favoris), avec un code à 4 chiffres si tu veux.</li><li>Sur un nouvel appareil, Mira demande une fois le mot de passe du foyer, puis montre <strong>Qui regarde ?</strong> : chacun touche son profil. Ensuite, Mira s’ouvre directement sur le dernier profil utilisé sur cet appareil.</li></ol>
+<figure class="fig wide"><div class="shot s-hall-windows has-cuts first on-windows on-mac on-iphone"><div class="pics"><div class="pic whole"><div class="glass"><img src="../../img/wiki/hall-windows-half.webp" srcset="../../img/wiki/hall-windows-half.webp 1016w, ../../img/wiki/hall-windows.webp 2032w" sizes="(max-width: 1000px) 92vw, (max-width: 1360px) calc(100vw - 350px), 1016px" width="2032" height="1143" alt="Windows : « Qui regarde ? » : les quatre profils du foyer, chacun avec sa photo." loading="lazy" decoding="async"></div><span class="n p1" aria-hidden="true">1<span class="tip"><b>Un profil</b> Un clic, et un code PIN s’il en a mis un</span></span><span class="n p2" aria-hidden="true">2<span class="tip"><b>J’ai mon propre compte</b> Pour un invité qui en a un sur ton Jellyfin</span></span><span class="n p3" aria-hidden="true">3<span class="tip"><b>Quitter ce foyer</b> Cet appareil redemandera le mot de passe</span></span><span class="n p4 end" aria-hidden="true">4<span class="tip"><b>Demander à chaque ouverture de Mira</b> Pour un appareil que tout le monde partage</span></span></div><div class="pic cut c1" aria-hidden="true"><div class="glass"><img src="../../img/wiki/hall-windows-half.webp" srcset="../../img/wiki/hall-windows-half.webp 1016w, ../../img/wiki/hall-windows.webp 2032w" sizes="153vw" width="2032" height="1143" alt="" loading="lazy" decoding="async"></div><span class="n p1" aria-hidden="true">1<span class="tip"><b>Un profil</b> Un clic, et un code PIN s’il en a mis un</span></span></div><div class="pic cut c2" aria-hidden="true"><div class="glass"><img src="../../img/wiki/hall-windows-half.webp" srcset="../../img/wiki/hall-windows-half.webp 1016w, ../../img/wiki/hall-windows.webp 2032w" sizes="271vw" width="2032" height="1143" alt="" loading="lazy" decoding="async"></div><span class="n p2" aria-hidden="true">2<span class="tip"><b>J’ai mon propre compte</b> Pour un invité qui en a un sur ton Jellyfin</span></span><span class="n p3" aria-hidden="true">3<span class="tip"><b>Quitter ce foyer</b> Cet appareil redemandera le mot de passe</span></span></div><div class="pic cut c3" aria-hidden="true"><div class="glass"><img src="../../img/wiki/hall-windows-half.webp" srcset="../../img/wiki/hall-windows-half.webp 1016w, ../../img/wiki/hall-windows.webp 2032w" sizes="329vw" width="2032" height="1143" alt="" loading="lazy" decoding="async"></div><span class="n p4 end" aria-hidden="true">4<span class="tip"><b>Demander à chaque ouverture de Mira</b> Pour un appareil que tout le monde partage</span></span></div></div><p class="note"><span class="only-mac">Vu sur Windows.</span> <span class="only-iphone">Vu sur Windows.</span> <span>Image de l’app en anglais.</span></p><ol class="legend"><li class="l1"><b class="n" aria-hidden="true">1</b><div><strong>Un profil</strong><span>Un clic, et un code PIN s’il en a mis un</span></div></li><li class="l2"><b class="n" aria-hidden="true">2</b><div><strong><strong>J’ai mon propre compte</strong></strong><span>Pour un invité qui en a un sur ton Jellyfin</span></div></li><li class="l3"><b class="n" aria-hidden="true">3</b><div><strong><strong>Quitter ce foyer</strong></strong><span>Cet appareil redemandera le mot de passe</span></div></li><li class="l4"><b class="n" aria-hidden="true">4</b><div><strong><strong>Demander à chaque ouverture de Mira</strong></strong><span>Pour un appareil que tout le monde partage</span></div></li></ol></div><!--/shot--></figure>
 <p>Pour faire entrer un appareil de n’importe où sans taper d’adresse, <strong>Ajouter un appareil</strong> fait un lien du foyer. Il marche une fois et expire après 48 heures.</p>
 <p>Les appareils du foyer sont listés au même endroit, chacun avec <strong>Retirer</strong>.</p>
 <h3 id="peut-telecharger">Peut télécharger<a class="anchor" href="#peut-telecharger" aria-label="Lien vers cette partie">#</a></h3>
@@ -79,17 +84,23 @@
 <p>Sur un appareil que plusieurs personnes utilisent, comme le PC du salon, active <strong>Demander à chaque ouverture de Mira</strong> en bas de <strong>Qui regarde ?</strong> : Mira montre alors les profils à chaque ouverture au lieu d’aller directement au dernier. Le réglage vaut pour cet appareil seulement, et il est éteint au départ.</p>
 <h2 id="les-amis">Les amis<a class="anchor" href="#les-amis" aria-label="Lien vers cette partie">#</a></h2>
 <p><strong>Réglages → Famille &amp; amis → Amis</strong> :</p>
-<ul><li><strong>Inviter un ami…</strong> donne à un ami un compte à lui, qui ne voit que les bibliothèques que tu choisis.</li><li><strong>Inviter un ami avec un lien</strong> fait un lien court (<code>miracinema.app/join#…</code>). Ton ami l’ouvre sur un appareil qui a Mira : ni adresse, ni mot de passe, ni compte Tailscale. Son appareil attend ensuite que tu le <strong>Laisser entrer</strong> (ou <strong>Refuser</strong>) dans Mira. Le lien marche une fois et expire après 48 heures.</li></ul>
-<p>Hors de chez toi, amis et appareils du foyer passent par Tailscale : règle <strong>Loin de chez toi</strong> une fois avec son guide (voir <a href="../away/">Loin de chez toi</a>).</p>
+<ul><li><strong>Inviter un ami…</strong> donne à un ami un compte à lui, qui ne voit que les bibliothèques que tu choisis, puis, une fois <strong>Loin de chez toi</strong> réglé, fait un lien court à lui envoyer (<code>miracinema.app/join#…</code>).</li><li>Ton ami l’ouvre sur un appareil qui a Mira : ni adresse, ni mot de passe, ni compte Tailscale. Son appareil attend ensuite que tu le <strong>Laisser entrer</strong> (ou <strong>Refuser</strong>) dans Mira. Le lien marche une fois et expire après 48 heures.</li></ul>
+<p>Hors de chez toi, amis et appareils du foyer passent par Tailscale : règle <strong>Loin de chez toi</strong> une fois avec son guide (voir <a href="../away/">Hors de chez toi</a>).</p>
 <h2 id="les-invites-d-une-party">Les invités d’une party<a class="anchor" href="#les-invites-d-une-party" aria-label="Lien vers cette partie">#</a></h2>
 <p><strong>Ta party</strong> est un lien qui ne change pas : qui l’ouvre arrive dans ton groupe pour regarder ensemble, même sans compte. Voir <a href="../together/#ton-lien-de-party">Regarder ensemble</a>.</p>
 <aside class="callout privacy"><p class="label"><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#info"/></svg>Vie privée</p><p>Chaque profil et chaque ami est un compte Jellyfin ordinaire sur ton serveur. Rien ne passe par un serveur de Mira : il n’y en a pas. Le lien d’invitation porte ce dont l’appareil a besoin après le <code>#</code>, que les navigateurs n’envoient jamais à miracinema.app.</p></aside>
       </article>
+      
       <footer class="doc-foot">
-        <nav class="pager" aria-label="Pages"><a class="previous" href="../away/" rel="prev"><span>Précédent</span>Hors de chez toi</a><a class="next" href="../downloads/" rel="next"><span>Suivant</span>Téléchargements</a></nav>
+        <nav class="pager" aria-label="Page d’avant et page d’après"><a class="previous" href="../away/" rel="prev"><span>Précédent</span>Hors de chez toi</a><a class="next" href="../downloads/" rel="next"><span>Suivant</span>Téléchargements</a></nav>
         <p class="help"><a href="https://github.com/sasou-web/Mira/blob/main/wiki/fr/family.md"><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#pencil"/></svg>Modifier cette page sur GitHub</a><a href="https://discord.miracinema.app"><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#users"/></svg>Demander sur Discord</a></p>
       </footer>
     </main>
+  </div>
+
+  <div class="dock" hidden>
+    <button type="button" class="to-find" aria-controls="side" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#search"/></svg>Chercher</button>
+    <button type="button" class="to-pages" aria-controls="side" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#stack"/></svg><span>Famille &amp; amis</span></button>
   </div>
 
   <footer class="foot wrap">

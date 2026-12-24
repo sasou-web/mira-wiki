@@ -27,42 +27,46 @@
   <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
   <link rel="preload" href="../fonts/nunito.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../css/wiki.css">
+  <link rel="stylesheet" href="../css/figures.css">
+  <script src="../js/device.js"></script>
   <script src="../js/wiki.js" defer></script>
 </head>
-<body class="wiki-page" data-search="../search.json" data-copy="Copy" data-copied="Copied" data-none="Nothing found for">
+<body class="page" data-search="../search.json" data-copy="Copy" data-copied="Copied" data-none="Nothing found for “{0}”">
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="bar wrap">
-    <a class="brand" href="../" aria-label="Mira wiki, home"><img src="../img/mark.svg" alt="" width="26" height="26">Mira <span class="kind">Wiki</span></a>
+    <a class="brand" href="../" aria-label="Mira wiki, home"><img src="../img/mark.svg" alt="" width="28" height="28">Mira <span class="kind">Wiki</span></a>
     <nav aria-label="Mira">
       <a href="https://miracinema.app/">Website</a>
-      <a href="https://miracinema.app/#download">Download</a>
       <a href="https://discord.miracinema.app">Discord</a>
     </nav>
-    <a class="lang" href="../fr/jellyfin/" hreflang="fr" lang="fr">FR</a>
+    <a class="lang" href="../fr/jellyfin/" hreflang="fr" lang="fr" aria-label="Français">FR</a>
+    <a class="get" href="https://miracinema.app/#download">Download</a>
   </header>
 
   <div class="wiki wrap">
-    <aside class="side">
+    <aside class="side" id="side">
+      <button class="shut" type="button" aria-label="Close" hidden><svg class="icon" aria-hidden="true"><use href="../img/icons.svg#close"/></svg></button>
       <form class="find" role="search" hidden>
-        <label class="field"><svg class="icon" aria-hidden="true"><use href="../img/icons.svg#search"/></svg><span class="visually-hidden">Search the wiki</span><input type="search" placeholder="Search…" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="found" aria-autocomplete="list"><kbd class="hint" aria-hidden="true">/</kbd></label>
+        <label class="field"><svg class="icon" aria-hidden="true"><use href="../img/icons.svg#search"/></svg><span class="visually-hidden">Search the wiki</span><input type="search" placeholder="Search" autocomplete="off" spellcheck="false" enterkeyhint="go" role="combobox" aria-expanded="false" aria-controls="found" aria-autocomplete="list"><kbd class="hint" aria-hidden="true">/</kbd></label>
         <ul class="found" id="found" role="listbox" hidden></ul>
         <p class="nothing" role="status"></p>
       </form>
       <details class="pages" open>
-        <summary>Pages<span class="where">Set up Jellyfin</span></summary>
-        <nav aria-label="Pages"><ul><li><p class="group">Start</p><ul><li><a href="../">Welcome</a></li><li><a href="../windows/">Windows</a></li><li><a href="../mac/">Mac</a></li><li><a href="../iphone/">iPhone and iPad</a></li></ul></li><li><p class="group">Your server</p><ul><li><a href="./" aria-current="page">Set up Jellyfin</a></li><li><a href="../sign-in/">Sign in</a></li><li><a href="../away/">Away from home</a></li><li><a href="../family/">Family &amp; friends</a></li><li><a href="../downloads/">Downloads</a></li></ul></li><li><p class="group">Watching</p><ul><li><a href="../library/">Your library</a></li><li><a href="../player/">The player</a></li><li><a href="../subtitles/">Audio and subtitles</a></li><li><a href="../together/">Watch together</a></li><li><a href="../anime-lists/">Anime lists</a></li><li><a href="../discord/">Discord</a></li></ul></li><li><p class="group">Help</p><ul><li><a href="../settings/">Settings</a></li><li><a href="../privacy/">Privacy</a></li><li><a href="../verify/">Verify</a></li><li><a href="../troubleshooting/">Troubleshooting</a></li><li><a href="../faq/">FAQ</a></li></ul></li></ul></nav>
+        <summary>All pages</summary>
+        <nav aria-label="Pages"><ul><li><p class="group">Start</p><ul><li><a href="../">Welcome</a></li><li><a href="../windows/">Windows</a></li><li><a href="../mac/">Mac</a></li><li><a href="../iphone/">iPhone and iPad</a></li></ul></li><li><p class="group">Your server</p><ul><li><a href="./" aria-current="page">Set up Jellyfin</a><ul class="parts" aria-label="On this page"><li><a href="#let-mira-install-jellyfin">Let Mira install Jellyfin</a></li><li><a href="#name-your-videos">Name your videos</a></li><li><a href="#get-the-server-ready">Get the server ready</a></li><li><a href="#keep-jellyfin-safe">Keep Jellyfin safe</a></li><li><a href="#look-after-your-files-and-disks">Look after your files and disks</a></li><li><a href="#skip-buttons-on-every-episode">Skip buttons on every episode</a></li><li><a href="#move-to-another-server">Move to another server</a></li></ul></li><li><a href="../sign-in/">Sign in</a></li><li><a href="../away/">Away from home</a></li><li><a href="../family/">Family &amp; friends</a></li><li><a href="../downloads/">Downloads</a></li></ul></li><li><p class="group">Watching</p><ul><li><a href="../library/">Your library</a></li><li><a href="../discover/">Discover</a></li><li><a href="../player/">The player</a></li><li><a href="../subtitles/">Audio and subtitles</a></li><li><a href="../together/">Watch together</a></li><li><a href="../anime-lists/">Anime lists</a></li><li><a href="../discord/">Discord</a></li></ul></li><li><p class="group">Help</p><ul><li><a href="../settings/">Settings</a></li><li><a href="../privacy/">Privacy</a></li><li><a href="../verify/">Verify</a></li><li><a href="../troubleshooting/">Troubleshooting</a></li><li><a href="../faq/">FAQ</a></li></ul></li></ul></nav>
       </details>
     </aside>
 
     <main id="main" class="doc">
       <header class="doc-head">
-        <p class="crumb">Your server</p>
-        <h1>Set up Jellyfin</h1>
-        <p class="lede">Let Mira install Jellyfin on a Windows PC, name your videos so Jellyfin recognises them, and get the server ready for your other devices.</p>
-        <ul class="platforms" aria-label="For"><li>Windows (server PC)</li></ul>
+        <div>
+          <h1>Set up Jellyfin</h1>
+          <p class="lede">Let Mira install Jellyfin on a Windows PC, name your videos so Jellyfin recognises them, and get the server ready for your other devices.</p>
+          <p class="for">For Windows (server PC)</p>
+        </div>
+        
       </header>
-      <nav class="toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#let-mira-install-jellyfin">Let Mira install Jellyfin</a></li><li><a href="#name-your-videos">Name your videos</a></li><li><a href="#get-the-server-ready">Get the server ready</a></li><li><a href="#keep-jellyfin-safe">Keep Jellyfin safe</a></li></ol></nav>
       <article class="prose">
 <p>Jellyfin is the server: it keeps your films and series, their artwork and everyone's progress. Mira is the player. Jellyfin runs on one computer that stays on; Mira runs on every device you watch on.</p>
 <p>Already have Jellyfin 10.9 or later? Skip to <a href="#get-the-server-ready">Get the server ready</a>.</p>
@@ -91,15 +95,30 @@ Anime\Frieren\Season 01\Frieren - S01E01.mkv</code></pre></div>
 <p>Jellyfin then updates the extension with each version of Mira. With a Windows PC, prefer <strong>Set everything up</strong>, and with a Mac its <strong>Install</strong> button: Mira checks the extension's signature before installing it.</p>
 <h2 id="keep-jellyfin-safe">Keep Jellyfin safe<a class="anchor" href="#keep-jellyfin-safe" aria-label="Link to this section">#</a></h2>
 <p>In Mira for Windows, on the Jellyfin PC: <strong>Settings → Server → Jellyfin → Jellyfin on this PC</strong> shows its version and last backup (Jellyfin 10.11 or later).</p>
-<ul><li><strong>Back up now</strong> makes Jellyfin's built-in backup: accounts, everyone's progress, libraries, artwork and settings, not your videos. Mira can copy each backup to another drive and keeps the three most recent there. It reminds you after 30 days without one.</li><li>When a newer Jellyfin comes out, Mira says so once. <strong>Update Jellyfin</strong> backs up first, downloads the official installer, checks it, then Windows asks for permission. It is refused while someone is watching.</li></ul>
+<ul><li><strong>Back up now</strong> makes Jellyfin's built-in backup: accounts, everyone's progress, libraries, artwork and settings, not your videos. Mira can copy each backup to another drive (<strong>Copy also to</strong>) and keeps the three most recent there. It reminds you after 30 days without one.</li><li>When a newer Jellyfin comes out, Mira says so once. <strong>Update Jellyfin</strong> backs up first, downloads the official installer, checks it, then Windows asks for permission. It is refused while someone is watching.</li></ul>
 <aside class="callout warning"><p class="label"><svg class="icon" aria-hidden="true"><use href="../img/icons.svg#warning"/></svg>Careful</p><p>A backup holds the sign-in tokens of your devices. Keep it in a folder of your own, never a shared one.</p></aside>
 <p>To restore one: install Jellyfin (same version or later), copy <code>jellyfin-backup-&lt;date&gt;.zip</code> into <code>C:\ProgramData\Jellyfin\Server\data\backups</code>, open <code>http://127.0.0.1:8096</code> → <strong>Dashboard → Backups</strong>, and restore it.</p>
+<h2 id="look-after-your-files-and-disks">Look after your files and disks<a class="anchor" href="#look-after-your-files-and-disks" aria-label="Link to this section">#</a></h2>
+<p>On the Jellyfin PC, with the administrator account, Mira for Windows can watch over what holds your library.</p>
+<ul><li><strong>Settings → Server → Jellyfin → Disk health</strong>: <strong>Turn on</strong>, and Mira asks each disk how it is doing, then warns you on Home before one gives up, while there is still time to copy it. It installs smartmontools, a free tool, from GitHub. Some USB enclosures say nothing about their disk.</li><li><strong>Settings → Server → Library care → Check files for damage</strong> reads each video through, at night between 1:00 and 7:00, and again every three months. A damaged one waits in <strong>Downloads → To replace</strong>. Nothing is ever deleted without you.</li><li><strong>When a disk no longer answers</strong>, Mira still has the list of what it held and asks: <strong>It's only unplugged</strong>, or <strong>It's gone for good</strong>. In the second case, <strong>Bring them back</strong> lists its titles so you can download them again.</li></ul>
+<h2 id="skip-buttons-on-every-episode">Skip buttons on every episode<a class="anchor" href="#skip-buttons-on-every-episode" aria-label="Link to this section">#</a></h2>
+<p><strong>Settings → Server → Library care → Find intros and credits</strong> (administrator) adds the Intro Skipper plugin to Jellyfin. It listens to the episodes of each season to find what repeats, and the player then offers <a href="../player/#intros-credits-and-the-next-episode">Skip intro and Skip credits</a>.</p>
+<h2 id="move-to-another-server">Move to another server<a class="anchor" href="#move-to-another-server" aria-label="Link to this section">#</a></h2>
+<p>New PC, or a NAS? <strong>Settings → Server → Jellyfin → Move to another server</strong> (Windows and Mac, administrator) carries over what everyone did: accounts, watched titles, progress, favorites and the collections you made.</p>
+<ol><li>Install Jellyfin on the new machine and give it the same videos. Let its scan finish.</li><li>In Mira, still signed in to the old server, click <strong>Move…</strong>, choose the new one and sign in as its administrator.</li><li>Check what will be carried, then start.</li></ol>
+<p>Libraries, Jellyfin's settings and passwords are not carried over. Nothing changes on the old server, so you can go back to it.</p>
       </article>
+      
       <footer class="doc-foot">
-        <nav class="pager" aria-label="Pages"><a class="previous" href="../iphone/" rel="prev"><span>Previous</span>iPhone and iPad</a><a class="next" href="../sign-in/" rel="next"><span>Next</span>Sign in</a></nav>
+        <nav class="pager" aria-label="Previous and next page"><a class="previous" href="../iphone/" rel="prev"><span>Previous</span>iPhone and iPad</a><a class="next" href="../sign-in/" rel="next"><span>Next</span>Sign in</a></nav>
         <p class="help"><a href="https://github.com/sasou-web/Mira/blob/main/wiki/en/jellyfin.md"><svg class="icon" aria-hidden="true"><use href="../img/icons.svg#pencil"/></svg>Edit this page on GitHub</a><a href="https://discord.miracinema.app"><svg class="icon" aria-hidden="true"><use href="../img/icons.svg#users"/></svg>Ask on Discord</a></p>
       </footer>
     </main>
+  </div>
+
+  <div class="dock" hidden>
+    <button type="button" class="to-find" aria-controls="side" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="../img/icons.svg#search"/></svg>Search</button>
+    <button type="button" class="to-pages" aria-controls="side" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="../img/icons.svg#stack"/></svg><span>Set up Jellyfin</span></button>
   </div>
 
   <footer class="foot wrap">

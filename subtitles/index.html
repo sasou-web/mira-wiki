@@ -27,42 +27,46 @@
   <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
   <link rel="preload" href="../fonts/nunito.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../css/wiki.css">
+  <link rel="stylesheet" href="../css/figures.css">
+  <script src="../js/device.js"></script>
   <script src="../js/wiki.js" defer></script>
 </head>
-<body class="wiki-page" data-search="../search.json" data-copy="Copy" data-copied="Copied" data-none="Nothing found for">
+<body class="page" data-search="../search.json" data-copy="Copy" data-copied="Copied" data-none="Nothing found for “{0}”">
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="bar wrap">
-    <a class="brand" href="../" aria-label="Mira wiki, home"><img src="../img/mark.svg" alt="" width="26" height="26">Mira <span class="kind">Wiki</span></a>
+    <a class="brand" href="../" aria-label="Mira wiki, home"><img src="../img/mark.svg" alt="" width="28" height="28">Mira <span class="kind">Wiki</span></a>
     <nav aria-label="Mira">
       <a href="https://miracinema.app/">Website</a>
-      <a href="https://miracinema.app/#download">Download</a>
       <a href="https://discord.miracinema.app">Discord</a>
     </nav>
-    <a class="lang" href="../fr/subtitles/" hreflang="fr" lang="fr">FR</a>
+    <a class="lang" href="../fr/subtitles/" hreflang="fr" lang="fr" aria-label="Français">FR</a>
+    <a class="get" href="https://miracinema.app/#download">Download</a>
   </header>
 
   <div class="wiki wrap">
-    <aside class="side">
+    <aside class="side" id="side">
+      <button class="shut" type="button" aria-label="Close" hidden><svg class="icon" aria-hidden="true"><use href="../img/icons.svg#close"/></svg></button>
       <form class="find" role="search" hidden>
-        <label class="field"><svg class="icon" aria-hidden="true"><use href="../img/icons.svg#search"/></svg><span class="visually-hidden">Search the wiki</span><input type="search" placeholder="Search…" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="found" aria-autocomplete="list"><kbd class="hint" aria-hidden="true">/</kbd></label>
+        <label class="field"><svg class="icon" aria-hidden="true"><use href="../img/icons.svg#search"/></svg><span class="visually-hidden">Search the wiki</span><input type="search" placeholder="Search" autocomplete="off" spellcheck="false" enterkeyhint="go" role="combobox" aria-expanded="false" aria-controls="found" aria-autocomplete="list"><kbd class="hint" aria-hidden="true">/</kbd></label>
         <ul class="found" id="found" role="listbox" hidden></ul>
         <p class="nothing" role="status"></p>
       </form>
       <details class="pages" open>
-        <summary>Pages<span class="where">Audio and subtitles</span></summary>
-        <nav aria-label="Pages"><ul><li><p class="group">Start</p><ul><li><a href="../">Welcome</a></li><li><a href="../windows/">Windows</a></li><li><a href="../mac/">Mac</a></li><li><a href="../iphone/">iPhone and iPad</a></li></ul></li><li><p class="group">Your server</p><ul><li><a href="../jellyfin/">Set up Jellyfin</a></li><li><a href="../sign-in/">Sign in</a></li><li><a href="../away/">Away from home</a></li><li><a href="../family/">Family &amp; friends</a></li><li><a href="../downloads/">Downloads</a></li></ul></li><li><p class="group">Watching</p><ul><li><a href="../library/">Your library</a></li><li><a href="../player/">The player</a></li><li><a href="./" aria-current="page">Audio and subtitles</a></li><li><a href="../together/">Watch together</a></li><li><a href="../anime-lists/">Anime lists</a></li><li><a href="../discord/">Discord</a></li></ul></li><li><p class="group">Help</p><ul><li><a href="../settings/">Settings</a></li><li><a href="../privacy/">Privacy</a></li><li><a href="../verify/">Verify</a></li><li><a href="../troubleshooting/">Troubleshooting</a></li><li><a href="../faq/">FAQ</a></li></ul></li></ul></nav>
+        <summary>All pages</summary>
+        <nav aria-label="Pages"><ul><li><p class="group">Start</p><ul><li><a href="../">Welcome</a></li><li><a href="../windows/">Windows</a></li><li><a href="../mac/">Mac</a></li><li><a href="../iphone/">iPhone and iPad</a></li></ul></li><li><p class="group">Your server</p><ul><li><a href="../jellyfin/">Set up Jellyfin</a></li><li><a href="../sign-in/">Sign in</a></li><li><a href="../away/">Away from home</a></li><li><a href="../family/">Family &amp; friends</a></li><li><a href="../downloads/">Downloads</a></li></ul></li><li><p class="group">Watching</p><ul><li><a href="../library/">Your library</a></li><li><a href="../discover/">Discover</a></li><li><a href="../player/">The player</a></li><li><a href="./" aria-current="page">Audio and subtitles</a><ul class="parts" aria-label="On this page"><li><a href="#your-languages-series-by-series">Your languages, series by series</a></li><li><a href="#in-the-player">In the player</a></li><li><a href="#sync-a-whole-season">Sync a whole season</a></li><li><a href="#automatic-subtitles">Automatic subtitles</a></li></ul></li><li><a href="../together/">Watch together</a></li><li><a href="../anime-lists/">Anime lists</a></li><li><a href="../discord/">Discord</a></li></ul></li><li><p class="group">Help</p><ul><li><a href="../settings/">Settings</a></li><li><a href="../privacy/">Privacy</a></li><li><a href="../verify/">Verify</a></li><li><a href="../troubleshooting/">Troubleshooting</a></li><li><a href="../faq/">FAQ</a></li></ul></li></ul></nav>
       </details>
     </aside>
 
     <main id="main" class="doc">
       <header class="doc-head">
-        <p class="crumb">Watching</p>
-        <h1>Audio and subtitles</h1>
-        <p class="lede">Your languages remembered series by series, subtitle style, files of your own, and subtitles found and synced by the server.</p>
-        <ul class="platforms" aria-label="For"><li>Windows</li><li>Mac</li><li>iPhone</li></ul>
+        <div>
+          <h1>Audio and subtitles</h1>
+          <p class="lede">Your languages remembered series by series, subtitle style, files of your own, and subtitles found and synced by the server.</p>
+          
+        </div>
+        
       </header>
-      <nav class="toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#your-languages-series-by-series">Your languages, series by series</a></li><li><a href="#in-the-player">In the player</a></li><li><a href="#automatic-subtitles">Automatic subtitles</a></li></ol></nav>
       <article class="prose">
 <h2 id="your-languages-series-by-series">Your languages, series by series<a class="anchor" href="#your-languages-series-by-series" aria-label="Link to this section">#</a></h2>
 <p>In <strong>Settings → Playback &amp; subtitles</strong>, choose your audio language and your subtitle language among 30. Mira picks from the tracks of each file: your language first, then English. <strong>Japanese first</strong> puts a Japanese track ahead of the others, as most anime are best in their original language. Until you choose, Mira starts with your device’s language (Windows, Mac or iPhone). On Windows, <strong>Custom order</strong> takes language codes in your own order (<code>ger,deu,de,eng,en</code>).</p>
@@ -70,8 +74,14 @@
 <p>Change the audio or subtitles of an episode, and Mira remembers it for the whole series: the next episodes get the same choice, matched by language and track name (&quot;Full&quot; rather than &quot;Signs&quot;, subtitles off…). An episode without a similar track falls back on your preferred languages. These choices follow your account to your other devices.</p>
 <p>The same page sets the size and style of subtitles (dark background, white or yellow, bold, height on screen), with a preview. Every subtitle follows them, styled anime subtitles included: only the signs and karaoke placed on the picture keep their own look. Picture subtitles (Blu-ray, DVD) follow the size and the height, not the color, bold or background.</p>
 <h2 id="in-the-player">In the player<a class="anchor" href="#in-the-player" aria-label="Link to this section">#</a></h2>
+<figure class="fig split"><div class="shot s-tracks-windows first on-windows on-mac on-iphone"><div class="pics"><div class="pic whole"><div class="glass"><img src="../img/wiki/tracks-windows-half.webp" srcset="../img/wiki/tracks-windows-half.webp 550w, ../img/wiki/tracks-windows.webp 1100w" sizes="(max-width: 760px) 92vw, 560px" width="1100" height="921" alt="Windows: The player's audio and subtitles menu: two lists, and a few tools under them." loading="lazy" decoding="async"></div><span class="n p1" aria-hidden="true">1<span class="tip"><b>Audio</b> The languages of the file</span></span><span class="n p2 end" aria-hidden="true">2<span class="tip"><b>Subtitles</b> The one shown is ticked</span></span><span class="n p3 end" aria-hidden="true">3<span class="tip"><b>Size and color</b> With a preview</span></span><span class="n p4 end" aria-hidden="true">4<span class="tip"><b>Load a file…</b> A subtitle file of your own</span></span><span class="n p5" aria-hidden="true">5<span class="tip"><b>Night sound</b> Softer explosions, clearer voices</span></span><span class="n p6 end" aria-hidden="true">6<span class="tip"><b>Delay</b> Too early or too late, by half a second</span></span><span class="n p7 end" aria-hidden="true">7<span class="tip"><b>Sync automatically</b> Puts them back on the voices for you</span></span></div></div><p class="note"><span class="only-mac">Shown on Windows.</span> <span class="only-iphone">Shown on Windows.</span></p><ol class="legend"><li class="l1"><b class="n" aria-hidden="true">1</b><div><strong><strong>Audio</strong></strong><span>The languages of the file</span></div></li><li class="l2"><b class="n" aria-hidden="true">2</b><div><strong><strong>Subtitles</strong></strong><span>The one shown is ticked</span></div></li><li class="l3"><b class="n" aria-hidden="true">3</b><div><strong><strong>Size and color</strong></strong><span>With a preview</span></div></li><li class="l4"><b class="n" aria-hidden="true">4</b><div><strong><strong>Load a file…</strong></strong><span>A subtitle file of your own</span></div></li><li class="l5"><b class="n" aria-hidden="true">5</b><div><strong><strong>Night sound</strong></strong><span>Softer explosions, clearer voices</span></div></li><li class="l6"><b class="n" aria-hidden="true">6</b><div><strong><strong>Delay</strong></strong><span>Too early or too late, by half a second</span></div></li><li class="l7"><b class="n" aria-hidden="true">7</b><div><strong><strong>Sync automatically</strong></strong><span>Puts them back on the voices for you</span></div></li></ol></div><!--/shot--></figure>
 <p>The <strong>audio and subtitles</strong> menu shows both lists side by side, the current track ticked: its language first, then its name, codec and channels. Below a line: <strong>Night sound</strong> under the audio, the subtitles' <strong>Delay</strong> and <strong>Sync automatically</strong> under the subtitles. <strong>Size and color</strong>, beside the Subtitles title, sets their size and color with a preview, kept for the next videos.</p>
-<ul><li><strong>Load a file…</strong> plays a subtitle file of your own (<code>.srt</code>, <code>.ass</code>, <code>.vtt</code>). With <strong>Keep loaded subtitles on Jellyfin</strong> on (Settings → Playback &amp; subtitles, the default), Mira sends it to Jellyfin as soon as you load it, so your other devices have it too; the player says when Jellyfin has it. Turn it off to keep a file for the playback only.</li><li><strong>A whole season at once</strong>: on a series' page, <strong>⋮</strong> at the end of the line of its seasons, then <strong>Add subtitles to Season 2…</strong>, takes a <code>.zip</code> or several files. Mira puts each file on its episode from its name (<code>S02E05</code>, <code>E05</code>, <code>- 05</code>, or a number counted from the start of the series) and shows it before sending; pick the episode of a file it couldn't place, then <strong>Keep on Jellyfin</strong>.</li><li><strong>Search…</strong>, beside it, appears when Jellyfin has a subtitle plugin, like Open Subtitles or Mira's own automatic subtitles. Mira says first what will be sent to the service.</li><li><strong>Delay</strong>, under the subtitles, shifts them by 0.5 s if they come too early or too late, for this video only. On iPhone, it is in the subtitles menu too.</li></ul>
+<ul><li><strong>Load a file…</strong> plays a subtitle file of your own (<code>.srt</code>, <code>.ass</code>, <code>.vtt</code>). With <strong>Keep loaded subtitles on Jellyfin</strong> on (Settings → Playback &amp; subtitles, the default), Mira sends it to Jellyfin as soon as you load it, so your other devices have it too; the player says when Jellyfin has it. Turn it off to keep a file for the playback only.</li><li><strong>A whole season at once</strong>: on a series' page, the subtitles button beside “x of y watched” takes a <code>.zip</code> or several files. Mira puts each file on its episode from its name (<code>S02E05</code>, <code>E05</code>, <code>- 05</code>, or a number counted from the start of the series) and shows it before sending; pick the episode of a file it couldn't place, then <strong>Keep on Jellyfin</strong>.</li><li><strong>Search…</strong>, beside it, appears when Jellyfin has a subtitle plugin, like Open Subtitles or Mira's own automatic subtitles. Mira says first what will be sent to the service.</li><li><strong>Delay</strong>, under the subtitles, shifts them by 0.5 s if they come too early or too late, for this video only. On iPhone, it is in the subtitles menu too.</li><li><strong>Sync automatically</strong> does it for you: it lines the subtitles up with another text track of the file, or with the voices, in a minute or two at most. It needs Mira's extension on Jellyfin. If it isn't sure, it changes nothing and says so.</li></ul>
+<h2 id="sync-a-whole-season">Sync a whole season<a class="anchor" href="#sync-a-whole-season" aria-label="Link to this section">#</a></h2>
+<p>When every episode of a season is off, open the series' page on Windows or Mac and click the wave button beside the subtitles one: <strong>Sync Season 1</strong>. Mira does one episode after the other and keeps going while you do something else: a small circle in the left rail shows how far it is.</p>
+<p>At the end, it says what became of each episode:</p>
+<div class="table"><table><thead><tr><th scope="col">Result</th><th scope="col">What it means</th></tr></thead><tbody><tr><td><strong>Synced</strong></td><td>They were off, they now fit</td></tr><tr><td><strong>Already right</strong></td><td>Nothing to change</td></tr><tr><td><strong>Couldn't match</strong></td><td>Mira wasn't sure enough and left them alone</td></tr><tr><td><strong>Jellyfin busy</strong></td><td>Try again later: what is done is skipped</td></tr><tr><td><strong>No text subtitles</strong></td><td>Picture subtitles, or none: nothing to sync</td></tr></tbody></table></div>
+<p>The synced subtitles are kept on Jellyfin, for all your devices, and your files are not touched. You need the administrator account, or an account Jellyfin allows to manage subtitles.</p>
 <h2 id="automatic-subtitles">Automatic subtitles<a class="anchor" href="#automatic-subtitles" aria-label="Link to this section">#</a></h2>
 <p>Mira's extension on Jellyfin can find subtitles by itself for each new film or episode, in the languages you choose, check that they fit the video and sync them to it. On Windows and Mac, signed in as Jellyfin's administrator: <strong>Settings → Server → Library care → Automatic subtitles</strong>.</p>
 <ol><li>Choose your <strong>Languages</strong>, and whether subtitles for the deaf and hard of hearing (SDH) are preferred, either, or avoided.</li><li>Choose the sources: <strong>OpenSubtitles</strong> works without an account (an account only raises the daily quota); <strong>SubDL</strong> needs a free API key of yours.</li><li><strong>Test the sources</strong>, then turn on <strong>Search automatically</strong>.</li></ol>
@@ -79,11 +89,17 @@
 <aside class="callout privacy"><p class="label"><svg class="icon" aria-hidden="true"><use href="../img/icons.svg#info"/></svg>Privacy</p><p>The sources receive the file's fingerprint and size (OpenSubtitles), the title's IMDb or TMDb ids, season and episode number, title, year and language. Never the file's name, never anything about you. Everything runs on your Jellyfin server: your devices send nothing.</p></aside>
 <p><strong>Also search for what is already there</strong> goes through your whole library once per language. It uses your daily quota, so it can take several days.</p>
       </article>
+      
       <footer class="doc-foot">
-        <nav class="pager" aria-label="Pages"><a class="previous" href="../player/" rel="prev"><span>Previous</span>The player</a><a class="next" href="../together/" rel="next"><span>Next</span>Watch together</a></nav>
+        <nav class="pager" aria-label="Previous and next page"><a class="previous" href="../player/" rel="prev"><span>Previous</span>The player</a><a class="next" href="../together/" rel="next"><span>Next</span>Watch together</a></nav>
         <p class="help"><a href="https://github.com/sasou-web/Mira/blob/main/wiki/en/subtitles.md"><svg class="icon" aria-hidden="true"><use href="../img/icons.svg#pencil"/></svg>Edit this page on GitHub</a><a href="https://discord.miracinema.app"><svg class="icon" aria-hidden="true"><use href="../img/icons.svg#users"/></svg>Ask on Discord</a></p>
       </footer>
     </main>
+  </div>
+
+  <div class="dock" hidden>
+    <button type="button" class="to-find" aria-controls="side" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="../img/icons.svg#search"/></svg>Search</button>
+    <button type="button" class="to-pages" aria-controls="side" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="../img/icons.svg#stack"/></svg><span>Audio and subtitles</span></button>
   </div>
 
   <footer class="foot wrap">

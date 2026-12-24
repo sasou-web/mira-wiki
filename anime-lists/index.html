@@ -27,42 +27,46 @@
   <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
   <link rel="preload" href="../fonts/nunito.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../css/wiki.css">
+  <link rel="stylesheet" href="../css/figures.css">
+  <script src="../js/device.js"></script>
   <script src="../js/wiki.js" defer></script>
 </head>
-<body class="wiki-page" data-search="../search.json" data-copy="Copy" data-copied="Copied" data-none="Nothing found for">
+<body class="page" data-search="../search.json" data-copy="Copy" data-copied="Copied" data-none="Nothing found for “{0}”">
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="bar wrap">
-    <a class="brand" href="../" aria-label="Mira wiki, home"><img src="../img/mark.svg" alt="" width="26" height="26">Mira <span class="kind">Wiki</span></a>
+    <a class="brand" href="../" aria-label="Mira wiki, home"><img src="../img/mark.svg" alt="" width="28" height="28">Mira <span class="kind">Wiki</span></a>
     <nav aria-label="Mira">
       <a href="https://miracinema.app/">Website</a>
-      <a href="https://miracinema.app/#download">Download</a>
       <a href="https://discord.miracinema.app">Discord</a>
     </nav>
-    <a class="lang" href="../fr/anime-lists/" hreflang="fr" lang="fr">FR</a>
+    <a class="lang" href="../fr/anime-lists/" hreflang="fr" lang="fr" aria-label="Français">FR</a>
+    <a class="get" href="https://miracinema.app/#download">Download</a>
   </header>
 
   <div class="wiki wrap">
-    <aside class="side">
+    <aside class="side" id="side">
+      <button class="shut" type="button" aria-label="Close" hidden><svg class="icon" aria-hidden="true"><use href="../img/icons.svg#close"/></svg></button>
       <form class="find" role="search" hidden>
-        <label class="field"><svg class="icon" aria-hidden="true"><use href="../img/icons.svg#search"/></svg><span class="visually-hidden">Search the wiki</span><input type="search" placeholder="Search…" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="found" aria-autocomplete="list"><kbd class="hint" aria-hidden="true">/</kbd></label>
+        <label class="field"><svg class="icon" aria-hidden="true"><use href="../img/icons.svg#search"/></svg><span class="visually-hidden">Search the wiki</span><input type="search" placeholder="Search" autocomplete="off" spellcheck="false" enterkeyhint="go" role="combobox" aria-expanded="false" aria-controls="found" aria-autocomplete="list"><kbd class="hint" aria-hidden="true">/</kbd></label>
         <ul class="found" id="found" role="listbox" hidden></ul>
         <p class="nothing" role="status"></p>
       </form>
       <details class="pages" open>
-        <summary>Pages<span class="where">Anime lists</span></summary>
-        <nav aria-label="Pages"><ul><li><p class="group">Start</p><ul><li><a href="../">Welcome</a></li><li><a href="../windows/">Windows</a></li><li><a href="../mac/">Mac</a></li><li><a href="../iphone/">iPhone and iPad</a></li></ul></li><li><p class="group">Your server</p><ul><li><a href="../jellyfin/">Set up Jellyfin</a></li><li><a href="../sign-in/">Sign in</a></li><li><a href="../away/">Away from home</a></li><li><a href="../family/">Family &amp; friends</a></li><li><a href="../downloads/">Downloads</a></li></ul></li><li><p class="group">Watching</p><ul><li><a href="../library/">Your library</a></li><li><a href="../player/">The player</a></li><li><a href="../subtitles/">Audio and subtitles</a></li><li><a href="../together/">Watch together</a></li><li><a href="./" aria-current="page">Anime lists</a></li><li><a href="../discord/">Discord</a></li></ul></li><li><p class="group">Help</p><ul><li><a href="../settings/">Settings</a></li><li><a href="../privacy/">Privacy</a></li><li><a href="../verify/">Verify</a></li><li><a href="../troubleshooting/">Troubleshooting</a></li><li><a href="../faq/">FAQ</a></li></ul></li></ul></nav>
+        <summary>All pages</summary>
+        <nav aria-label="Pages"><ul><li><p class="group">Start</p><ul><li><a href="../">Welcome</a></li><li><a href="../windows/">Windows</a></li><li><a href="../mac/">Mac</a></li><li><a href="../iphone/">iPhone and iPad</a></li></ul></li><li><p class="group">Your server</p><ul><li><a href="../jellyfin/">Set up Jellyfin</a></li><li><a href="../sign-in/">Sign in</a></li><li><a href="../away/">Away from home</a></li><li><a href="../family/">Family &amp; friends</a></li><li><a href="../downloads/">Downloads</a></li></ul></li><li><p class="group">Watching</p><ul><li><a href="../library/">Your library</a></li><li><a href="../discover/">Discover</a></li><li><a href="../player/">The player</a></li><li><a href="../subtitles/">Audio and subtitles</a></li><li><a href="../together/">Watch together</a></li><li><a href="./" aria-current="page">Anime lists</a><ul class="parts" aria-label="On this page"><li><a href="#connect-a-list">Connect a list</a></li><li><a href="#episodes-tick-themselves">Episodes tick themselves</a></li><li><a href="#my-list-in-discover">My list in Discover</a></li><li><a href="#on-an-anime-s-page">On an anime's page</a></li><li><a href="#when-mira-links-the-wrong-anime">When Mira links the wrong anime</a></li></ul></li><li><a href="../discord/">Discord</a></li></ul></li><li><p class="group">Help</p><ul><li><a href="../settings/">Settings</a></li><li><a href="../privacy/">Privacy</a></li><li><a href="../verify/">Verify</a></li><li><a href="../troubleshooting/">Troubleshooting</a></li><li><a href="../faq/">FAQ</a></li></ul></li></ul></nav>
       </details>
     </aside>
 
     <main id="main" class="doc">
       <header class="doc-head">
-        <p class="crumb">Watching</p>
-        <h1>AniList and MyAnimeList</h1>
-        <p class="lede">Connect your AniList or MyAnimeList: the episodes you finish tick themselves, and your list shows in Discover.</p>
-        <ul class="platforms" aria-label="For"><li>Windows</li><li>Mac</li><li>iPhone</li></ul>
+        <div>
+          <h1>AniList and MyAnimeList</h1>
+          <p class="lede">Connect your AniList or MyAnimeList: the episodes you finish tick themselves, and your list shows in Discover.</p>
+          
+        </div>
+        
       </header>
-      <nav class="toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#connect-a-list">Connect a list</a></li><li><a href="#episodes-tick-themselves">Episodes tick themselves</a></li><li><a href="#my-list-in-discover">My list in Discover</a></li><li><a href="#on-an-anime-s-page">On an anime's page</a></li><li><a href="#when-mira-links-the-wrong-anime">When Mira links the wrong anime</a></li></ol></nav>
       <article class="prose">
 <p>Mira keeps your AniList or your MyAnimeList up to date while you watch, and shows your list where you choose what to watch. One is enough; if you keep both, Mira ticks both.</p>
 <aside class="callout note"><p class="label"><svg class="icon" aria-hidden="true"><use href="../img/icons.svg#info"/></svg>Note</p><p>It needs Mira's extension on your Jellyfin, which Mira installs and updates by itself. See <a href="../jellyfin/">Jellyfin</a>.</p></aside>
@@ -72,24 +76,32 @@
 <h2 id="episodes-tick-themselves">Episodes tick themselves<a class="anchor" href="#episodes-tick-themselves" aria-label="Link to this section">#</a></h2>
 <p>When you finish an episode, in Mira or any other Jellyfin app, your server ticks it on your list a moment later.</p>
 <ul><li>A tick only goes up: an episode you watch again takes nothing back, and a finished anime stays finished.</li><li>What you had watched before connecting is not sent.</li><li><strong>Sent lately</strong> lists what Mira wrote during the last 30 days. <strong>Undo</strong> puts your list back as it was.</li><li>If a site is down, the episodes wait on your server and are ticked when it is back.</li></ul>
+<figure class="fig wide"><div class="shot s-lists-windows has-cuts first on-windows on-mac on-iphone"><div class="pics"><div class="pic whole"><div class="glass"><img src="../img/wiki/lists-windows-half.webp" srcset="../img/wiki/lists-windows-half.webp 1016w, ../img/wiki/lists-windows.webp 2032w" sizes="(max-width: 1000px) 92vw, (max-width: 1360px) calc(100vw - 350px), 1016px" width="2032" height="1242" alt="Windows: Settings, Anime lists: AniList and MyAnimeList connected, then what Mira does while you watch." loading="lazy" decoding="async"></div><span class="n p1" aria-hidden="true">1<span class="tip"><b>Your lists</b> <strong>Open</strong> yours, or <strong>Disconnect</strong> it</span></span><span class="n p2" aria-hidden="true">2<span class="tip"><b>Tick episodes when I finish them</b> The switch for all of it</span></span><span class="n p3 end" aria-hidden="true">3<span class="tip"><b>Keep what Mira adds private on AniList</b> Only you see those anime</span></span><span class="n p4" aria-hidden="true">4<span class="tip"><b>Show my list in Discover</b> The <strong>My list</strong> tab</span></span><span class="n p5" aria-hidden="true">5<span class="tip"><b>My list follows</b> Which one Discover shows</span></span><span class="n p6" aria-hidden="true">6<span class="tip"><b>Sent lately</b> What Mira wrote, with <strong>Undo</strong></span></span></div><div class="pic cut c1" aria-hidden="true"><div class="glass"><img src="../img/wiki/lists-windows-half.webp" srcset="../img/wiki/lists-windows-half.webp 1016w, ../img/wiki/lists-windows.webp 2032w" sizes="192vw" width="2032" height="1242" alt="" loading="lazy" decoding="async"></div><span class="n p1" aria-hidden="true">1<span class="tip"><b>Your lists</b> <strong>Open</strong> yours, or <strong>Disconnect</strong> it</span></span><span class="n p2" aria-hidden="true">2<span class="tip"><b>Tick episodes when I finish them</b> The switch for all of it</span></span><span class="n p3 end" aria-hidden="true">3<span class="tip"><b>Keep what Mira adds private on AniList</b> Only you see those anime</span></span><span class="n p4" aria-hidden="true">4<span class="tip"><b>Show my list in Discover</b> The <strong>My list</strong> tab</span></span><span class="n p5" aria-hidden="true">5<span class="tip"><b>My list follows</b> Which one Discover shows</span></span><span class="n p6" aria-hidden="true">6<span class="tip"><b>Sent lately</b> What Mira wrote, with <strong>Undo</strong></span></span></div></div><p class="note"><span class="only-mac">Shown on Windows.</span> <span class="only-iphone">Shown on Windows.</span></p><ol class="legend"><li class="l1"><b class="n" aria-hidden="true">1</b><div><strong>Your lists</strong><span><strong>Open</strong> yours, or <strong>Disconnect</strong> it</span></div></li><li class="l2"><b class="n" aria-hidden="true">2</b><div><strong><strong>Tick episodes when I finish them</strong></strong><span>The switch for all of it</span></div></li><li class="l3"><b class="n" aria-hidden="true">3</b><div><strong><strong>Keep what Mira adds private on AniList</strong></strong><span>Only you see those anime</span></div></li><li class="l4"><b class="n" aria-hidden="true">4</b><div><strong><strong>Show my list in Discover</strong></strong><span>The <strong>My list</strong> tab</span></div></li><li class="l5"><b class="n" aria-hidden="true">5</b><div><strong><strong>My list follows</strong></strong><span>Which one Discover shows</span></div></li><li class="l6"><b class="n" aria-hidden="true">6</b><div><strong><strong>Sent lately</strong></strong><span>What Mira wrote, with <strong>Undo</strong></span></div></li></ol></div><!--/shot--></figure>
 <p>Turn <strong>Tick episodes when I finish them</strong> off to keep your list yours alone.</p>
 <h2 id="my-list-in-discover">My list in Discover<a class="anchor" href="#my-list-in-discover" aria-label="Link to this section">#</a></h2>
+<figure class="fig wide"><div class="shot s-mylist-windows has-cuts first on-windows on-mac on-iphone"><div class="pics"><div class="pic whole"><div class="glass"><img src="../img/wiki/mylist-windows-half.webp" srcset="../img/wiki/mylist-windows-half.webp 1016w, ../img/wiki/mylist-windows.webp 2032w" sizes="(max-width: 1000px) 92vw, (max-width: 1360px) calc(100vw - 350px), 1016px" width="2032" height="852" alt="Windows: Discover on the My list tab: the next episode of the anime you watched last." loading="lazy" decoding="async"></div><span class="n p1 end" aria-hidden="true">1<span class="tip"><b>My list</b> The fifth tab</span></span><span class="n p2" aria-hidden="true">2<span class="tip"><b>Play episode 5</b> What comes next, ready to play</span></span><span class="n p3" aria-hidden="true">3<span class="tip"><b>4 of 28</b> Your list, to change it here</span></span></div><div class="pic cut c1" aria-hidden="true"><div class="glass"><img src="../img/wiki/mylist-windows-half.webp" srcset="../img/wiki/mylist-windows-half.webp 1016w, ../img/wiki/mylist-windows.webp 2032w" sizes="209vw" width="2032" height="852" alt="" loading="lazy" decoding="async"></div><span class="n p2" aria-hidden="true">2<span class="tip"><b>Play episode 5</b> What comes next, ready to play</span></span><span class="n p3" aria-hidden="true">3<span class="tip"><b>4 of 28</b> Your list, to change it here</span></span></div><div class="pic cut c2" aria-hidden="true"><div class="glass"><img src="../img/wiki/mylist-windows-half.webp" srcset="../img/wiki/mylist-windows-half.webp 1016w, ../img/wiki/mylist-windows.webp 2032w" sizes="200vw" width="2032" height="852" alt="" loading="lazy" decoding="async"></div><span class="n p1 end" aria-hidden="true">1<span class="tip"><b>My list</b> The fifth tab</span></span></div></div><p class="note"><span class="only-mac">Shown on Windows.</span> <span class="only-iphone">Shown on Windows.</span></p><ol class="legend"><li class="l1"><b class="n" aria-hidden="true">1</b><div><strong><strong>My list</strong></strong><span>The fifth tab</span></div></li><li class="l2"><b class="n" aria-hidden="true">2</b><div><strong><strong>Play episode 5</strong></strong><span>What comes next, ready to play</span></div></li><li class="l3"><b class="n" aria-hidden="true">3</b><div><strong><strong>4 of 28</strong></strong><span>Your list, to change it here</span></div></li></ol></div><!--/shot--></figure>
 <p><strong>Discover</strong> gets a fifth choice, <strong>My list</strong>, arranged by what you can do with each anime:</p>
 <ul><li>what comes next in the one you watched last, with <strong>Play</strong>;</li><li><strong>Ready to watch</strong>: started or planned, and in your library;</li><li><strong>To get</strong>: planned, and not in your library yet;</li><li><strong>What comes next</strong>: the sequel of an anime you finished;</li><li><strong>Finished lately</strong>, to give it your score.</li></ul>
 <p>With two lists, <strong>My list follows</strong> (Settings, <strong>Anime lists</strong>) says which one is shown. Mira never copies one list into the other.</p>
 <h2 id="on-an-anime-s-page">On an anime's page<a class="anchor" href="#on-an-anime-s-page" aria-label="Link to this section">#</a></h2>
-<p>On a series, your list is beside the counter of the season shown (&quot;Completed · ★ 9&quot;); how far you are is added when your list and Mira do not count the same. On a film, it is a line of its own. Click it to change the status, the episodes watched or your score. <strong>Add to my list</strong> (<strong>Add</strong> on a film) puts an anime that is not on your list yet in Planning.</p>
+<p>A line says where you are (&quot;Watching · 17 of 28 · ★ 9&quot;). Click it to change the status, the episodes watched or your score. <strong>Add</strong> puts an anime that is not on your list yet in Planning.</p>
 <h2 id="when-mira-links-the-wrong-anime">When Mira links the wrong anime<a class="anchor" href="#when-mira-links-the-wrong-anime" aria-label="Link to this section">#</a></h2>
 <p>A season in your library is often an anime of its own on these sites. Mira finds which one for almost all of them. When it isn't sure, it ticks nothing and asks you once: <strong>Choose…</strong>, look the anime up, <strong>Link</strong>. Your choice holds for everyone on your server.</p>
 <p>If a season is linked to the wrong anime, click its line, then <strong>Not this one?</strong>. Mira can move the episodes it ticked to the right one.</p>
 <aside class="callout privacy"><p class="label"><svg class="icon" aria-hidden="true"><use href="../img/icons.svg#info"/></svg>Privacy</p><p>The apps never talk to AniList or MyAnimeList: your Jellyfin server does, and only for the site you connect. The site learns which anime you finish or add, your scores, and your server's IP address. It never learns the names of your files or the rest of your library. <strong>Disconnect</strong> forgets the connection at once. See <a href="../privacy/">Privacy</a>.</p></aside>
 <p>Mira is not an official app of AniList or MyAnimeList.</p>
       </article>
+      
       <footer class="doc-foot">
-        <nav class="pager" aria-label="Pages"><a class="previous" href="../together/" rel="prev"><span>Previous</span>Watch together</a><a class="next" href="../discord/" rel="next"><span>Next</span>Discord</a></nav>
+        <nav class="pager" aria-label="Previous and next page"><a class="previous" href="../together/" rel="prev"><span>Previous</span>Watch together</a><a class="next" href="../discord/" rel="next"><span>Next</span>Discord</a></nav>
         <p class="help"><a href="https://github.com/sasou-web/Mira/blob/main/wiki/en/anime-lists.md"><svg class="icon" aria-hidden="true"><use href="../img/icons.svg#pencil"/></svg>Edit this page on GitHub</a><a href="https://discord.miracinema.app"><svg class="icon" aria-hidden="true"><use href="../img/icons.svg#users"/></svg>Ask on Discord</a></p>
       </footer>
     </main>
+  </div>
+
+  <div class="dock" hidden>
+    <button type="button" class="to-find" aria-controls="side" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="../img/icons.svg#search"/></svg>Search</button>
+    <button type="button" class="to-pages" aria-controls="side" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="../img/icons.svg#stack"/></svg><span>Anime lists</span></button>
   </div>
 
   <footer class="foot wrap">

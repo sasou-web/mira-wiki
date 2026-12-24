@@ -27,42 +27,46 @@
   <link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
   <link rel="preload" href="../../fonts/nunito.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../../css/wiki.css">
+  <link rel="stylesheet" href="../../css/figures.css">
+  <script src="../../js/device.js"></script>
   <script src="../../js/wiki.js" defer></script>
 </head>
-<body class="wiki-page" data-search="../search.json" data-copy="Copier" data-copied="Copié" data-none="Rien trouvé pour">
+<body class="page" data-search="../search.json" data-copy="Copier" data-copied="Copié" data-none="Rien trouvé pour « {0} »">
   <a class="skip" href="#main">Aller au contenu</a>
 
   <header class="bar wrap">
-    <a class="brand" href="../" aria-label="Wiki de Mira, accueil"><img src="../../img/mark.svg" alt="" width="26" height="26">Mira <span class="kind">Wiki</span></a>
+    <a class="brand" href="../" aria-label="Wiki de Mira, accueil"><img src="../../img/mark.svg" alt="" width="28" height="28">Mira <span class="kind">Wiki</span></a>
     <nav aria-label="Mira">
       <a href="https://miracinema.app/fr/">Site</a>
-      <a href="https://miracinema.app/fr/#download">Télécharger</a>
       <a href="https://discord.miracinema.app">Discord</a>
     </nav>
-    <a class="lang" href="../../windows/" hreflang="en" lang="en">EN</a>
+    <a class="lang" href="../../windows/" hreflang="en" lang="en" aria-label="English">EN</a>
+    <a class="get" href="https://miracinema.app/fr/#download">Télécharger</a>
   </header>
 
   <div class="wiki wrap">
-    <aside class="side">
+    <aside class="side" id="side">
+      <button class="shut" type="button" aria-label="Fermer" hidden><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#close"/></svg></button>
       <form class="find" role="search" hidden>
-        <label class="field"><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#search"/></svg><span class="visually-hidden">Chercher dans le wiki</span><input type="search" placeholder="Chercher…" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="found" aria-autocomplete="list"><kbd class="hint" aria-hidden="true">/</kbd></label>
+        <label class="field"><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#search"/></svg><span class="visually-hidden">Chercher dans le wiki</span><input type="search" placeholder="Chercher" autocomplete="off" spellcheck="false" enterkeyhint="go" role="combobox" aria-expanded="false" aria-controls="found" aria-autocomplete="list"><kbd class="hint" aria-hidden="true">/</kbd></label>
         <ul class="found" id="found" role="listbox" hidden></ul>
         <p class="nothing" role="status"></p>
       </form>
       <details class="pages" open>
-        <summary>Pages<span class="where">Windows</span></summary>
-        <nav aria-label="Pages"><ul><li><p class="group">Bien démarrer</p><ul><li><a href="../">Bienvenue</a></li><li><a href="./" aria-current="page">Windows</a></li><li><a href="../mac/">Mac</a></li><li><a href="../iphone/">iPhone et iPad</a></li></ul></li><li><p class="group">Ton serveur</p><ul><li><a href="../jellyfin/">Préparer Jellyfin</a></li><li><a href="../sign-in/">Se connecter</a></li><li><a href="../away/">Hors de chez toi</a></li><li><a href="../family/">Famille &amp; amis</a></li><li><a href="../downloads/">Téléchargements</a></li></ul></li><li><p class="group">Regarder</p><ul><li><a href="../library/">Ta bibliothèque</a></li><li><a href="../player/">Le lecteur</a></li><li><a href="../subtitles/">Audio et sous-titres</a></li><li><a href="../together/">Regarder ensemble</a></li><li><a href="../anime-lists/">Listes d’anime</a></li><li><a href="../discord/">Discord</a></li></ul></li><li><p class="group">Aide</p><ul><li><a href="../settings/">Réglages</a></li><li><a href="../privacy/">Vie privée</a></li><li><a href="../verify/">Vérifier</a></li><li><a href="../troubleshooting/">Dépannage</a></li><li><a href="../faq/">Questions</a></li></ul></li></ul></nav>
+        <summary>Toutes les pages</summary>
+        <nav aria-label="Pages"><ul><li><p class="group">Bien démarrer</p><ul><li><a href="../">Bienvenue</a></li><li><a href="./" aria-current="page">Windows</a><ul class="parts" aria-label="Sur cette page"><li><a href="#telecharger">Télécharger</a></li><li><a href="#passer-smartscreen">Passer SmartScreen</a></li><li><a href="#si-le-controle-intelligent-des-applications-bloque-mira">Si le Contrôle intelligent des applications bloque Mira</a></li><li><a href="#premier-lancement">Premier lancement</a></li><li><a href="#le-moteur-video">Le moteur vidéo</a></li><li><a href="#mises-a-jour">Mises à jour</a></li><li><a href="#mira-pres-de-l-horloge">Mira près de l’horloge</a></li><li><a href="#desinstaller">Désinstaller</a></li></ul></li><li><a href="../mac/">Mac</a></li><li><a href="../iphone/">iPhone et iPad</a></li></ul></li><li><p class="group">Ton serveur</p><ul><li><a href="../jellyfin/">Préparer Jellyfin</a></li><li><a href="../sign-in/">Se connecter</a></li><li><a href="../away/">Hors de chez toi</a></li><li><a href="../family/">Famille &amp; amis</a></li><li><a href="../downloads/">Téléchargements</a></li></ul></li><li><p class="group">Regarder</p><ul><li><a href="../library/">Ta bibliothèque</a></li><li><a href="../discover/">Découvrir</a></li><li><a href="../player/">Le lecteur</a></li><li><a href="../subtitles/">Audio et sous-titres</a></li><li><a href="../together/">Regarder ensemble</a></li><li><a href="../anime-lists/">Listes d’anime</a></li><li><a href="../discord/">Discord</a></li></ul></li><li><p class="group">Aide</p><ul><li><a href="../settings/">Réglages</a></li><li><a href="../privacy/">Vie privée</a></li><li><a href="../verify/">Vérifier</a></li><li><a href="../troubleshooting/">Dépannage</a></li><li><a href="../faq/">Questions</a></li></ul></li></ul></nav>
       </details>
     </aside>
 
     <main id="main" class="doc">
       <header class="doc-head">
-        <p class="crumb">Bien démarrer</p>
-        <h1>Installer sur Windows</h1>
-        <p class="lede">Télécharger Mira pour Windows, passer SmartScreen, ajouter le moteur vidéo et garder Mira à jour.</p>
-        <ul class="platforms" aria-label="Pour"><li>Windows 10</li><li>Windows 11</li></ul>
+        <div>
+          <h1>Installer sur Windows</h1>
+          <p class="lede">Télécharger Mira pour Windows, passer SmartScreen, ajouter le moteur vidéo et garder Mira à jour.</p>
+          <p class="for">Pour Windows 10 et Windows 11</p>
+        </div>
+        
       </header>
-      <nav class="toc" aria-label="Sur cette page"><p>Sur cette page</p><ol><li><a href="#telecharger">Télécharger</a></li><li><a href="#passer-smartscreen">Passer SmartScreen</a></li><li><a href="#premier-lancement">Premier lancement</a></li><li><a href="#le-moteur-video">Le moteur vidéo</a></li><li><a href="#mises-a-jour">Mises à jour</a></li><li><a href="#desinstaller">Désinstaller</a></li></ol></nav>
       <article class="prose">
 <h2 id="telecharger">Télécharger<a class="anchor" href="#telecharger" aria-label="Lien vers cette partie">#</a></h2>
 <p>La <a href="https://github.com/sasou-web/Mira/releases/latest" rel="noopener">dernière version</a> propose trois fichiers pour Windows. Un seul suffit.</p>
@@ -72,23 +76,37 @@
 <p>Les fichiers Windows de Mira ne sont pas encore signés : Windows SmartScreen peut dire « Windows a protégé votre ordinateur ». Clique sur <strong>Informations complémentaires</strong>, puis <strong>Exécuter quand même</strong>. Tu peux d’abord vérifier que ton fichier est bien celui publié : chaque fichier a son <code>.sha256</code> à côté de lui dans la version.</p>
 <div class="code"><pre data-language="powershell"><code>Get-FileHash .\Mira-0.9.33-win-x64-setup.exe -Algorithm SHA256</code></pre></div>
 <p>La valeur doit être celle du fichier <code>.sha256</code>. D’autres façons de vérifier, et pourquoi Windows prévient : <a href="../verify/">Vérifier ton téléchargement</a>.</p>
+<h2 id="si-le-controle-intelligent-des-applications-bloque-mira">Si le Contrôle intelligent des applications bloque Mira<a class="anchor" href="#si-le-controle-intelligent-des-applications-bloque-mira" aria-label="Lien vers cette partie">#</a></h2>
+<p>Certains PC sous Windows 11 ont une deuxième protection, le <strong>Contrôle intelligent des applications</strong> (Smart App Control). Il bloque les apps qui ne sont pas signées et que Microsoft ne connaît pas encore, sans bouton <strong>Exécuter quand même</strong> : <a href="https://support.microsoft.com/topic/what-is-smart-app-control-285ea03d-fa88-4d56-882e-6698afdb7003" rel="noopener">Microsoft ne propose aucun moyen de laisser passer une seule app</a>. Il peut bloquer Mira la première fois, ou une de ses mises à jour plus tard.</p>
+<p>Pour savoir s’il est allumé chez toi : <strong>Sécurité Windows → Contrôle des applications et du navigateur → Paramètres du Contrôle intelligent des applications</strong>. En mode <strong>Évaluation</strong>, il observe et ne bloque rien.</p>
+<p>Tu as alors deux choix :</p>
+<ul><li><strong>Le laisser allumé</strong> et utiliser Mira sur un autre appareil : un Mac, un iPhone ou un PC qui ne l’a pas.</li><li><strong>L’éteindre.</strong> Ça baisse la protection de tout le PC, pour toutes les apps, pas seulement pour Mira, et les versions plus anciennes de Windows ne savent pas le rallumer sans réinitialiser le PC. Ne le fais que si tu l’acceptes.</li></ul>
 <h2 id="premier-lancement">Premier lancement<a class="anchor" href="#premier-lancement" aria-label="Lien vers cette partie">#</a></h2>
 <ol><li>Ouvre Mira. La première fois, un écran de bienvenue explique ce que font Jellyfin et Mira.</li><li>Mira cherche Jellyfin sur ce PC, sur le réseau de la maison et sur tes appareils Tailscale, et remplit l’adresse trouvée. Entre ton nom d’utilisateur et ton mot de passe Jellyfin, puis <strong>Se connecter</strong>. Plus de détails dans <a href="../sign-in/">Se connecter à Jellyfin</a>.</li><li>Pas encore de Jellyfin ? Choisis <strong>Pas encore de serveur : Mira installe Jellyfin sur ce PC</strong>. Voir <a href="../jellyfin/">Préparer Jellyfin</a>.</li></ol>
 <h2 id="le-moteur-video">Le moteur vidéo<a class="anchor" href="#le-moteur-video" aria-label="Lien vers cette partie">#</a></h2>
 <p>Mira lit avec mpv. Son moteur (31 Mo) n’est pas dans les fichiers de Mira : Mira télécharge une version précise des builds Windows de mpv sur SourceForge et vérifie son SHA-256 avant de s’en servir.</p>
-<ul><li>Avec l’installateur, laisse cochée <strong>Télécharger le moteur vidéo mpv</strong>.</li><li>Sinon, Mira le propose à la première lecture, ou dans <strong>Réglages → Lecture &amp; sous-titres → Image et son → Moteur vidéo</strong>.</li><li>Tu as déjà mpv.net ou Jellyfin MPV Shim ? Mira réutilise leur moteur et ne télécharge rien. Tu peux aussi choisir une autre <code>libmpv-2.dll</code> 64 bits au même endroit.</li></ul>
+<ul><li>Avec l’installateur, laisse cochée <strong>Télécharger le moteur vidéo mpv</strong>.</li><li>Sinon, Mira le propose à la première lecture, ou dans <strong>Réglages → Lecture &amp; sous-titres → Image et son → Moteur vidéo</strong>.</li><li>Mira se sert de son propre moteur, même si mpv.net ou Jellyfin MPV Shim est sur le PC : le leur ne sert qu’en attendant celui de Mira. Tu peux aussi choisir une autre <code>libmpv-2.dll</code> 64 bits au même endroit.</li></ul>
 <h2 id="mises-a-jour">Mises à jour<a class="anchor" href="#mises-a-jour" aria-label="Lien vers cette partie">#</a></h2>
 <p>Mira se met à jour seul. Quelques secondes après son ouverture, puis toutes les 6 heures, il demande à GitHub s’il existe une nouvelle version, la télécharge en arrière-plan, vérifie qu’elle est signée par Mira avec la taille et le SHA-256 annoncés, et l’installe quand tu fermes Mira. <strong>Redémarrer</strong>, dans l’avis, l’installe tout de suite.</p>
 <p>Pour arrêter la recherche automatique, désactive <strong>Réglages → Général → Mettre à jour automatiquement</strong>. Le bouton <strong>Rechercher</strong> reste là.</p>
 <p>Tes réglages et ta session sont dans le dossier <code>data</code>, qu’une mise à jour ne touche jamais.</p>
+<h2 id="mira-pres-de-l-horloge">Mira près de l’horloge<a class="anchor" href="#mira-pres-de-l-horloge" aria-label="Lien vers cette partie">#</a></h2>
+<p>Sur le PC où tourne Jellyfin, Mira travaille aussi pour tes autres appareils : il suit tes séries, télécharge et range ta bibliothèque. Quand il a ce travail à faire, fermer sa fenêtre le range près de l’horloge, dans la barre des tâches, au lieu de l’arrêter.</p>
+<ul><li>Clique sur son icône pour retrouver la fenêtre. Un clic droit donne les commandes de lecture et <strong>Quitter Mira</strong>, qui le ferme vraiment.</li><li>Une mise à jour prête s’installe toute seule après quelques minutes près de l’horloge, quand rien ne joue.</li><li><strong>Réglages → Général → Ouvrir Mira au démarrage du PC</strong> l’y ramène après un redémarrage, sans fenêtre.</li></ul>
 <h2 id="desinstaller">Désinstaller<a class="anchor" href="#desinstaller" aria-label="Lien vers cette partie">#</a></h2>
 <p><strong>Paramètres → Applications → Mira</strong>. Le désinstallateur demande avant d’effacer tes données (non par défaut), puis liste ce qui reste sur le PC : Jellyfin si Mira l’a installé, la règle de pare-feu « Mira - Jellyfin », et le droit de lecture de Jellyfin sur tes dossiers de vidéos.</p>
       </article>
+      
       <footer class="doc-foot">
-        <nav class="pager" aria-label="Pages"><a class="previous" href="../" rel="prev"><span>Précédent</span>Bienvenue</a><a class="next" href="../mac/" rel="next"><span>Suivant</span>Mac</a></nav>
+        <nav class="pager" aria-label="Page d’avant et page d’après"><a class="previous" href="../" rel="prev"><span>Précédent</span>Bienvenue</a><a class="next" href="../mac/" rel="next"><span>Suivant</span>Mac</a></nav>
         <p class="help"><a href="https://github.com/sasou-web/Mira/blob/main/wiki/fr/windows.md"><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#pencil"/></svg>Modifier cette page sur GitHub</a><a href="https://discord.miracinema.app"><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#users"/></svg>Demander sur Discord</a></p>
       </footer>
     </main>
+  </div>
+
+  <div class="dock" hidden>
+    <button type="button" class="to-find" aria-controls="side" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#search"/></svg>Chercher</button>
+    <button type="button" class="to-pages" aria-controls="side" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="../../img/icons.svg#stack"/></svg><span>Windows</span></button>
   </div>
 
   <footer class="foot wrap">
