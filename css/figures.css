@@ -8,7 +8,7 @@
 .s-home-windows .whole .p6 { left: 5.5%; top: 81.1%; }
 .s-home-windows .whole .p7 { left: 5.5%; top: 87.8%; }
 .s-home-windows .whole .p8 { left: 5.5%; top: 94.4%; }
-.s-home-windows .whole .p9 { left: 19.2%; top: 54%; }
+.s-home-windows .whole .p9 { left: 19.2%; top: 52.8%; }
 .s-home-windows .whole .p10 { left: 76.3%; top: 5%; }
 .s-home-windows .c1 .glass { aspect-ratio: 93312 / 145800; }
 .s-home-windows .c1 img { width: 277.78%; left: 0%; top: 0%; }
@@ -20,7 +20,7 @@
 .s-home-windows .c1 .p6 { left: 15.28%; top: 81.1%; }
 .s-home-windows .c1 .p7 { left: 15.28%; top: 87.8%; }
 .s-home-windows .c1 .p8 { left: 15.28%; top: 94.4%; }
-.s-home-windows .c1 .p9 { left: 53.33%; top: 54%; }
+.s-home-windows .c1 .p9 { left: 53.33%; top: 52.8%; }
 .s-home-windows .c2 .glass { aspect-ratio: 98496 / 23328; }
 .s-home-windows .c2 img { width: 263.16%; left: -163.16%; top: 0%; }
 .s-home-windows .c2 .p10 { left: 37.63%; top: 31.25%; }
@@ -32,7 +32,7 @@
 .s-home-mac .whole .p5 { left: 5.8%; top: 83.3%; }
 .s-home-mac .whole .p6 { left: 5.8%; top: 89.3%; }
 .s-home-mac .whole .p7 { left: 5.8%; top: 95.5%; }
-.s-home-mac .whole .p8 { left: 17.1%; top: 57.8%; }
+.s-home-mac .whole .p8 { left: 17.1%; top: 59.2%; }
 .s-home-mac .c1 .glass { aspect-ratio: 93312 / 162000; }
 .s-home-mac .c1 img { width: 277.78%; left: 0%; top: 0%; }
 .s-home-mac .c1 .p1 { left: 17.5%; top: 13.8%; }
@@ -42,7 +42,7 @@
 .s-home-mac .c1 .p5 { left: 16.11%; top: 83.3%; }
 .s-home-mac .c1 .p6 { left: 16.11%; top: 89.3%; }
 .s-home-mac .c1 .p7 { left: 16.11%; top: 95.5%; }
-.s-home-mac .c1 .p8 { left: 47.5%; top: 57.8%; }
+.s-home-mac .c1 .p8 { left: 47.5%; top: 59.2%; }
 .s-home-iphone .whole .glass { aspect-ratio: 780 / 1696; }
 .s-home-iphone .whole .p1 { left: 20%; top: 90.2%; }
 .s-home-iphone .whole .p2 { left: 88%; top: 90.2%; }
@@ -136,20 +136,20 @@
 .s-title-iphone .whole .p4 { left: 75.2%; top: 53.8%; }
 .s-title-iphone .whole .p5 { left: 89%; top: 53.8%; }
 .s-episodes-windows .whole .glass { aspect-ratio: 2032 / 1143; }
-.s-episodes-windows .whole .p1 { left: 21.8%; top: 19.5%; }
-.s-episodes-windows .whole .p2 { left: 84.8%; top: 13.1%; }
-.s-episodes-windows .whole .p3 { left: 27%; top: 26.7%; }
-.s-episodes-windows .whole .p4 { left: 60.3%; top: 26.7%; }
-.s-episodes-windows .whole .p5 { left: 6.2%; top: 48.3%; }
-.s-episodes-windows .c1 .glass { aspect-ratio: 97536 / 60579; }
-.s-episodes-windows .c1 img { width: 208.33%; left: -7.29%; top: -13.21%; }
-.s-episodes-windows .c1 .p1 { left: 38.13%; top: 23.58%; }
-.s-episodes-windows .c1 .p3 { left: 48.96%; top: 37.17%; }
-.s-episodes-windows .c1 .p5 { left: 5.63%; top: 77.92%; }
-.s-episodes-windows .c2 .glass { aspect-ratio: 97536 / 60579; }
-.s-episodes-windows .c2 img { width: 208.33%; left: -104.17%; top: -13.21%; }
-.s-episodes-windows .c2 .p2 { left: 72.5%; top: 11.51%; }
-.s-episodes-windows .c2 .p4 { left: 21.46%; top: 37.17%; }
+.s-episodes-windows .whole .p1 { left: 23.3%; top: 67.3%; }
+.s-episodes-windows .whole .p2 { left: 84.8%; top: 67.3%; }
+.s-episodes-windows .whole .p3 { left: 27.7%; top: 79.6%; }
+.s-episodes-windows .whole .p4 { left: 60.8%; top: 74.6%; }
+.s-episodes-windows .whole .p5 { left: 5.4%; top: 95.9%; }
+.s-episodes-windows .c1 .glass { aspect-ratio: 97536 / 48006; }
+.s-episodes-windows .c1 img { width: 208.33%; left: -7.29%; top: -138.1%; }
+.s-episodes-windows .c1 .p1 { left: 41.25%; top: 22.14%; }
+.s-episodes-windows .c1 .p3 { left: 50.42%; top: 51.43%; }
+.s-episodes-windows .c1 .p5 { left: 3.96%; top: 90.24%; }
+.s-episodes-windows .c2 .glass { aspect-ratio: 97536 / 48006; }
+.s-episodes-windows .c2 img { width: 208.33%; left: -104.17%; top: -138.1%; }
+.s-episodes-windows .c2 .p2 { left: 72.5%; top: 22.14%; }
+.s-episodes-windows .c2 .p4 { left: 22.5%; top: 39.52%; }
 .s-shelf-windows .whole .glass { aspect-ratio: 2032 / 1143; }
 .s-shelf-windows .whole .p1 { left: 6.1%; top: 43.9%; }
 .s-shelf-windows .whole .p2 { left: 24%; top: 50%; }
@@ -238,7 +238,7 @@
 .s-tracks-windows .whole .glass { aspect-ratio: 1100 / 921; }
 .s-tracks-windows .whole .p1 { left: 14.2%; top: 6%; }
 .s-tracks-windows .whole .p2 { left: 66.6%; top: 6%; }
-.s-tracks-windows .whole .p3 { left: 75%; top: 6%; }
+.s-tracks-windows .whole .p3 { left: 83.8%; top: 6%; }
 .s-tracks-windows .whole .p4 { left: 57%; top: 70.4%; }
 .s-tracks-windows .whole .p5 { left: 35.3%; top: 80.5%; }
 .s-tracks-windows .whole .p6 { left: 70.6%; top: 84.4%; }
