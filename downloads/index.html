@@ -74,6 +74,7 @@
 <p>The <strong>Downloads</strong> button on the left bar lists the downloaders:</p>
 <ul><li><strong>TorLink</strong>, turned on in one click: Mira installs Node.js and TorLink, checked, in its own folder. Its interface runs inside Mira.</li><li><strong>qBittorrent</strong>, for private trackers, which only accept known clients. <strong>Install qBittorrent</strong> uses the official installer, checked; Mira runs it with a profile of its own and hands it the magnet links and <code>.torrent</code> files you paste.</li></ul>
 <h2 id="follow-it-from-another-device">Follow it from another device<a class="anchor" href="#follow-it-from-another-device" aria-label="Link to this section">#</a></h2>
+<p>On Windows and Mac, <strong>Downloads</strong> on another PC than Jellyfin's shows what happens over there: what is downloading, the shows you follow with their next episode, the last titles sorted. Type a title, <strong>Search</strong>, then <strong>Download</strong> on the version you want. <strong>+</strong> takes a magnet link.</p>
 <h2 id="sorted-by-themselves">Sorted by themselves<a class="anchor" href="#sorted-by-themselves" aria-label="Link to this section">#</a></h2>
 <p>Finished downloads go into the library without you touching anything:</p>
 <ul><li>films as <code>Title (Year)\Title (Year).mkv</code>;</li><li>episodes into their show and season;</li><li>anime into <code>Anime</code>.</li></ul>
@@ -81,9 +82,10 @@
 <h2 id="watch-now">Watch now<a class="anchor" href="#watch-now" aria-label="Link to this section">#</a></h2>
 <p>With qBittorrent on Jellyfin's PC, <strong>Watch now</strong> beside <strong>Download</strong> plays a film (or one episode) while it downloads. Mira fetches it in order, tries the next source by itself if one stays silent, and starts once the beginning is here. On the bar, the lighter part is what has arrived: you can't jump past it yet.</p>
 <p>Close the player halfway and the download goes on into your library. <strong>Stop and delete</strong> in the notice is the only way it is deleted. On a series with a single missing episode, <strong>Watch E4</strong> does the same.</p>
+<p>On the iPhone, a title still downloading comes first in <strong>Movies</strong> or <strong>Shows</strong>, with how far it is. Touch it, then <strong>Play</strong>: it starts once its beginning is here. For a season, Mira asks which episode.</p>
 <aside class="callout privacy"><p class="label"><svg class="icon" aria-hidden="true"><use href="../img/icons.svg#info"/></svg>Privacy</p><p>Jellyfin's PC joins the torrent's peers as soon as you click, before the film starts.</p></aside>
 <h2 id="from-a-title-s-page">From a title's page<a class="anchor" href="#from-a-title-s-page" aria-label="Link to this section">#</a></h2>
-<ul><li><strong>Get E6–9</strong> or <strong>Get season 2</strong> fetches missing episodes.</li><li><strong>Follow…</strong> fetches a series' new episodes as they air.</li><li><strong>Find a better version</strong> replaces a file with a better one, after checking it: same length, readable.</li></ul>
+<ul><li><strong>Get E6–9</strong> or <strong>Get season 2</strong> fetches missing episodes.</li><li><strong>Follow…</strong> fetches a series' new episodes as they air (on Windows and Mac, in the <strong>⋮</strong> beside <strong>Play</strong>).</li><li><strong>Find a better version</strong> replaces a file with a better one, after checking it: same length, readable.</li></ul>
 <p>From another device (Mac, iPhone, another PC), an administrator or a profile that <strong>Can download</strong> (see <a href="../family/#can-download">Family &amp; friends</a>) starts these on Jellyfin's PC through Mira's extension.</p>
 <h2 id="behind-a-vpn">Behind a VPN<a class="anchor" href="#behind-a-vpn" aria-label="Link to this section">#</a></h2>
 <p>If you use a VPN on the Jellyfin PC, qBittorrent goes only through it once Mira has seen it. When the VPN is off, downloads wait instead of going out without it. <strong>Download without the VPN</strong> lifts this, <strong>Use the VPN</strong> puts it back.</p>
@@ -91,7 +93,7 @@
 <p>The Downloads page also gathers what Mira can't settle alone:</p>
 <ul><li><strong>To replace</strong>: files that <a href="../jellyfin/#look-after-your-files-and-disks">the check for damage</a> found damaged. Choose <strong>Find another version</strong>, or <strong>It's fine, keep it</strong>.</li><li><strong>To bring back</strong>: the titles that were on a disk that died, to download again.</li></ul>
 <h2 id="subtitles-for-a-whole-season">Subtitles for a whole season<a class="anchor" href="#subtitles-for-a-whole-season" aria-label="Link to this section">#</a></h2>
-<p>On a series' page, the subtitles button beside &quot;x of y watched&quot; takes a <code>.zip</code> or several files and puts each one on its episode. See <a href="../subtitles/">Subtitles</a>.</p>
+<p>On a series' page, <strong>⋮</strong> at the end of the line of its seasons, then <strong>Add subtitles to Season 2…</strong>, takes a <code>.zip</code> or several files and puts each one on its episode. See <a href="../subtitles/">Subtitles</a>.</p>
       </article>
       
       <footer class="doc-foot">
