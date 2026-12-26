@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>What Mira supports, and its limits · Mira wiki</title>
+  <meta name="description" content="The versions of Windows, macOS, iOS and Jellyfin Mira works with, what it doesn't do, and what nobody has tried yet.">
+  <meta name="theme-color" content="#000000">
+  <link rel="canonical" href="https://wiki.miracinema.app/compatibility/">
+  <link rel="alternate" hreflang="en" href="https://wiki.miracinema.app/compatibility/">
+  <link rel="alternate" hreflang="fr" href="https://wiki.miracinema.app/fr/compatibility/">
+  <link rel="alternate" hreflang="x-default" href="https://wiki.miracinema.app/compatibility/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Mira">
+  <meta property="og:title" content="What Mira supports, and its limits">
+  <meta property="og:description" content="The versions of Windows, macOS, iOS and Jellyfin Mira works with, what it doesn't do, and what nobody has tried yet.">
+  <meta property="og:url" content="https://wiki.miracinema.app/compatibility/">
+  <meta property="og:image" content="https://wiki.miracinema.app/img/share-en.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../img/mark.svg" type="image/svg+xml">
+  <link rel="icon" href="../img/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+  <link rel="preload" href="../fonts/nunito.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../css/wiki.css">
+  <link rel="stylesheet" href="../css/figures.css">
+  <script src="../js/device.js"></script>
+  <script src="../js/wiki.js" defer></script>
+</head>
+<body class="page" data-search="../search.json" data-copy="Copy" data-copied="Copied" data-none="Nothing found for “{0}”">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="bar wrap">
+    <a class="brand" href="../" aria-label="Mira wiki, home"><img src="../img/mark.svg" alt="" width="28" height="28">Mira <span class="kind">Wiki</span></a>
+    <nav aria-label="Mira">
+      <a href="https://miracinema.app/">Website</a>
+      <a href="https://discord.miracinema.app">Discord</a>
+    </nav>
+    <a class="lang" href="../fr/compatibility/" hreflang="fr" lang="fr" aria-label="Français">FR</a>
+    <a class="get" href="https://miracinema.app/#download">Download</a>
+  </header>
+
+  <div class="wiki wrap">
+    <aside class="side" id="side">
+      <button class="shut" type="button" aria-label="Close" hidden><svg class="icon" aria-hidden="true"><use href="../img/icons.svg#close"/></svg></button>
+      <form class="find" role="search" hidden>
+        <label class="field"><svg class="icon" aria-hidden="true"><use href="../img/icons.svg#search"/></svg><span class="visually-hidden">Search the wiki</span><input type="search" placeholder="Search" autocomplete="off" spellcheck="false" enterkeyhint="go" role="combobox" aria-expanded="false" aria-controls="found" aria-autocomplete="list"><kbd class="hint" aria-hidden="true">/</kbd></label>
+        <ul class="found" id="found" role="listbox" hidden></ul>
+        <p class="nothing" role="status"></p>
+      </form>
+      <details class="pages" open>
+        <summary>All pages</summary>
+        <nav aria-label="Pages"><ul><li><p class="group">Start</p><ul><li><a href="../">Welcome</a></li><li><a href="../windows/">Windows</a></li><li><a href="../mac/">Mac</a></li><li><a href="../iphone/">iPhone and iPad</a></li><li><a href="./" aria-current="page">Versions and limits</a><ul class="parts" aria-label="On this page"><li><a href="#your-devices">Your devices</a></li><li><a href="#your-jellyfin">Your Jellyfin</a></li><li><a href="#what-mira-doesn-t-do">What Mira doesn't do</a></li><li><a href="#what-nobody-has-tried-yet">What nobody has tried yet</a></li></ul></li></ul></li><li><p class="group">Your server</p><ul><li><a href="../jellyfin/">Set up Jellyfin</a></li><li><a href="../sign-in/">Sign in</a></li><li><a href="../away/">Away from home</a></li><li><a href="../family/">Family &amp; friends</a></li><li><a href="../downloads/">Downloads</a></li></ul></li><li><p class="group">Watching</p><ul><li><a href="../library/">Your library</a></li><li><a href="../discover/">Discover</a></li><li><a href="../player/">The player</a></li><li><a href="../subtitles/">Audio and subtitles</a></li><li><a href="../together/">Watch together</a></li><li><a href="../anime-lists/">Anime lists</a></li><li><a href="../discord/">Discord</a></li></ul></li><li><p class="group">Help</p><ul><li><a href="../settings/">Settings</a></li><li><a href="../privacy/">Privacy</a></li><li><a href="../verify/">Verify</a></li><li><a href="../troubleshooting/">Troubleshooting</a></li><li><a href="../faq/">FAQ</a></li></ul></li></ul></nav>
+      </details>
+    </aside>
+
+    <main id="main" class="doc">
+      <header class="doc-head">
+        <div>
+          <h1>What Mira supports, and its limits</h1>
+          <p class="lede">The versions of Windows, macOS, iOS and Jellyfin Mira works with, what it doesn't do, and what nobody has tried yet.</p>
+          
+        </div>
+        
+      </header>
+      <article class="prose">
+<h2 id="your-devices">Your devices<a class="anchor" href="#your-devices" aria-label="Link to this section">#</a></h2>
+<div class="table"><table><thead><tr><th scope="col">Device</th><th scope="col">What it needs</th></tr></thead><tbody><tr><td><a href="../windows/">Windows</a></td><td>Windows 10 (2004 or later) or Windows 11, x64</td></tr><tr><td><a href="../mac/">Mac</a></td><td>Apple silicon (M1 or later), macOS 15 or later</td></tr><tr><td><a href="../iphone/">iPhone and iPad</a></td><td>iOS 26 or later</td></tr></tbody></table></div>
+<p>There is no Mira for Android, Linux, a TV, a browser or a Mac with an Intel processor. On those, <a href="../faq/#is-there-mira-for-android-a-tv-or-a-browser">Jellyfin's own app</a> plays the same library.</p>
+<h2 id="your-jellyfin">Your Jellyfin<a class="anchor" href="#your-jellyfin" aria-label="Link to this section">#</a></h2>
+<p>Mira works with <strong>Jellyfin 10.9 or later</strong>, wherever it runs: Windows, Linux, a Mac or a NAS. Not with Plex or Emby. Its extension is tested on Jellyfin 10.9, 10.10, 10.11, 12.1 and 12.4, and every week on the newest one.</p>
+<p>A newer Jellyfin brings a little more:</p>
+<div class="table"><table><thead><tr><th scope="col">From Jellyfin</th><th scope="col">You also get</th></tr></thead><tbody><tr><td>10.10</td><td><a href="../player/#intros-credits-and-the-next-episode"><strong>Skip intro</strong> and <strong>Skip credits</strong></a> on files without chapters</td></tr><tr><td>10.11</td><td><a href="../jellyfin/#keep-jellyfin-safe">Backups of Jellyfin</a> made from Mira</td></tr><tr><td>12</td><td><a href="../library/#movies-and-series">Filters</a> by audio and subtitle language</td></tr><tr><td>12.2</td><td>Dolby Vision on iPhone for the most common files (profile 8); before, they play in HDR10</td></tr></tbody></table></div>
+<h3 id="jellyfin-on-a-nas-a-mac-or-linux">Jellyfin on a NAS, a Mac or Linux<a class="anchor" href="#jellyfin-on-a-nas-a-mac-or-linux" aria-label="Link to this section">#</a></h3>
+<p>Mira plays your whole library there too. Once <a href="../jellyfin/#without-mira-for-windows">Mira's extension</a> is added, watching together, guests and automatic subtitles work as well.</p>
+<p>A few things need Jellyfin on a Windows PC, with Mira on that PC: setting Jellyfin up for you, <a href="../downloads/">downloads</a>, Jellyfin's backups and updates, the health of the disks, and the Recycle Bin.</p>
+<h2 id="what-mira-doesn-t-do">What Mira doesn't do<a class="anchor" href="#what-mira-doesn-t-do" aria-label="Link to this section">#</a></h2>
+<ul><li><strong>HDR on a Mac.</strong> An HDR film plays with the right colours, but in SDR: <a href="../mac/#hdr-films">here is why</a>.</li><li><strong>Install without a warning.</strong> Mira isn't signed by Microsoft or Apple, so Windows and macOS warn you the first time. On some Windows 11 PCs, <a href="../windows/#if-smart-app-control-blocks-mira">Smart App Control blocks it</a>.</li><li><strong>Stay on an iPhone by itself.</strong> Mira isn't on the App Store: AltStore renews it every 7 days, <a href="../iphone/#what-it-means">from your computer</a>.</li><li><strong>Find your server from an iPhone.</strong> You <a href="../sign-in/#mira-looks-for-your-server">type its address</a> the first time.</li><li><strong>Speak every language.</strong> Mira is in English and in French.</li></ul>
+<h2 id="what-nobody-has-tried-yet">What nobody has tried yet<a class="anchor" href="#what-nobody-has-tried-yet" aria-label="Link to this section">#</a></h2>
+<p>Mira is used for real on Windows, Mac and iPhone, and automatic tests check each change. But as far as we know, nobody has tried these yet. They are made to work; a surprise is possible.</p>
+<ul><li>An HDR10 or Dolby Vision film on an HDR screen.</li><li>An amplifier or a sound bar that decodes Dolby and DTS, and more than two speakers.</li><li>Several screens.</li><li><a href="../settings/#couch-mode">Couch mode</a> on a TV, with a controller in hand.</li><li>An iPad.</li><li>Windows 10, and a PC with an ARM processor (Snapdragon).</li><li>A screen reader: Narrator or VoiceOver.</li><li>A real library of thousands of films. The tests use 5,000 films and 500 series made up for them.</li></ul>
+<aside class="callout callout-tip"><p class="label"><svg class="icon" aria-hidden="true"><use href="../img/icons.svg#info"/></svg>Tip</p><p>One of these works for you, or doesn't? Tell us on <a href="https://discord.miracinema.app" rel="noopener">Discord</a> or <a href="https://github.com/sasou-web/Mira/issues/new/choose" rel="noopener">GitHub</a>, and the list gets shorter.</p></aside>
+      </article>
+      
+      <footer class="doc-foot">
+        <nav class="pager" aria-label="Previous and next page"><a class="previous" href="../iphone/" rel="prev"><span>Previous</span>iPhone and iPad</a><a class="next" href="../jellyfin/" rel="next"><span>Next</span>Set up Jellyfin</a></nav>
+        <p class="help"><a href="https://github.com/sasou-web/Mira/blob/main/wiki/en/compatibility.md"><svg class="icon" aria-hidden="true"><use href="../img/icons.svg#pencil"/></svg>Edit this page on GitHub</a><a href="https://discord.miracinema.app"><svg class="icon" aria-hidden="true"><use href="../img/icons.svg#users"/></svg>Ask on Discord</a></p>
+      </footer>
+    </main>
+  </div>
+
+  <div class="dock" hidden>
+    <button type="button" class="to-find" aria-controls="side" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="../img/icons.svg#search"/></svg>Search</button>
+    <button type="button" class="to-pages" aria-controls="side" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="../img/icons.svg#stack"/></svg><span>Versions and limits</span></button>
+  </div>
+
+  <footer class="foot wrap">
+    <div class="sign">
+      <a class="brand" href="https://miracinema.app/"><img src="../img/mark.svg" alt="" width="24" height="24">Mira</a>
+      <p>Free and open source. Not affiliated with Jellyfin. No films provided.</p>
+    </div>
+    <nav aria-label="Links">
+      <a href="https://github.com/sasou-web/Mira">Source code</a>
+      <a href="https://discord.miracinema.app">Discord</a>
+      <a href="https://github.com/sasou-web/Mira/releases">Releases</a>
+      <a href="https://github.com/sasou-web/Mira/blob/main/SECURITY.md">Security</a>
+      <a href="../fr/compatibility/" hreflang="fr" lang="fr">Français</a>
+    </nav>
+  </footer>
+</body>
+</html>
