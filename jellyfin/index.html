@@ -90,6 +90,7 @@ Anime\Frieren\Season 01\Frieren - S01E01.mkv</code></pre></div>
 <p><strong>Set everything up</strong> does all that Mira can, with a single Windows permission, then gives the address to type on your other devices. <strong>Close Jellyfin to the network</strong>, under the steps, removes Mira's firewall rule; <strong>Set everything up</strong> puts it back.</p>
 <h3 id="without-mira-for-windows">Without Mira for Windows<a class="anchor" href="#without-mira-for-windows" aria-label="Link to this section">#</a></h3>
 <p>With a Mac (Mira 0.9.6 or later), signed in with Jellyfin's administrator account: <strong>Settings → Server → Jellyfin → Install</strong>. Mira checks the extension's signature first, then Jellyfin restarts for a few seconds, only once nobody is watching.</p>
+<p>It then follows each new version of Mira when you open Mira with that account.</p>
 <p>Otherwise, to add Mira's extension from Jellyfin's web page:</p>
 <ol><li><strong>Dashboard → Plugins → Repositories → +</strong>, name <code>Mira</code>, URL:<div class="code"><pre><code>https://github.com/sasou-web/Mira/releases/latest/download/jellyfin-manifest.json</code></pre></div></li><li><strong>Catalog</strong> → <strong>Mira</strong> → <strong>Install</strong>, then restart Jellyfin (<strong>Dashboard → Restart</strong>).</li></ol>
 <p>Jellyfin then updates the extension with each version of Mira. With a Windows PC, prefer <strong>Set everything up</strong>, and with a Mac its <strong>Install</strong> button: Mira checks the extension's signature before installing it.</p>
